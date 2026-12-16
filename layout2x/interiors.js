@@ -911,7 +911,7 @@ window.TOWN_INTERIORS = /*JSON*/
   {
    "id": "workshop",
    "label": "Workshop (no art yet)",
-   "w": 640,
+   "w": 856,
    "h": 480,
    "walls": {
     "side": 24,
@@ -919,13 +919,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 290,
+    "x": 398,
     "y": 456,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 320,
+    "x": 428,
     "y": 440
    },
    "floor_png": "assets/town2x/interiors/workshop/floor.png",
@@ -943,16 +943,43 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "tool_rack",
      "label": "Tool rack",
-     "x": 280,
+     "x": 208,
      "y": 120,
      "w": 96,
      "h": 72,
      "png": "assets/town2x/interiors/workshop/tool_rack.png"
     },
     {
+     "id": "workbench_b",
+     "label": "Workbench",
+     "x": 328,
+     "y": 120,
+     "w": 160,
+     "h": 80,
+     "png": "assets/town2x/interiors/workshop/workbench_b.png"
+    },
+    {
+     "id": "grindstone",
+     "label": "Grindstone",
+     "x": 512,
+     "y": 120,
+     "w": 72,
+     "h": 64,
+     "png": "assets/town2x/interiors/workshop/grindstone.png"
+    },
+    {
+     "id": "water_barrel",
+     "label": "Quench barrel",
+     "x": 608,
+     "y": 120,
+     "w": 56,
+     "h": 64,
+     "png": "assets/town2x/interiors/workshop/water_barrel.png"
+    },
+    {
      "id": "forge",
      "label": "Forge",
-     "x": 512,
+     "x": 728,
      "y": 120,
      "w": 104,
      "h": 104,
@@ -961,29 +988,38 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "anvil",
      "label": "Anvil",
-     "x": 280,
-     "y": 272,
+     "x": 544,
+     "y": 296,
      "w": 72,
      "h": 56,
      "png": "assets/town2x/interiors/workshop/anvil.png"
     },
     {
+     "id": "anvil_b",
+     "label": "Anvil",
+     "x": 704,
+     "y": 296,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/workshop/anvil_b.png"
+    },
+    {
      "id": "lumber",
      "label": "Lumber stack",
      "x": 24,
-     "y": 280,
+     "y": 320,
      "w": 88,
      "h": 96,
      "png": "assets/town2x/interiors/workshop/lumber.png"
     },
     {
-     "id": "water_barrel",
-     "label": "Water barrel",
-     "x": 560,
-     "y": 296,
-     "w": 56,
-     "h": 64,
-     "png": "assets/town2x/interiors/workshop/water_barrel.png"
+     "id": "sawhorse",
+     "label": "Sawhorse",
+     "x": 160,
+     "y": 336,
+     "w": 96,
+     "h": 56,
+     "png": "assets/town2x/interiors/workshop/sawhorse.png"
     }
    ]
   },
