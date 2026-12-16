@@ -1941,84 +1941,192 @@
    "h": 480,
    "walls": {
     "side": 24,
-    "bottom": 24,
-    "back": 120
+    "bottom": 28,
+    "back": 160
    },
    "exit": {
-    "x": 447,
-    "y": 456,
-    "w": 75,
-    "h": 24
+    "x": 450,
+    "y": 452,
+    "w": 72,
+    "h": 28
    },
    "spawn": {
-    "x": 484,
-    "y": 440
+    "x": 486,
+    "y": 436
    },
    "floor_png": "assets/town2x/interiors/spare_w1/floor.png",
    "walls_png": "assets/town2x/interiors/spare_w1/walls.png",
+   "room_png": "assets/town2x/interiors/spare_w1/room.png",
    "furniture": [
     {
-     "id": "paint_shelf",
-     "label": "Paint shelf",
-     "x": 24,
-     "y": 120,
-     "w": 144,
-     "h": 80,
-     "png": "assets/town2x/interiors/spare_w1/paint_shelf.png"
+     "id": "fabric_shelves",
+     "label": "Fabric shelves",
+     "x": 28,
+     "y": 160,
+     "w": 204,
+     "h": 14,
+     "png": "assets/town2x/interiors/spare_w1/fabric_shelves.png"
     },
     {
-     "id": "sketch_wall",
-     "label": "Sketch wall",
-     "x": 224,
-     "y": 120,
-     "w": 224,
-     "h": 48,
-     "png": "assets/town2x/interiors/spare_w1/sketch_wall.png"
-    },
-    {
-     "id": "canvas_rack",
-     "label": "Canvas rack",
-     "x": 736,
-     "y": 120,
-     "w": 96,
-     "h": 96,
-     "png": "assets/town2x/interiors/spare_w1/canvas_rack.png"
-    },
-    {
-     "id": "easel",
-     "label": "Easel",
-     "x": 24,
-     "y": 272,
-     "w": 64,
-     "h": 88,
-     "png": "assets/town2x/interiors/spare_w1/easel.png"
+     "id": "clothes_rail",
+     "label": "Clothes rail",
+     "x": 234,
+     "y": 160,
+     "w": 246,
+     "h": 12,
+     "png": "assets/town2x/interiors/spare_w1/clothes_rail.png"
     },
     {
      "id": "desk_a",
-     "label": "Artist's desk (station)",
-     "x": 120,
-     "y": 264,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/spare_w1/desk_a.png"
+     "label": "Sewing desk (station)",
+     "x": 42,
+     "y": 244,
+     "w": 114,
+     "h": 46,
+     "png": "assets/town2x/interiors/spare_w1/desk_a.png",
+     "cut_png": "assets/town2x/interiors/spare_w1/cut/desk_a.png",
+     "cut": {
+      "x": 38,
+      "y": 190,
+      "w": 122,
+      "h": 102
+     }
     },
     {
      "id": "desk_b",
-     "label": "Artist's desk (station)",
-     "x": 272,
-     "y": 264,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/spare_w1/desk_b.png"
+     "label": "Sewing desk (station)",
+     "x": 181,
+     "y": 244,
+     "w": 114,
+     "h": 46,
+     "png": "assets/town2x/interiors/spare_w1/desk_b.png",
+     "cut_png": "assets/town2x/interiors/spare_w1/cut/desk_b.png",
+     "cut": {
+      "x": 177,
+      "y": 190,
+      "w": 122,
+      "h": 102
+     }
     },
     {
      "id": "desk_c",
-     "label": "Artist's desk (station)",
-     "x": 560,
-     "y": 264,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/spare_w1/desk_c.png"
+     "label": "Sewing desk (station)",
+     "x": 320,
+     "y": 244,
+     "w": 114,
+     "h": 46,
+     "png": "assets/town2x/interiors/spare_w1/desk_c.png",
+     "cut_png": "assets/town2x/interiors/spare_w1/cut/desk_c.png",
+     "cut": {
+      "x": 316,
+      "y": 190,
+      "w": 122,
+      "h": 102
+     }
+    },
+    {
+     "id": "counter",
+     "label": "Sales counter (NPC)",
+     "x": 596,
+     "y": 262,
+     "w": 180,
+     "h": 58,
+     "png": "assets/town2x/interiors/spare_w1/counter.png",
+     "cut_png": "assets/town2x/interiors/spare_w1/cut/counter.png",
+     "cut": {
+      "x": 594,
+      "y": 188,
+      "w": 184,
+      "h": 134
+     }
+    },
+    {
+     "id": "dress_forms",
+     "label": "Dress forms",
+     "x": 92,
+     "y": 388,
+     "w": 286,
+     "h": 24,
+     "png": "assets/town2x/interiors/spare_w1/dress_forms.png",
+     "cut_png": "assets/town2x/interiors/spare_w1/cut/dress_forms.png",
+     "cut": {
+      "x": 88,
+      "y": 300,
+      "w": 292,
+      "h": 114
+     }
+    }
+   ],
+   "solids": [
+    {
+     "id": "side_table",
+     "x": 574,
+     "y": 160,
+     "w": 64,
+     "h": 16
+    },
+    {
+     "id": "shirt_shelves",
+     "x": 646,
+     "y": 160,
+     "w": 186,
+     "h": 14
+    },
+    {
+     "id": "folded_stack",
+     "x": 792,
+     "y": 180,
+     "w": 40,
+     "h": 86
+    },
+    {
+     "id": "counter_side",
+     "x": 596,
+     "y": 196,
+     "w": 44,
+     "h": 66
+    },
+    {
+     "id": "mirror",
+     "x": 28,
+     "y": 396,
+     "w": 46,
+     "h": 24
+    },
+    {
+     "id": "cloth_table",
+     "x": 124,
+     "y": 414,
+     "w": 140,
+     "h": 38
+    },
+    {
+     "id": "hat_stand",
+     "x": 572,
+     "y": 420,
+     "w": 44,
+     "h": 24
+    },
+    {
+     "id": "wares_table",
+     "x": 618,
+     "y": 380,
+     "w": 142,
+     "h": 72
+    },
+    {
+     "id": "boot_rack",
+     "x": 764,
+     "y": 402,
+     "w": 68,
+     "h": 50
+    },
+    {
+     "id": "roll_bin",
+     "x": 796,
+     "y": 330,
+     "w": 36,
+     "h": 70
     }
    ]
   }
