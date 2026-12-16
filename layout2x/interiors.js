@@ -1939,22 +1939,22 @@ window.TOWN_INTERIORS = /*JSON*/
   {
    "id": "spare_w1",
    "label": "Design Shop",
-   "w": 840,
-   "h": 472,
+   "w": 856,
+   "h": 480,
    "walls": {
     "side": 24,
     "bottom": 24,
     "back": 120
    },
    "exit": {
-    "x": 440,
-    "y": 448,
-    "w": 70,
+    "x": 447,
+    "y": 456,
+    "w": 75,
     "h": 24
    },
    "spawn": {
-    "x": 475,
-    "y": 432
+    "x": 484,
+    "y": 440
    },
    "floor_png": "assets/town2x/interiors/spare_w1/floor.png",
    "walls_png": "assets/town2x/interiors/spare_w1/walls.png",
@@ -1980,7 +1980,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "canvas_rack",
      "label": "Canvas rack",
-     "x": 720,
+     "x": 736,
      "y": 120,
      "w": 96,
      "h": 96,

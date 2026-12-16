@@ -258,20 +258,20 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "spare_w1",
    "label": "Design Shop",
    "kind": "building",
-   "png": "assets/town2x/designshop_r3d.png",
+   "png": "assets/town2x/designshop_r4.png",
    "footprint": {
-    "x": 2314,
-    "y": 1880,
-    "w": 460,
-    "h": 360
+    "x": 2305,
+    "y": 1871,
+    "w": 484,
+    "h": 363
    },
    "door": {
-    "x": 2576,
+    "x": 2580,
     "y": 2233
    },
    "anchor": {
-    "x": 2544,
-    "y": 2240
+    "x": 2547,
+    "y": 2234
    }
   },
   {

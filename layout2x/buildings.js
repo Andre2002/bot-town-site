@@ -409,19 +409,19 @@ window.TOWN2X = /*JSON*/
    "label": "Design Shop",
    "kind": "building",
    "district": "working",
-   "img": "assets/town2x/designshop_r3d.png",
-   "w": 460,
-   "h": 360,
-   "x": 2314,
-   "y": 1880,
+   "img": "assets/town2x/designshop_r4.png",
+   "w": 484,
+   "h": 363,
+   "x": 2305,
+   "y": 1871,
    "door": {
-    "x": 227,
-    "y": 235,
-    "w": 70,
+    "x": 238,
+    "y": 244,
+    "w": 75,
     "h": 118,
-    "measured": "designshop_r3d (460x360, art bbox 0,0-460,358): door outline x227-296, lintel y235, threshold y352; door point = bottom-centre (262,353) = town (2576,2233); supersedes plan v3b door (329,358)"
+    "measured": "designshop_r4 (484x363, Andre-locked Gemini take, Dec 16 2026): door frame x238-312, lintel y244, threshold y361; door point = bottom-centre (275,362) = town (2580,2233), 4 px right of r3d to keep the 96 px gap to the workshop"
    },
-   "status": "final-r3d"
+   "status": "final-r4"
   }
  ],
  "viewport": {
