@@ -333,7 +333,7 @@ function slide(pos, dx, dy, ok) {  // pixel-exact: x then y, stopping at the fir
 const GAME = { scene: 'town', pos: { x: 0, y: 0 }, keys: {} };
 window.__roomState = {};
 const imgs = {};  // png path -> Image, created on first use
-function art(png) { if (!imgs[png]) { imgs[png] = new Image(); imgs[png].onload = () => render(); imgs[png].src = '../' + png; } return artOf({ im: imgs[png] }); }
+function art(png) { if (!png) return null; if (!imgs[png]) { imgs[png] = new Image(); imgs[png].onload = () => render(); imgs[png].src = '../' + png; } return artOf({ im: imgs[png] }); }
 function camFor(pos, w, h) {  // keep the sprite in view; a small world sits centred
   const c = (p, v, wd) => wd <= v ? -(v - wd) / 2 : Math.max(0, Math.min(wd - v, p - v / 2));
   return { x: c(pos.x, CVW, w), y: c(pos.y, CVH, h) };
@@ -342,10 +342,12 @@ function drawRoom(r) {
   const cam = camFor(GAME.pos, r.w, r.h); CAM.x = cam.x; CAM.y = cam.y;
   g.setTransform(1, 0, 0, 1, -CAM.x, -CAM.y); g.fillStyle = '#14101a'; g.fillRect(CAM.x, CAM.y, CVW, CVH);
   const ws = r.walls, ex = r.exit, fl = { x: ws.side, y: ws.back, w: r.w - 2 * ws.side, h: r.h - ws.back - ws.bottom };
-  const fa = art(r.floor_png), wa = art(r.walls_png);
-  if (fa) g.drawImage(fa, fl.x, fl.y);
+  const ra = art(r.room_png);   // one whole-room picture (walls + floor + furniture) at (0,0); furniture rects stay as collision,
+  const fa = ra ? null : art(r.floor_png), wa = ra ? null : art(r.walls_png);   // and a rect's cut_png (a tall piece cut from it) is drawn y-sorted in front
+  if (ra) g.drawImage(ra, 0, 0);
+  else if (fa) g.drawImage(fa, fl.x, fl.y);
   else { g.fillStyle = '#b89b72'; g.fillRect(fl.x, fl.y, fl.w, fl.h); g.fillStyle = '#ab8e66'; for (let y = fl.y; y < fl.y + fl.h; y += 48) for (let x = fl.x + ((y - fl.y) / 48 % 2) * 48; x < fl.x + fl.w; x += 96) g.fillRect(x, y, Math.min(48, fl.x + fl.w - x), Math.min(48, fl.y + fl.h - y)); }
-  const items = r.furniture.map(f => ({ f, im: art(f.png) }));
+  const items = (ra ? r.furniture.filter(f => f.cut_png).map(f => ({ f, im: art(f.cut_png) })) : r.furniture.map(f => ({ f, im: art(f.png) }))).filter(it => !ra || it.im);
   const draw1 = ({ f, im }) => {
     window.__roomState[r.id + '/' + f.id] = im ? 'art' : 'placeholder';
     if (im) { drawNative(im, f.x, f.y, f.w, f.h); if (DEBUG) { g.strokeStyle = '#ff0'; g.lineWidth = 1; g.strokeRect(f.x + .5, f.y + .5, f.w - 1, f.h - 1); } return; }
@@ -359,14 +361,14 @@ function drawRoom(r) {
   drawSprite(GAME.pos);
   for (const it of sorted) if (it.f.y + it.f.h > GAME.pos.y) draw1(it);
   if (wa) g.drawImage(wa, 0, 0);
-  else {
+  else if (!ra) {
     g.fillStyle = '#6b523c'; g.fillRect(0, 0, r.w, ws.back); g.fillStyle = '#7d6148'; g.fillRect(ws.side, 0, r.w - 2 * ws.side, ws.back - 10);
     g.fillStyle = '#5a4636'; g.fillRect(0, 0, ws.side, r.h); g.fillRect(r.w - ws.side, 0, ws.side, r.h);
     g.fillRect(0, r.h - ws.bottom, ex.x, ws.bottom); g.fillRect(ex.x + ex.w, r.h - ws.bottom, r.w - ex.x - ex.w, ws.bottom);
     g.fillStyle = '#d9cfa8'; g.fillRect(ex.x, ex.y, ex.w, ex.h);
     label(r.label || r.id, ws.side + 8, 8, 28); label('walls: art pending', ws.side + 8, 44, 18, '#ffd');
   }
-  label('exit', ex.x + 12, ex.y + 2, 18, '#333');
+  if (!ra) label('exit', ex.x + 12, ex.y + 2, 18, '#333');
   if (DEBUG) { g.strokeStyle = '#0f0'; g.lineWidth = 1; for (const s of roomSolids(r)) g.strokeRect(s.x + .5, s.y + .5, s.w - 1, s.h - 1);
     g.strokeStyle = '#f0f'; g.strokeRect(GAME.pos.x - FOOT.w / 2 + .5, GAME.pos.y - FOOT.h + .5, FOOT.w - 1, FOOT.h - 1); }
 }
@@ -381,8 +383,10 @@ function frontSpot(b) {  // where a figure stands after leaving: on the path 20p
   while (blocked(d.x, y) && y < H) y += 8;
   return { x: d.x, y };
 }
+const roomReady = r => !!(art(r.room_png) || art(r.floor_png)) || DEBUG || q.get('rooms') === 'all';   // a room with no art stays shut (?rooms=all opens them)
+for (const r of IN.rooms) art(r.room_png);   // start loading so a finished room is open by the time anyone reaches its door
 function enter(id) {
-  const r = ROOMS[id]; if (!r) return false;
+  const r = ROOMS[id]; if (!r || !roomReady(r)) return false;
   GAME.scene = id; GAME.pos = { ...r.spawn }; window.__inRoom = true; render(); return true;
 }
 function leave() {
