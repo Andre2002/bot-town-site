@@ -1088,15 +1088,6 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/pub/fireplace.png"
     },
     {
-     "id": "firewood",
-     "label": "Firewood",
-     "x": 130,
-     "y": 224,
-     "w": 40,
-     "h": 44,
-     "png": "assets/town2x/interiors/pub/firewood.png"
-    },
-    {
      "id": "bar",
      "label": "Bar counter",
      "x": 410,
@@ -1110,16 +1101,16 @@ window.TOWN_INTERIORS = /*JSON*/
      "label": "Barrels",
      "x": 730,
      "y": 216,
-     "w": 168,
+     "w": 208,
      "h": 10,
      "png": "assets/town2x/interiors/pub/barrels.png"
     },
     {
      "id": "crates",
      "label": "Crates",
-     "x": 900,
+     "x": 940,
      "y": 216,
-     "w": 106,
+     "w": 66,
      "h": 68,
      "png": "assets/town2x/interiors/pub/crates.png"
     },
@@ -1127,9 +1118,9 @@ window.TOWN_INTERIORS = /*JSON*/
      "id": "table_a",
      "label": "Table",
      "x": 172,
-     "y": 256,
+     "y": 260,
      "w": 100,
-     "h": 82,
+     "h": 78,
      "png": "assets/town2x/interiors/pub/table_a.png"
     },
     {
@@ -1183,7 +1174,7 @@ window.TOWN_INTERIORS = /*JSON*/
      "x": 152,
      "y": 472,
      "w": 40,
-     "h": 58,
+     "h": 50,
      "png": "assets/town2x/interiors/pub/piano_bench.png"
     }
    ],
@@ -1397,6 +1388,13 @@ window.TOWN_INTERIORS = /*JSON*/
      "y": 552,
      "w": 36,
      "h": 4
+    },
+    {
+     "id": "firewood",
+     "x": 130,
+     "y": 224,
+     "w": 40,
+     "h": 44
     }
    ]
   },
@@ -1669,9 +1667,9 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "herb_bench",
      "label": "Herb bench",
-     "x": 104,
+     "x": 128,
      "y": 336,
-     "w": 56,
+     "w": 32,
      "h": 56,
      "png": "assets/town2x/interiors/mage_shop/herb_bench.png"
     },
