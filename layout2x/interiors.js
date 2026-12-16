@@ -1731,75 +1731,134 @@ window.TOWN_INTERIORS = /*JSON*/
    "h": 448,
    "walls": {
     "side": 24,
-    "bottom": 24,
-    "back": 120
+    "bottom": 28,
+    "back": 156
    },
    "exit": {
-    "x": 366,
-    "y": 424,
-    "w": 60,
-    "h": 24
+    "x": 368,
+    "y": 420,
+    "w": 64,
+    "h": 28
    },
    "spawn": {
-    "x": 396,
-    "y": 408
+    "x": 400,
+    "y": 404
    },
    "floor_png": "assets/town2x/interiors/lab/floor.png",
    "walls_png": "assets/town2x/interiors/lab/walls.png",
+   "room_png": "assets/town2x/interiors/lab/room.png",
    "furniture": [
     {
-     "id": "cabinet",
-     "label": "Glass cabinet",
-     "x": 24,
-     "y": 120,
-     "w": 80,
-     "h": 96,
-     "png": "assets/town2x/interiors/lab/cabinet.png"
-    },
-    {
-     "id": "jar_shelves",
+     "id": "jar_shelves_l",
      "label": "Jar shelves",
-     "x": 256,
-     "y": 120,
-     "w": 288,
-     "h": 72,
-     "png": "assets/town2x/interiors/lab/jar_shelves.png"
+     "x": 28,
+     "y": 156,
+     "w": 196,
+     "h": 8,
+     "png": "assets/town2x/interiors/lab/jar_shelves_l.png"
     },
     {
-     "id": "furnace",
-     "label": "Furnace and still",
-     "x": 672,
-     "y": 120,
-     "w": 104,
-     "h": 112,
-     "png": "assets/town2x/interiors/lab/furnace.png"
+     "id": "jar_shelves_r",
+     "label": "Jar shelves",
+     "x": 578,
+     "y": 156,
+     "w": 196,
+     "h": 8,
+     "png": "assets/town2x/interiors/lab/jar_shelves_r.png"
     },
     {
      "id": "bench_a",
-     "label": "Alchemy bench (station)",
-     "x": 120,
-     "y": 256,
-     "w": 208,
-     "h": 64,
-     "png": "assets/town2x/interiors/lab/bench_a.png"
+     "label": "Work bench (station)",
+     "x": 61,
+     "y": 280,
+     "w": 127,
+     "h": 40,
+     "png": "assets/town2x/interiors/lab/bench_a.png",
+     "cut_png": "assets/town2x/interiors/lab/cut/bench_a.png",
+     "cut": {
+      "x": 59,
+      "y": 258,
+      "w": 131,
+      "h": 64
+     }
     },
     {
      "id": "bench_b",
-     "label": "Alchemy bench (station)",
-     "x": 472,
-     "y": 256,
-     "w": 208,
-     "h": 64,
-     "png": "assets/town2x/interiors/lab/bench_b.png"
+     "label": "Work bench (station)",
+     "x": 245,
+     "y": 280,
+     "w": 127,
+     "h": 40,
+     "png": "assets/town2x/interiors/lab/bench_b.png",
+     "cut_png": "assets/town2x/interiors/lab/cut/bench_b.png",
+     "cut": {
+      "x": 243,
+      "y": 258,
+      "w": 131,
+      "h": 64
+     }
     },
     {
-     "id": "sink",
-     "label": "Sink",
-     "x": 24,
-     "y": 272,
+     "id": "bench_c",
+     "label": "Work bench (station)",
+     "x": 429,
+     "y": 280,
+     "w": 127,
+     "h": 40,
+     "png": "assets/town2x/interiors/lab/bench_c.png",
+     "cut_png": "assets/town2x/interiors/lab/cut/bench_c.png",
+     "cut": {
+      "x": 427,
+      "y": 258,
+      "w": 131,
+      "h": 64
+     }
+    },
+    {
+     "id": "bench_d",
+     "label": "Work bench (station)",
+     "x": 612,
+     "y": 280,
+     "w": 127,
+     "h": 40,
+     "png": "assets/town2x/interiors/lab/bench_d.png",
+     "cut_png": "assets/town2x/interiors/lab/cut/bench_d.png",
+     "cut": {
+      "x": 610,
+      "y": 258,
+      "w": 131,
+      "h": 64
+     }
+    }
+   ],
+   "solids": [
+    {
+     "id": "athanor",
+     "x": 352,
+     "y": 156,
+     "w": 90,
+     "h": 38
+    },
+    {
+     "id": "flask_rack",
+     "x": 446,
+     "y": 156,
+     "w": 60,
+     "h": 12
+    },
+    {
+     "id": "herb_rack",
+     "x": 30,
+     "y": 340,
+     "w": 90,
+     "h": 80
+    },
+    {
+     "id": "armillary",
+     "x": 708,
+     "y": 340,
      "w": 64,
-     "h": 80,
-     "png": "assets/town2x/interiors/lab/sink.png"
+     "h": 80
     }
    ]
   },
