@@ -23,11 +23,27 @@ const q = new URLSearchParams(location.search);
 const scale = parseFloat(q.get('scale') || '1');
 const V = T.viewport, VIEW = q.get('view') === '1';  // ?view=1: open at the initial viewport
 const PLAY = q.get('play') === '1';  // ?play=1: walk the sprite around (arrows/WASD) and into building doors
-const CVW = VIEW || PLAY ? V.w : W, CVH = VIEW || PLAY ? V.h : H;
+// ?play=1 fits the canvas to the browser window (?fit=0 keeps the old fixed 3200x1800 canvas): the town is drawn at
+// window width / viewport width (the full 3200 px town width across the screen; +/- keys zoom in and out), and a room
+// is scaled up to fill the window. ZM = canvas px per world px; CVW x CVH = the world area in view at that zoom.
+const FIT = PLAY && q.get('fit') !== '0';
+let CVW = VIEW || PLAY ? V.w : W, CVH = VIEW || PLAY ? V.h : H, ZM = 1;
 const CAM = { x: VIEW ? V.x : 0, y: VIEW ? V.y : 0 };  // top-left of the visible world area
 const cv = document.getElementById('c'); cv.width = CVW; cv.height = CVH;
 cv.style.width = CVW * scale + 'px'; cv.style.height = CVH * scale + 'px';
 const g = cv.getContext('2d'); g.imageSmoothingEnabled = false;
+const ZOOM = { town: parseFloat(q.get('zoom') || '1') };   // town zoom on top of the fit (1 = whole town width)
+function fitCanvas() {   // size the canvas to the window in device px, so nothing is drawn off-screen
+  if (!FIT) return;
+  const d = window.devicePixelRatio || 1, w = Math.max(320, innerWidth), h = Math.max(240, innerHeight);
+  cv.width = Math.round(w * d); cv.height = Math.round(h * d); cv.style.width = w + 'px'; cv.style.height = h + 'px';
+  document.body.style.overflow = 'hidden'; g.imageSmoothingEnabled = false;
+}
+function setZoom(z) { ZM = z; CVW = cv.width / z; CVH = cv.height / z; }
+const townZoom = () => FIT ? cv.width / V.w * ZOOM.town : 1;
+const roomZoom = r => FIT ? Math.min(cv.width / r.w, cv.height / r.h) : 1;   // a room fills the window
+const worldT = () => g.setTransform(ZM, 0, 0, ZM, -Math.round(CAM.x * ZM), -Math.round(CAM.y * ZM));
+fitCanvas();
 const CELL = 8;
 
 // Art slots: assets.json (as assets.js) lists every building/lot/prop with the png to draw at its footprint.
@@ -124,7 +140,8 @@ function mapOverlay() {
 }
 
 function draw(spr) {
-  g.setTransform(1, 0, 0, 1, -CAM.x, -CAM.y);
+  if (FIT) { g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#222'; g.fillRect(0, 0, cv.width, cv.height); }
+  worldT();
   g.fillStyle = '#5c8f3e'; g.fillRect(0, 0, W, H);
   window.__overlay = {};
   paths();
@@ -258,7 +275,7 @@ const BOARDVIEW = STATUS ? (() => {
   x.onclick = close;
   wrap.addEventListener('click', e => { if (!box.contains(e.target)) close(); });   // click (not pointerdown), so focus lands back on the map after the press
   addEventListener('keydown', e => { if (e.key === 'Escape' && BV.open) { e.preventDefault(); close(); } });
-  cv.addEventListener('click', e => { const c = cv.getBoundingClientRect(), k = cv.width / c.width, px = (e.clientX - c.left) * k + CAM.x, py = (e.clientY - c.top) * k + CAM.y;
+  cv.addEventListener('click', e => { const c = cv.getBoundingClientRect(), k = cv.width / c.width / ZM, px = (e.clientX - c.left) * k + CAM.x, py = (e.clientY - c.top) * k + CAM.y;
     if (px >= R.x && px <= R.x + R.w && py >= R.y && py <= R.y + R.h) open(); });
   addEventListener('resize', paint);
   window.__boardView = { open, close, paint, get isOpen() { return BV.open; }, get layout() { return BV.layout; } };
@@ -303,8 +320,21 @@ function drawWalker(w) {   // the placeholder figure: 48x98, feet at (x, y); leg
   if (w.dir !== 'up') { g.fillStyle = '#fff'; g.fillRect(x - 10 + ex, top + 22, 6, 6); g.fillRect(x + 4 + ex, top + 22, 6, 6); }
   label(String(w.id), x - 8, top - 22, 18);
 }
+// The walking figure is the cast minifigure (town/assets/cast, the same art the 1x town uses): 64x64 cells, feet on row 62,
+// 49 rows tall, drawn at exactly 2x so it stands SPRITE.h = 98 px. Facing stills when idle, the 8-frame walk cycle
+// (cast/walk/<role>-<dir>-<i>.png) while moving. The frame comes from distance walked, not the clock: the planted boot
+// steps back 4,3,3,4 art px per frame (8,6,6,8 world px at 2x), so the feet don't skate. ?as=<role> picks another cast member.
+const FIG = { role: q.get('as') || 'base', k: 2, ax: 32, ay: 63, gait: [8, 6, 6, 8, 8, 6, 6, 8] };
+FIG.still = { down: `assets/cast/masters/${FIG.role}.png`, up: `assets/cast/turnaround/${FIG.role}-back.png`, right: `assets/cast/turnaround/${FIG.role}-side-right.png`, left: `assets/cast/turnaround/${FIG.role}-side-left.png` };
+FIG.walk = d => `assets/cast/walk/${FIG.role}-${d}-${figFrame(GAME_FIG.dist)}.png`;
+const GAME_FIG = { dir: 'down', moving: false, dist: 0 };
+function figFrame(dist) { const cyc = FIG.gait.reduce((a, b) => a + b, 0); let t = dist % cyc, i = 0; while (t >= FIG.gait[i]) t -= FIG.gait[i++]; return i; }
+function figImg() { const f = GAME_FIG; return (f.moving && art(FIG.walk(f.dir))) || art(FIG.still[f.dir]) || art(FIG.still.down); }
 function drawSprite(spr) {
   g.fillStyle = 'rgba(0,0,0,.3)'; g.beginPath(); g.ellipse(spr.x, spr.y, 24, 6, 0, 0, 7); g.fill();
+  const im = typeof art === 'function' && figImg();
+  if (im) { g.drawImage(im, Math.round(spr.x) - FIG.ax * FIG.k, Math.round(spr.y) - FIG.ay * FIG.k, im.naturalWidth * FIG.k, im.naturalHeight * FIG.k); window.__figure = 'cast'; return; }
+  window.__figure = 'placeholder';   // cast art not loaded yet: the old stand-in
   g.fillStyle = '#e2572b'; g.strokeStyle = '#111'; g.lineWidth = 2;
   g.beginPath(); g.roundRect(spr.x - 24, spr.y - SP.h, SP.w, SP.h, 24); g.fill(); g.stroke();
   g.fillStyle = '#fff'; g.fillRect(spr.x - 10, spr.y - SP.h + 22, 6, 6); g.fillRect(spr.x + 4, spr.y - SP.h + 22, 6, 6);
@@ -333,7 +363,7 @@ function slide(pos, dx, dy, ok) {  // pixel-exact: x then y, stopping at the fir
 const GAME = { scene: 'town', pos: { x: 0, y: 0 }, keys: {} };
 window.__roomState = {};
 const imgs = {};  // png path -> Image, created on first use
-function art(png) { if (!png) return null; if (!imgs[png]) { imgs[png] = new Image(); imgs[png].onload = () => render(); imgs[png].src = '../' + png; } return artOf({ im: imgs[png] }); }
+function art(png) { if (!png) return null; if (!imgs[png]) { imgs[png] = new Image(); imgs[png].onload = () => PLAY ? render() : window.__render ? window.__render() : draw(STATUS ? null : spr); imgs[png].src = '../' + png; } return artOf({ im: imgs[png] }); }
 function camFor(pos, w, h) {  // keep the sprite in view; a small world sits centred
   const c = (p, v, wd) => wd <= v ? -(v - wd) / 2 : Math.max(0, Math.min(wd - v, p - v / 2));
   return { x: c(pos.x, CVW, w), y: c(pos.y, CVH, h) };
@@ -358,8 +388,9 @@ function nightWindows(r) {
   g.restore();
 }
 function drawRoom(r) {
+  setZoom(roomZoom(r));
   const cam = camFor(GAME.pos, r.w, r.h); CAM.x = cam.x; CAM.y = cam.y;
-  g.setTransform(1, 0, 0, 1, -CAM.x, -CAM.y); g.fillStyle = '#14101a'; g.fillRect(CAM.x, CAM.y, CVW, CVH);
+  worldT(); g.fillStyle = '#14101a'; g.fillRect(CAM.x, CAM.y, CVW, CVH);
   const ws = r.walls, ex = r.exit, fl = { x: ws.side, y: ws.back, w: r.w - 2 * ws.side, h: r.h - ws.back - ws.bottom };
   const ra = art(r.room_png);   // one whole-room picture (walls + floor + furniture) at (0,0); furniture rects stay as collision,
   const fa = ra ? null : art(r.floor_png), wa = ra ? null : art(r.walls_png);   // and a rect's cut_png (a tall piece cut from it) is drawn y-sorted in front
@@ -395,7 +426,7 @@ function render() {
   if (GAME.scene === 'town') { camTown(); draw(GAME.pos); }
   else drawRoom(ROOMS[GAME.scene]);
 }
-function camTown() { const c = camFor(GAME.pos, W, H); CAM.x = c.x; CAM.y = c.y; }
+function camTown() { setZoom(townZoom()); const c = camFor(GAME.pos, W, H); CAM.x = c.x; CAM.y = c.y; }
 const doorPt = b => door(b);
 function frontSpot(b) {  // where a figure stands after leaving: on the path 20px below the door's reach point, stepping down 8px until walkable
   const d = door(b); let y = d.y + 20;
@@ -414,37 +445,48 @@ function leave() {
 }
 function step(dx, dy, frames = 1) {  // dx, dy in -1..0..1; one call per frame; diagonals use 3px per axis
   for (let n = 0; n < frames; n++) {
-    const sp = dx && dy ? Math.round(SPEED * .75) : SPEED, mx = dx * sp, my = dy * sp, p = GAME.pos;
+    const sp = dx && dy ? Math.round(SPEED * .75) : SPEED, mx = dx * sp, my = dy * sp, p = GAME.pos, x0 = p.x, y0 = p.y;
+    if (dx || dy) GAME_FIG.dir = dx > 0 ? 'right' : dx < 0 ? 'left' : dy < 0 ? 'up' : 'down';
+    const moved = () => { const d = Math.abs(p.x - x0) + Math.abs(p.y - y0); GAME_FIG.moving = d > 0; GAME_FIG.dist += d; };
     if (GAME.scene === 'town') {
-      slide(p, mx, my, (x, y) => !blocked(x, y));
+      slide(p, mx, my, (x, y) => !blocked(x, y)); moved();
       if (dy < 0) {  // walking up into a door: feet at the door's base point, centre within the door's width
         const b = B.find(b => { if (!b.door) return false; const d = doorPt(b); return Math.abs(p.x - d.x) <= b.door.w / 2 && p.y <= d.y && p.y >= d.y - 8; });
         if (b) { enter(b.id); return; }
       }
     } else {
       const r = ROOMS[GAME.scene];
-      slide(p, mx, my, (x, y) => roomOk(r, x, y));
+      slide(p, mx, my, (x, y) => roomOk(r, x, y)); moved();
       if (p.y >= r.exit.y + 8 && p.x >= r.exit.x && p.x <= r.exit.x + r.exit.w) { leave(); return; }
     }
   }
   render();
 }
 function initGame() {
+  for (const d in FIG.still) { art(FIG.still[d]); for (let i = 0; i < 8; i++) art(`assets/cast/walk/${FIG.role}-${d}-${i}.png`); }   // preload the figure
   GAME.pos = { ...spr }; render();
   window.__game = {
-    get scene() { return GAME.scene; }, get pos() { return { ...GAME.pos }; }, get cam() { return { ...CAM }; }, get rooms() { return ROOMS; },
+    get scene() { return GAME.scene; }, get pos() { return { ...GAME.pos }; }, get cam() { return { ...CAM }; }, get zoom() { return ZM; }, get facing() { return GAME_FIG.dir; }, get rooms() { return ROOMS; },
     enter, exit: leave, step,
     teleport(x, y) { GAME.pos = { x, y }; render(); },
     doorPoint: id => { const b = target(id); return b && doorPt(b); },
     frontSpot: id => { const b = target(id); return b && frontSpot(b); },
   };
-  const K = { ArrowLeft: 'l', a: 'l', ArrowRight: 'r', d: 'r', ArrowUp: 'u', w: 'u', ArrowDown: 'd', s: 'd' };
-  addEventListener('keydown', e => { const k = K[e.key.length === 1 ? e.key.toLowerCase() : e.key]; if (k) { GAME.keys[k] = true; e.preventDefault(); } });
-  addEventListener('keyup', e => { const k = K[e.key.length === 1 ? e.key.toLowerCase() : e.key]; if (k) GAME.keys[k] = false; });
+  // physical keys (e.code) first, so WASD works on any keyboard layout and with caps lock or shift held; then e.key
+  const K = { ArrowLeft: 'l', a: 'l', KeyA: 'l', ArrowRight: 'r', d: 'r', KeyD: 'r', ArrowUp: 'u', w: 'u', KeyW: 'u', ArrowDown: 'd', s: 'd', KeyS: 'd' };
+  const keyOf = e => K[e.code] || K[e.key.length === 1 ? e.key.toLowerCase() : e.key];
+  addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey) return; const k = keyOf(e); if (k) { GAME.keys[k] = true; e.preventDefault(); } });
+  addEventListener('keydown', e => {   // +/- zoom the town view (rooms always fill the window); 0 resets
+    const z = { '+': 1.25, '=': 1.25, '-': 0.8, '_': 0.8 }[e.key];
+    if (FIT && (z || e.key === '0') && !e.ctrlKey && !e.metaKey) { ZOOM.town = e.key === '0' ? 1 : Math.max(0.5, Math.min(4, ZOOM.town * z)); render(); e.preventDefault(); }
+  });
+  addEventListener('resize', () => { fitCanvas(); render(); });
+  addEventListener('keyup', e => { const k = keyOf(e); if (k) GAME.keys[k] = false; if (e.key === 'Meta') GAME.keys = {}; });   // Mac: no keyup for keys released while Cmd is down
   addEventListener('blur', () => { GAME.keys = {}; });
   (function loop() {
     const k = GAME.keys, dx = (k.r ? 1 : 0) - (k.l ? 1 : 0), dy = (k.d ? 1 : 0) - (k.u ? 1 : 0);
     if (dx || dy) step(dx, dy, 1);
+    else if (GAME_FIG.moving) { GAME_FIG.moving = false; render(); }   // stopped: back to the facing still
     requestAnimationFrame(loop);
   })();
 }
