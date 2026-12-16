@@ -943,15 +943,6 @@
      "png": "assets/town2x/interiors/hall/bookcase_l.png"
     },
     {
-     "id": "bookcase_r",
-     "label": "Bookcase",
-     "x": 1448,
-     "y": 120,
-     "w": 160,
-     "h": 96,
-     "png": "assets/town2x/interiors/hall/bookcase_r.png"
-    },
-    {
      "id": "archive_l",
      "label": "Records wall",
      "x": 304,
@@ -963,20 +954,65 @@
     {
      "id": "archive_r",
      "label": "Records wall",
-     "x": 1008,
+     "x": 728,
      "y": 120,
      "w": 320,
      "h": 72,
      "png": "assets/town2x/interiors/hall/archive_r.png"
     },
     {
+     "id": "study_wall",
+     "label": "Study wall",
+     "x": 1096,
+     "y": 120,
+     "w": 24,
+     "h": 296,
+     "png": "assets/town2x/interiors/hall/study_wall.png"
+    },
+    {
+     "id": "study_front_a",
+     "label": "Study wall",
+     "x": 1120,
+     "y": 392,
+     "w": 160,
+     "h": 24,
+     "png": "assets/town2x/interiors/hall/study_front_a.png"
+    },
+    {
+     "id": "study_front_b",
+     "label": "Study wall",
+     "x": 1376,
+     "y": 392,
+     "w": 232,
+     "h": 24,
+     "png": "assets/town2x/interiors/hall/study_front_b.png"
+    },
+    {
      "id": "elder_desk",
      "label": "Elder's desk and chair (station)",
-     "x": 704,
-     "y": 184,
-     "w": 224,
-     "h": 88,
+     "x": 1208,
+     "y": 216,
+     "w": 192,
+     "h": 80,
      "png": "assets/town2x/interiors/hall/elder_desk.png"
+    },
+    {
+     "id": "bookcase_r",
+     "label": "Study bookcase",
+     "x": 1448,
+     "y": 120,
+     "w": 160,
+     "h": 96,
+     "png": "assets/town2x/interiors/hall/bookcase_r.png"
+    },
+    {
+     "id": "study_hearth",
+     "label": "Study hearth",
+     "x": 1144,
+     "y": 120,
+     "w": 96,
+     "h": 56,
+     "png": "assets/town2x/interiors/hall/study_hearth.png"
     },
     {
      "id": "records_l",
@@ -991,9 +1027,9 @@
      "id": "records_r",
      "label": "Records shelf",
      "x": 1544,
-     "y": 320,
+     "y": 448,
      "w": 64,
-     "h": 224,
+     "h": 200,
      "png": "assets/town2x/interiors/hall/records_r.png"
     },
     {
@@ -1009,7 +1045,7 @@
      "id": "map_board",
      "label": "Town map",
      "x": 1552,
-     "y": 640,
+     "y": 696,
      "w": 56,
      "h": 120,
      "png": "assets/town2x/interiors/hall/map_board.png"
@@ -1555,22 +1591,22 @@
      "png": "assets/town2x/interiors/mage_shop/herb_rack.png"
     },
     {
-     "id": "mage_desk_a",
-     "label": "Mage desk (station)",
-     "x": 536,
-     "y": 256,
-     "w": 96,
-     "h": 64,
-     "png": "assets/town2x/interiors/mage_shop/mage_desk_a.png"
+     "id": "circle_a",
+     "label": "Channeling circle (station)",
+     "x": 544,
+     "y": 272,
+     "w": 64,
+     "h": 48,
+     "png": "assets/town2x/interiors/mage_shop/circle_a.png"
     },
     {
-     "id": "mage_desk_b",
-     "label": "Mage desk (station)",
-     "x": 664,
-     "y": 256,
-     "w": 96,
-     "h": 64,
-     "png": "assets/town2x/interiors/mage_shop/mage_desk_b.png"
+     "id": "circle_b",
+     "label": "Channeling circle (station)",
+     "x": 672,
+     "y": 272,
+     "w": 64,
+     "h": 48,
+     "png": "assets/town2x/interiors/mage_shop/circle_b.png"
     }
    ]
   },
