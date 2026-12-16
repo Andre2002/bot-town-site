@@ -338,13 +338,32 @@ function camFor(pos, w, h) {  // keep the sprite in view; a small world sits cen
   const c = (p, v, wd) => wd <= v ? -(v - wd) / 2 : Math.max(0, Math.min(wd - v, p - v / 2));
   return { x: c(pos.x, CVW, w), y: c(pos.y, CVH, h) };
 }
+// Window panes in a room's art show daylight; when the town clock says night (A5 day/night; in play mode ?night=1|0, ?clock or the PT clock) they go night blue with a
+// faint warm reflection of the room's lamps, at the town's darkness level k. Boxes: "windows" in FITTED (tools/gen_interiors2x.py).
+function nightWindows(r) {
+  const DN = window.BOT_DAYNIGHT, BS = window.BOT_STATUS; if (!DN || !BS) return;
+  const k = STATUS ? DN.level(STATUS.night, STATUS.clock()) : DN.level(DN.parseMode(q.get('night')), BS.parseClock(q.get('clock')) ?? BS.ptMinutes(new Date()));   // play mode: ?night, ?clock or the PT clock
+  window.__roomNight = k;
+  if (k <= 0 || !r.windows) return;
+  g.save();
+  for (const w of r.windows) {
+    g.beginPath(); if (w.round) g.ellipse(w.x + w.w / 2, w.y + w.h / 2, w.w / 2, w.h / 2, 0, 0, 7); else g.rect(w.x, w.y, w.w, w.h);
+    g.save(); g.clip();
+    g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(40,52,110,${.85 * k})`; g.fillRect(w.x, w.y, w.w, w.h);
+    g.globalCompositeOperation = 'source-over'; g.fillStyle = `rgba(18,24,58,${.45 * k})`; g.fillRect(w.x, w.y, w.w, w.h);
+    g.fillStyle = `rgba(255,196,120,${.16 * k})`; const s = Math.max(4, Math.round(w.w / 6));   // warm lamp reflection: one diagonal streak
+    g.beginPath(); g.moveTo(w.x + w.w * .25, w.y); g.lineTo(w.x + w.w * .25 + s, w.y); g.lineTo(w.x + w.w * .25 + s - w.h * .6, w.y + w.h); g.lineTo(w.x + w.w * .25 - w.h * .6, w.y + w.h); g.fill();
+    g.restore();
+  }
+  g.restore();
+}
 function drawRoom(r) {
   const cam = camFor(GAME.pos, r.w, r.h); CAM.x = cam.x; CAM.y = cam.y;
   g.setTransform(1, 0, 0, 1, -CAM.x, -CAM.y); g.fillStyle = '#14101a'; g.fillRect(CAM.x, CAM.y, CVW, CVH);
   const ws = r.walls, ex = r.exit, fl = { x: ws.side, y: ws.back, w: r.w - 2 * ws.side, h: r.h - ws.back - ws.bottom };
   const ra = art(r.room_png);   // one whole-room picture (walls + floor + furniture) at (0,0); furniture rects stay as collision,
   const fa = ra ? null : art(r.floor_png), wa = ra ? null : art(r.walls_png);   // and a rect's cut_png (a tall piece cut from it) is drawn y-sorted in front
-  if (ra) g.drawImage(ra, 0, 0);
+  if (ra) { g.drawImage(ra, 0, 0); nightWindows(r); }
   else if (fa) g.drawImage(fa, fl.x, fl.y);
   else { g.fillStyle = '#b89b72'; g.fillRect(fl.x, fl.y, fl.w, fl.h); g.fillStyle = '#ab8e66'; for (let y = fl.y; y < fl.y + fl.h; y += 48) for (let x = fl.x + ((y - fl.y) / 48 % 2) * 48; x < fl.x + fl.w; x += 96) g.fillRect(x, y, Math.min(48, fl.x + fl.w - x), Math.min(48, fl.y + fl.h - y)); }
   const items = (ra ? r.furniture.filter(f => f.cut_png).map(f => ({ f, im: art(f.cut_png) })) : r.furniture.map(f => ({ f, im: art(f.png) }))).filter(it => !ra || it.im);
