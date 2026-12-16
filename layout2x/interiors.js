@@ -11,7 +11,7 @@ window.TOWN_INTERIORS = /*JSON*/
   {
    "id": "oak",
    "label": "Oak",
-   "w": 480,
+   "w": 600,
    "h": 448,
    "walls": {
     "side": 24,
@@ -19,13 +19,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 211,
+    "x": 271,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 241,
+    "x": 301,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/oak/floor.png",
@@ -43,7 +43,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "stove",
      "label": "Stove",
-     "x": 200,
+     "x": 264,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -52,7 +52,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 376,
+     "x": 496,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -61,7 +61,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 188,
+     "x": 248,
      "y": 288,
      "w": 104,
      "h": 64,
@@ -70,18 +70,27 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bookshelf",
      "label": "Bookshelf",
-     "x": 392,
+     "x": 512,
      "y": 250,
      "w": 64,
      "h": 96,
      "png": "assets/town2x/interiors/oak/bookshelf.png"
+    },
+    {
+     "id": "chest",
+     "label": "Chest",
+     "x": 136,
+     "y": 120,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/oak/chest.png"
     }
    ]
   },
   {
    "id": "ivy",
    "label": "Ivy",
-   "w": 480,
+   "w": 600,
    "h": 448,
    "walls": {
     "side": 24,
@@ -89,13 +98,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 211,
+    "x": 271,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 241,
+    "x": 301,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/ivy/floor.png",
@@ -113,7 +122,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "stove",
      "label": "Stove",
-     "x": 200,
+     "x": 264,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -122,7 +131,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 376,
+     "x": 496,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -131,7 +140,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 188,
+     "x": 248,
      "y": 288,
      "w": 104,
      "h": 64,
@@ -140,18 +149,27 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bookshelf",
      "label": "Bookshelf",
-     "x": 392,
+     "x": 512,
      "y": 250,
      "w": 64,
      "h": 96,
      "png": "assets/town2x/interiors/ivy/bookshelf.png"
+    },
+    {
+     "id": "chest",
+     "label": "Chest",
+     "x": 136,
+     "y": 120,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/ivy/chest.png"
     }
    ]
   },
   {
    "id": "birch",
    "label": "Birch",
-   "w": 480,
+   "w": 600,
    "h": 448,
    "walls": {
     "side": 24,
@@ -159,13 +177,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 211,
+    "x": 271,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 241,
+    "x": 301,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/birch/floor.png",
@@ -183,7 +201,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "stove",
      "label": "Stove",
-     "x": 200,
+     "x": 264,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -192,7 +210,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 376,
+     "x": 496,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -201,7 +219,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 188,
+     "x": 248,
      "y": 288,
      "w": 104,
      "h": 64,
@@ -210,18 +228,27 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bookshelf",
      "label": "Bookshelf",
-     "x": 392,
+     "x": 512,
      "y": 250,
      "w": 64,
      "h": 96,
      "png": "assets/town2x/interiors/birch/bookshelf.png"
+    },
+    {
+     "id": "chest",
+     "label": "Chest",
+     "x": 136,
+     "y": 120,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/birch/chest.png"
     }
    ]
   },
   {
    "id": "fern",
    "label": "Fern",
-   "w": 480,
+   "w": 600,
    "h": 448,
    "walls": {
     "side": 24,
@@ -229,13 +256,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 211,
+    "x": 271,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 241,
+    "x": 301,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/fern/floor.png",
@@ -253,7 +280,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "stove",
      "label": "Stove",
-     "x": 200,
+     "x": 264,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -262,7 +289,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 376,
+     "x": 496,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -271,7 +298,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 188,
+     "x": 248,
      "y": 288,
      "w": 104,
      "h": 64,
@@ -280,18 +307,27 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bookshelf",
      "label": "Bookshelf",
-     "x": 392,
+     "x": 512,
      "y": 250,
      "w": 64,
      "h": 96,
      "png": "assets/town2x/interiors/fern/bookshelf.png"
+    },
+    {
+     "id": "chest",
+     "label": "Chest",
+     "x": 136,
+     "y": 120,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/fern/chest.png"
     }
    ]
   },
   {
    "id": "hall",
    "label": "Hall",
-   "w": 1152,
+   "w": 1632,
    "h": 920,
    "walls": {
     "side": 24,
@@ -299,13 +335,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 547,
+    "x": 787,
     "y": 896,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 577,
+    "x": 817,
     "y": 880
    },
    "floor_png": "assets/town2x/interiors/hall/floor.png",
@@ -314,7 +350,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "dais",
      "label": "Chief's dais",
-     "x": 456,
+     "x": 696,
      "y": 120,
      "w": 240,
      "h": 112,
@@ -332,7 +368,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bookcase_r",
      "label": "Bookcase",
-     "x": 968,
+     "x": 1448,
      "y": 120,
      "w": 160,
      "h": 96,
@@ -341,7 +377,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "council_table",
      "label": "Council table",
-     "x": 336,
+     "x": 576,
      "y": 416,
      "w": 480,
      "h": 112,
@@ -350,7 +386,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "pillar_a",
      "label": "Pillar",
-     "x": 184,
+     "x": 264,
      "y": 352,
      "w": 48,
      "h": 48,
@@ -359,7 +395,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "pillar_b",
      "label": "Pillar",
-     "x": 920,
+     "x": 1400,
      "y": 352,
      "w": 48,
      "h": 48,
@@ -368,7 +404,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "pillar_c",
      "label": "Pillar",
-     "x": 184,
+     "x": 264,
      "y": 640,
      "w": 48,
      "h": 48,
@@ -377,7 +413,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "pillar_d",
      "label": "Pillar",
-     "x": 920,
+     "x": 1400,
      "y": 640,
      "w": 48,
      "h": 48,
@@ -395,18 +431,36 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "hearth",
      "label": "Hearth",
-     "x": 1056,
+     "x": 1536,
      "y": 480,
      "w": 72,
      "h": 120,
      "png": "assets/town2x/interiors/hall/hearth.png"
+    },
+    {
+     "id": "bench_l",
+     "label": "Bench",
+     "x": 264,
+     "y": 736,
+     "w": 192,
+     "h": 56,
+     "png": "assets/town2x/interiors/hall/bench_l.png"
+    },
+    {
+     "id": "bench_r",
+     "label": "Bench",
+     "x": 1176,
+     "y": 736,
+     "w": 192,
+     "h": 56,
+     "png": "assets/town2x/interiors/hall/bench_r.png"
     }
    ]
   },
   {
    "id": "pub",
    "label": "Pub",
-   "w": 752,
+   "w": 1136,
    "h": 640,
    "walls": {
     "side": 24,
@@ -414,13 +468,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 346,
+    "x": 538,
     "y": 616,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 376,
+    "x": 568,
     "y": 600
    },
    "floor_png": "assets/town2x/interiors/pub/floor.png",
@@ -429,7 +483,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bar",
      "label": "Bar counter",
-     "x": 216,
+     "x": 408,
      "y": 120,
      "w": 320,
      "h": 96,
@@ -447,7 +501,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "barrels",
      "label": "Barrels",
-     "x": 648,
+     "x": 1032,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -456,7 +510,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table_a",
      "label": "Table",
-     "x": 96,
+     "x": 160,
      "y": 328,
      "w": 96,
      "h": 72,
@@ -465,7 +519,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table_b",
      "label": "Table",
-     "x": 560,
+     "x": 944,
      "y": 328,
      "w": 96,
      "h": 72,
@@ -474,7 +528,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table_c",
      "label": "Table",
-     "x": 328,
+     "x": 520,
      "y": 416,
      "w": 96,
      "h": 72,
@@ -488,13 +542,40 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 88,
      "h": 112,
      "png": "assets/town2x/interiors/pub/piano.png"
+    },
+    {
+     "id": "table_d",
+     "label": "Table",
+     "x": 264,
+     "y": 480,
+     "w": 96,
+     "h": 72,
+     "png": "assets/town2x/interiors/pub/table_d.png"
+    },
+    {
+     "id": "table_e",
+     "label": "Table",
+     "x": 712,
+     "y": 480,
+     "w": 96,
+     "h": 72,
+     "png": "assets/town2x/interiors/pub/table_e.png"
+    },
+    {
+     "id": "dartboard",
+     "label": "Dartboard",
+     "x": 1040,
+     "y": 328,
+     "w": 72,
+     "h": 96,
+     "png": "assets/town2x/interiors/pub/dartboard.png"
     }
    ]
   },
   {
    "id": "library",
    "label": "Library",
-   "w": 792,
+   "w": 1184,
    "h": 664,
    "walls": {
     "side": 24,
@@ -502,13 +583,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 584,
+    "x": 899,
     "y": 640,
     "w": 78,
     "h": 24
    },
    "spawn": {
-    "x": 623,
+    "x": 938,
     "y": 624
    },
    "floor_png": "assets/town2x/interiors/library/floor.png",
@@ -526,7 +607,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "shelf_b",
      "label": "Bookshelf",
-     "x": 332,
+     "x": 528,
      "y": 120,
      "w": 128,
      "h": 88,
@@ -535,7 +616,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "shelf_c",
      "label": "Bookshelf",
-     "x": 640,
+     "x": 1032,
      "y": 120,
      "w": 128,
      "h": 88,
@@ -544,7 +625,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "reading_table",
      "label": "Reading table",
-     "x": 316,
+     "x": 512,
      "y": 304,
      "w": 160,
      "h": 72,
@@ -562,18 +643,45 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "armchair",
      "label": "Armchair",
-     "x": 688,
+     "x": 1080,
      "y": 296,
      "w": 80,
      "h": 80,
      "png": "assets/town2x/interiors/library/armchair.png"
+    },
+    {
+     "id": "shelf_d",
+     "label": "Bookshelf",
+     "x": 200,
+     "y": 120,
+     "w": 128,
+     "h": 88,
+     "png": "assets/town2x/interiors/library/shelf_d.png"
+    },
+    {
+     "id": "shelf_e",
+     "label": "Bookshelf",
+     "x": 856,
+     "y": 120,
+     "w": 128,
+     "h": 88,
+     "png": "assets/town2x/interiors/library/shelf_e.png"
+    },
+    {
+     "id": "nook",
+     "label": "Reading nook",
+     "x": 200,
+     "y": 504,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/library/nook.png"
     }
    ]
   },
   {
    "id": "mage_shop",
    "label": "Mage shop",
-   "w": 480,
+   "w": 600,
    "h": 448,
    "walls": {
     "side": 24,
@@ -581,13 +689,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 126,
+    "x": 163,
     "y": 424,
     "w": 63,
     "h": 24
    },
    "spawn": {
-    "x": 157,
+    "x": 194,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/mage_shop/floor.png",
@@ -596,7 +704,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "counter",
      "label": "Shop counter",
-     "x": 164,
+     "x": 232,
      "y": 120,
      "w": 192,
      "h": 88,
@@ -614,7 +722,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "crystal_ball",
      "label": "Crystal ball table",
-     "x": 224,
+     "x": 288,
      "y": 288,
      "w": 80,
      "h": 64,
@@ -623,7 +731,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "lectern",
      "label": "Spellbook lectern",
-     "x": 384,
+     "x": 504,
      "y": 264,
      "w": 72,
      "h": 80,
@@ -637,13 +745,22 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 88,
      "h": 88,
      "png": "assets/town2x/interiors/mage_shop/cauldron.png"
+    },
+    {
+     "id": "herb_rack",
+     "label": "Herb rack",
+     "x": 512,
+     "y": 120,
+     "w": 64,
+     "h": 88,
+     "png": "assets/town2x/interiors/mage_shop/herb_rack.png"
     }
    ]
   },
   {
    "id": "lab",
    "label": "Lab",
-   "w": 480,
+   "w": 600,
    "h": 448,
    "walls": {
     "side": 24,
@@ -651,13 +768,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 205,
+    "x": 265,
     "y": 424,
     "w": 70,
     "h": 24
    },
    "spawn": {
-    "x": 240,
+    "x": 300,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/lab/floor.png",
@@ -675,7 +792,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bench",
      "label": "Analysis bench",
-     "x": 136,
+     "x": 200,
      "y": 120,
      "w": 208,
      "h": 80,
@@ -684,7 +801,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "machine",
      "label": "Machine",
-     "x": 360,
+     "x": 480,
      "y": 120,
      "w": 96,
      "h": 112,
@@ -693,7 +810,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "centre_table",
      "label": "Test table",
-     "x": 184,
+     "x": 248,
      "y": 288,
      "w": 112,
      "h": 72,
@@ -707,13 +824,22 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 64,
      "h": 88,
      "png": "assets/town2x/interiors/lab/sink.png"
+    },
+    {
+     "id": "jar_crate",
+     "label": "Crate of jars",
+     "x": 504,
+     "y": 296,
+     "w": 72,
+     "h": 64,
+     "png": "assets/town2x/interiors/lab/jar_crate.png"
     }
    ]
   },
   {
    "id": "workshop",
    "label": "Workshop (no art yet)",
-   "w": 528,
+   "w": 640,
    "h": 480,
    "walls": {
     "side": 24,
@@ -721,13 +847,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 234,
+    "x": 290,
     "y": 456,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 264,
+    "x": 320,
     "y": 440
    },
    "floor_png": "assets/town2x/interiors/workshop/floor.png",
@@ -745,7 +871,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "tool_rack",
      "label": "Tool rack",
-     "x": 224,
+     "x": 280,
      "y": 120,
      "w": 96,
      "h": 72,
@@ -754,7 +880,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "forge",
      "label": "Forge",
-     "x": 400,
+     "x": 512,
      "y": 120,
      "w": 104,
      "h": 104,
@@ -763,7 +889,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "anvil",
      "label": "Anvil",
-     "x": 224,
+     "x": 280,
      "y": 272,
      "w": 72,
      "h": 56,
@@ -777,13 +903,22 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 88,
      "h": 96,
      "png": "assets/town2x/interiors/workshop/lumber.png"
+    },
+    {
+     "id": "water_barrel",
+     "label": "Water barrel",
+     "x": 560,
+     "y": 296,
+     "w": 56,
+     "h": 64,
+     "png": "assets/town2x/interiors/workshop/water_barrel.png"
     }
    ]
   },
   {
    "id": "spare_w1",
    "label": "Design Shop",
-   "w": 512,
+   "w": 632,
    "h": 472,
    "walls": {
     "side": 24,
@@ -791,13 +926,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 253,
+    "x": 322,
     "y": 448,
     "w": 70,
     "h": 24
    },
    "spawn": {
-    "x": 288,
+    "x": 357,
     "y": 432
    },
    "floor_png": "assets/town2x/interiors/spare_w1/floor.png",
@@ -815,7 +950,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "cutting_table",
      "label": "Cutting table",
-     "x": 184,
+     "x": 248,
      "y": 120,
      "w": 176,
      "h": 80,
@@ -824,7 +959,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "dress_form",
      "label": "Dress form",
-     "x": 432,
+     "x": 552,
      "y": 120,
      "w": 56,
      "h": 96,
@@ -833,7 +968,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "sewing_desk",
      "label": "Sewing desk",
-     "x": 200,
+     "x": 264,
      "y": 288,
      "w": 112,
      "h": 72,
@@ -847,6 +982,15 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 72,
      "h": 96,
      "png": "assets/town2x/interiors/spare_w1/easel.png"
+    },
+    {
+     "id": "fabric_basket",
+     "label": "Fabric basket",
+     "x": 544,
+     "y": 296,
+     "w": 64,
+     "h": 56,
+     "png": "assets/town2x/interiors/spare_w1/fabric_basket.png"
     }
    ]
   }
