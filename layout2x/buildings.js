@@ -372,19 +372,19 @@ window.TOWN2X = /*JSON*/
    "label": "Lab",
    "kind": "building",
    "district": "working",
-   "img": "assets/town2x/lab_r19.png",
-   "w": 434,
-   "h": 332,
-   "x": 627,
-   "y": 1908,
+   "img": "assets/town2x/lab_r20.png",
+   "w": 651,
+   "h": 497,
+   "x": 589,
+   "y": 1743,
    "door": {
-    "x": 182,
-    "y": 211,
-    "w": 70,
-    "h": 115,
-    "measured": "lab_r19 (434x332): door opening x182-251, arch top y211, threshold y325; door point = bottom-centre (217,326)"
+    "x": 292,
+    "y": 377,
+    "w": 60,
+    "h": 107,
+    "measured": "lab_r20 (651x497, Andre-locked Gemini redo, Dec 16 2026): arched door opening x292-351, arch top y377, threshold y483; door point = bottom-centre (322,484) = town (911,2227)"
    },
-   "status": "final-r19"
+   "status": "final-r20"
   },
   {
    "id": "workshop",

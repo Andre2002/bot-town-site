@@ -1735,13 +1735,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 365,
+    "x": 366,
     "y": 424,
-    "w": 70,
+    "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 400,
+    "x": 396,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/lab/floor.png",

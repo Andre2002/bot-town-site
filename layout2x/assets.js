@@ -218,19 +218,19 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "lab",
    "label": "Lab",
    "kind": "building",
-   "png": "assets/town2x/lab_r19.png",
+   "png": "assets/town2x/lab_r20.png",
    "footprint": {
-    "x": 627,
-    "y": 1908,
-    "w": 434,
-    "h": 332
+    "x": 589,
+    "y": 1743,
+    "w": 651,
+    "h": 497
    },
    "door": {
-    "x": 844,
-    "y": 2234
+    "x": 911,
+    "y": 2227
    },
    "anchor": {
-    "x": 844,
+    "x": 914,
     "y": 2240
    }
   },
