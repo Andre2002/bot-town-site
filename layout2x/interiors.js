@@ -936,42 +936,6 @@ window.TOWN_INTERIORS = /*JSON*/
    "walls_png": "assets/town2x/interiors/hall/walls.png",
    "furniture": [
     {
-     "id": "records_l0",
-     "label": "Records shelf",
-     "x": 88,
-     "y": 336,
-     "w": 256,
-     "h": 64,
-     "png": "assets/town2x/interiors/hall/records_l0.png"
-    },
-    {
-     "id": "records_l1",
-     "label": "Records shelf",
-     "x": 88,
-     "y": 488,
-     "w": 256,
-     "h": 64,
-     "png": "assets/town2x/interiors/hall/records_l1.png"
-    },
-    {
-     "id": "records_r0",
-     "label": "Records shelf",
-     "x": 1288,
-     "y": 336,
-     "w": 256,
-     "h": 64,
-     "png": "assets/town2x/interiors/hall/records_r0.png"
-    },
-    {
-     "id": "records_r1",
-     "label": "Records shelf",
-     "x": 1288,
-     "y": 488,
-     "w": 256,
-     "h": 64,
-     "png": "assets/town2x/interiors/hall/records_r1.png"
-    },
-    {
      "id": "bookcase_l",
      "label": "Bookcase",
      "x": 24,
@@ -1008,22 +972,31 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/hall/archive_r.png"
     },
     {
-     "id": "chief_desk",
-     "label": "Chief's desk",
+     "id": "elder_desk",
+     "label": "Elder's desk and chair (station)",
      "x": 704,
-     "y": 256,
+     "y": 184,
      "w": 224,
      "h": 88,
-     "png": "assets/town2x/interiors/hall/chief_desk.png"
+     "png": "assets/town2x/interiors/hall/elder_desk.png"
     },
     {
-     "id": "council_table",
-     "label": "Meeting table",
-     "x": 576,
-     "y": 488,
-     "w": 480,
-     "h": 112,
-     "png": "assets/town2x/interiors/hall/council_table.png"
+     "id": "records_l",
+     "label": "Records shelf",
+     "x": 24,
+     "y": 320,
+     "w": 64,
+     "h": 224,
+     "png": "assets/town2x/interiors/hall/records_l.png"
+    },
+    {
+     "id": "records_r",
+     "label": "Records shelf",
+     "x": 1544,
+     "y": 320,
+     "w": 64,
+     "h": 224,
+     "png": "assets/town2x/interiors/hall/records_r.png"
     },
     {
      "id": "notice_board",
@@ -1487,49 +1460,31 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/library/wall_shelves_r.png"
     },
     {
-     "id": "lectern",
-     "label": "Lectern",
-     "x": 560,
-     "y": 128,
-     "w": 64,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/lectern.png"
-    },
-    {
-     "id": "reading_a",
-     "label": "Reading table",
-     "x": 664,
+     "id": "desk_a",
+     "label": "Writing desk (station)",
+     "x": 688,
      "y": 288,
-     "w": 176,
-     "h": 80,
-     "png": "assets/town2x/interiors/library/reading_a.png"
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/library/desk_a.png"
     },
     {
-     "id": "reading_b",
-     "label": "Reading table",
-     "x": 664,
+     "id": "desk_b",
+     "label": "Writing desk (station)",
+     "x": 688,
      "y": 448,
-     "w": 176,
-     "h": 80,
-     "png": "assets/town2x/interiors/library/reading_b.png"
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/library/desk_b.png"
     },
     {
      "id": "librarian",
-     "label": "Librarian's desk",
+     "label": "Librarian's counter (NPC)",
      "x": 984,
      "y": 256,
      "w": 160,
      "h": 80,
      "png": "assets/town2x/interiors/library/librarian.png"
-    },
-    {
-     "id": "writing_desk",
-     "label": "Writing desk",
-     "x": 1024,
-     "y": 440,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/library/writing_desk.png"
     }
    ]
   },
@@ -1576,7 +1531,7 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "counter",
-     "label": "Shop counter",
+     "label": "Shop counter (NPC)",
      "x": 288,
      "y": 240,
      "w": 192,
@@ -1585,21 +1540,12 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "cauldron",
-     "label": "Brewing cauldron",
+     "label": "Cauldron",
      "x": 48,
      "y": 248,
      "w": 96,
      "h": 80,
      "png": "assets/town2x/interiors/mage_shop/cauldron.png"
-    },
-    {
-     "id": "ingredient_bench",
-     "label": "Ingredient bench",
-     "x": 160,
-     "y": 272,
-     "w": 64,
-     "h": 56,
-     "png": "assets/town2x/interiors/mage_shop/ingredient_bench.png"
     },
     {
      "id": "herb_rack",
@@ -1611,31 +1557,22 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/mage_shop/herb_rack.png"
     },
     {
-     "id": "spellbook",
-     "label": "Spellbook lectern",
-     "x": 696,
-     "y": 120,
-     "w": 72,
-     "h": 72,
-     "png": "assets/town2x/interiors/mage_shop/spellbook.png"
-    },
-    {
-     "id": "enchant_circle",
-     "label": "Enchanting circle",
+     "id": "mage_desk_a",
+     "label": "Mage desk (station)",
      "x": 536,
-     "y": 272,
-     "w": 64,
-     "h": 48,
-     "png": "assets/town2x/interiors/mage_shop/enchant_circle.png"
+     "y": 256,
+     "w": 96,
+     "h": 64,
+     "png": "assets/town2x/interiors/mage_shop/mage_desk_a.png"
     },
     {
-     "id": "crystal_ball",
-     "label": "Scrying crystal",
-     "x": 672,
+     "id": "mage_desk_b",
+     "label": "Mage desk (station)",
+     "x": 664,
      "y": 256,
-     "w": 80,
+     "w": 96,
      "h": 64,
-     "png": "assets/town2x/interiors/mage_shop/crystal_ball.png"
+     "png": "assets/town2x/interiors/mage_shop/mage_desk_b.png"
     }
    ]
   },
@@ -1672,13 +1609,13 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/lab/cabinet.png"
     },
     {
-     "id": "brew_bench",
-     "label": "Brewing bench",
+     "id": "jar_shelves",
+     "label": "Jar shelves",
      "x": 256,
      "y": 120,
      "w": 288,
      "h": 72,
-     "png": "assets/town2x/interiors/lab/brew_bench.png"
+     "png": "assets/town2x/interiors/lab/jar_shelves.png"
     },
     {
      "id": "furnace",
@@ -1691,7 +1628,7 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "bench_a",
-     "label": "Workbench",
+     "label": "Alchemy bench (station)",
      "x": 120,
      "y": 256,
      "w": 208,
@@ -1700,7 +1637,7 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "bench_b",
-     "label": "Workbench",
+     "label": "Alchemy bench (station)",
      "x": 472,
      "y": 256,
      "w": 208,
@@ -1715,15 +1652,6 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 64,
      "h": 80,
      "png": "assets/town2x/interiors/lab/sink.png"
-    },
-    {
-     "id": "test_table",
-     "label": "Test table",
-     "x": 688,
-     "y": 288,
-     "w": 80,
-     "h": 56,
-     "png": "assets/town2x/interiors/lab/test_table.png"
     }
    ]
   },
@@ -1761,7 +1689,7 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "anvil",
-     "label": "Anvil",
+     "label": "Anvil (station)",
      "x": 56,
      "y": 296,
      "w": 72,
@@ -1788,7 +1716,7 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "anvil_b",
-     "label": "Anvil",
+     "label": "Anvil (station)",
      "x": 328,
      "y": 296,
      "w": 72,
@@ -1815,7 +1743,7 @@ window.TOWN_INTERIORS = /*JSON*/
     },
     {
      "id": "anvil_c",
-     "label": "Anvil",
+     "label": "Anvil (station)",
      "x": 600,
      "y": 296,
      "w": 72,
@@ -1913,38 +1841,38 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "easel",
      "label": "Easel",
-     "x": 48,
+     "x": 24,
      "y": 272,
-     "w": 72,
+     "w": 64,
      "h": 88,
      "png": "assets/town2x/interiors/spare_w1/easel.png"
     },
     {
-     "id": "layout_table",
-     "label": "Layout table",
-     "x": 192,
-     "y": 256,
-     "w": 192,
-     "h": 72,
-     "png": "assets/town2x/interiors/spare_w1/layout_table.png"
-    },
-    {
-     "id": "animation_desk",
-     "label": "Animation desk",
-     "x": 552,
-     "y": 256,
+     "id": "desk_a",
+     "label": "Artist's desk (station)",
+     "x": 120,
+     "y": 264,
      "w": 128,
      "h": 72,
-     "png": "assets/town2x/interiors/spare_w1/animation_desk.png"
+     "png": "assets/town2x/interiors/spare_w1/desk_a.png"
     },
     {
-     "id": "drafting_desk",
-     "label": "Drafting desk",
-     "x": 712,
-     "y": 288,
-     "w": 104,
-     "h": 80,
-     "png": "assets/town2x/interiors/spare_w1/drafting_desk.png"
+     "id": "desk_b",
+     "label": "Artist's desk (station)",
+     "x": 272,
+     "y": 264,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/spare_w1/desk_b.png"
+    },
+    {
+     "id": "desk_c",
+     "label": "Artist's desk (station)",
+     "x": 560,
+     "y": 264,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/spare_w1/desk_c.png"
     }
    ]
   }
