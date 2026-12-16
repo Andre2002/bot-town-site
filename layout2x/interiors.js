@@ -11,7 +11,7 @@ window.TOWN_INTERIORS = /*JSON*/
   {
    "id": "oak",
    "label": "Oak",
-   "w": 600,
+   "w": 800,
    "h": 448,
    "walls": {
     "side": 24,
@@ -19,31 +19,67 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 271,
+    "x": 371,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 301,
+    "x": 401,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/oak/floor.png",
    "walls_png": "assets/town2x/interiors/oak/walls.png",
    "furniture": [
     {
-     "id": "bed",
+     "id": "bed_1",
      "label": "Bed",
      "x": 24,
      "y": 120,
      "w": 96,
      "h": 128,
-     "png": "assets/town2x/interiors/oak/bed.png"
+     "png": "assets/town2x/interiors/oak/bed_1.png"
+    },
+    {
+     "id": "bed_2",
+     "label": "Bed",
+     "x": 136,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/oak/bed_2.png"
+    },
+    {
+     "id": "bed_3",
+     "label": "Bed",
+     "x": 248,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/oak/bed_3.png"
+    },
+    {
+     "id": "bed_4",
+     "label": "Bed",
+     "x": 360,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/oak/bed_4.png"
+    },
+    {
+     "id": "bed_5",
+     "label": "Bed",
+     "x": 472,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/oak/bed_5.png"
     },
     {
      "id": "stove",
      "label": "Stove",
-     "x": 264,
+     "x": 600,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -52,7 +88,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 496,
+     "x": 696,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -61,36 +97,18 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 248,
-     "y": 288,
+     "x": 664,
+     "y": 320,
      "w": 104,
      "h": 64,
      "png": "assets/town2x/interiors/oak/table.png"
-    },
-    {
-     "id": "bookshelf",
-     "label": "Bookshelf",
-     "x": 512,
-     "y": 250,
-     "w": 64,
-     "h": 96,
-     "png": "assets/town2x/interiors/oak/bookshelf.png"
-    },
-    {
-     "id": "chest",
-     "label": "Chest",
-     "x": 136,
-     "y": 120,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/oak/chest.png"
     }
    ]
   },
   {
    "id": "ivy",
    "label": "Ivy",
-   "w": 600,
+   "w": 800,
    "h": 448,
    "walls": {
     "side": 24,
@@ -98,31 +116,67 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 271,
+    "x": 371,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 301,
+    "x": 401,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/ivy/floor.png",
    "walls_png": "assets/town2x/interiors/ivy/walls.png",
    "furniture": [
     {
-     "id": "bed",
+     "id": "bed_1",
      "label": "Bed",
      "x": 24,
      "y": 120,
      "w": 96,
      "h": 128,
-     "png": "assets/town2x/interiors/ivy/bed.png"
+     "png": "assets/town2x/interiors/ivy/bed_1.png"
+    },
+    {
+     "id": "bed_2",
+     "label": "Bed",
+     "x": 136,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/ivy/bed_2.png"
+    },
+    {
+     "id": "bed_3",
+     "label": "Bed",
+     "x": 248,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/ivy/bed_3.png"
+    },
+    {
+     "id": "bed_4",
+     "label": "Bed",
+     "x": 360,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/ivy/bed_4.png"
+    },
+    {
+     "id": "bed_5",
+     "label": "Bed",
+     "x": 472,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/ivy/bed_5.png"
     },
     {
      "id": "stove",
      "label": "Stove",
-     "x": 264,
+     "x": 600,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -131,7 +185,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 496,
+     "x": 696,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -140,36 +194,18 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 248,
-     "y": 288,
+     "x": 664,
+     "y": 320,
      "w": 104,
      "h": 64,
      "png": "assets/town2x/interiors/ivy/table.png"
-    },
-    {
-     "id": "bookshelf",
-     "label": "Bookshelf",
-     "x": 512,
-     "y": 250,
-     "w": 64,
-     "h": 96,
-     "png": "assets/town2x/interiors/ivy/bookshelf.png"
-    },
-    {
-     "id": "chest",
-     "label": "Chest",
-     "x": 136,
-     "y": 120,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/ivy/chest.png"
     }
    ]
   },
   {
    "id": "birch",
    "label": "Birch",
-   "w": 600,
+   "w": 800,
    "h": 448,
    "walls": {
     "side": 24,
@@ -177,31 +213,67 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 271,
+    "x": 371,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 301,
+    "x": 401,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/birch/floor.png",
    "walls_png": "assets/town2x/interiors/birch/walls.png",
    "furniture": [
     {
-     "id": "bed",
+     "id": "bed_1",
      "label": "Bed",
      "x": 24,
      "y": 120,
      "w": 96,
      "h": 128,
-     "png": "assets/town2x/interiors/birch/bed.png"
+     "png": "assets/town2x/interiors/birch/bed_1.png"
+    },
+    {
+     "id": "bed_2",
+     "label": "Bed",
+     "x": 136,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/birch/bed_2.png"
+    },
+    {
+     "id": "bed_3",
+     "label": "Bed",
+     "x": 248,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/birch/bed_3.png"
+    },
+    {
+     "id": "bed_4",
+     "label": "Bed",
+     "x": 360,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/birch/bed_4.png"
+    },
+    {
+     "id": "bed_5",
+     "label": "Bed",
+     "x": 472,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/birch/bed_5.png"
     },
     {
      "id": "stove",
      "label": "Stove",
-     "x": 264,
+     "x": 600,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -210,7 +282,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 496,
+     "x": 696,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -219,36 +291,18 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 248,
-     "y": 288,
+     "x": 664,
+     "y": 320,
      "w": 104,
      "h": 64,
      "png": "assets/town2x/interiors/birch/table.png"
-    },
-    {
-     "id": "bookshelf",
-     "label": "Bookshelf",
-     "x": 512,
-     "y": 250,
-     "w": 64,
-     "h": 96,
-     "png": "assets/town2x/interiors/birch/bookshelf.png"
-    },
-    {
-     "id": "chest",
-     "label": "Chest",
-     "x": 136,
-     "y": 120,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/birch/chest.png"
     }
    ]
   },
   {
    "id": "fern",
    "label": "Fern",
-   "w": 600,
+   "w": 800,
    "h": 448,
    "walls": {
     "side": 24,
@@ -256,31 +310,67 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 271,
+    "x": 371,
     "y": 424,
     "w": 60,
     "h": 24
    },
    "spawn": {
-    "x": 301,
+    "x": 401,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/fern/floor.png",
    "walls_png": "assets/town2x/interiors/fern/walls.png",
    "furniture": [
     {
-     "id": "bed",
+     "id": "bed_1",
      "label": "Bed",
      "x": 24,
      "y": 120,
      "w": 96,
      "h": 128,
-     "png": "assets/town2x/interiors/fern/bed.png"
+     "png": "assets/town2x/interiors/fern/bed_1.png"
+    },
+    {
+     "id": "bed_2",
+     "label": "Bed",
+     "x": 136,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/fern/bed_2.png"
+    },
+    {
+     "id": "bed_3",
+     "label": "Bed",
+     "x": 248,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/fern/bed_3.png"
+    },
+    {
+     "id": "bed_4",
+     "label": "Bed",
+     "x": 360,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/fern/bed_4.png"
+    },
+    {
+     "id": "bed_5",
+     "label": "Bed",
+     "x": 472,
+     "y": 120,
+     "w": 96,
+     "h": 128,
+     "png": "assets/town2x/interiors/fern/bed_5.png"
     },
     {
      "id": "stove",
      "label": "Stove",
-     "x": 264,
+     "x": 600,
      "y": 120,
      "w": 80,
      "h": 80,
@@ -289,7 +379,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "wardrobe",
      "label": "Wardrobe",
-     "x": 496,
+     "x": 696,
      "y": 120,
      "w": 80,
      "h": 96,
@@ -298,29 +388,11 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "table",
      "label": "Table",
-     "x": 248,
-     "y": 288,
+     "x": 664,
+     "y": 320,
      "w": 104,
      "h": 64,
      "png": "assets/town2x/interiors/fern/table.png"
-    },
-    {
-     "id": "bookshelf",
-     "label": "Bookshelf",
-     "x": 512,
-     "y": 250,
-     "w": 64,
-     "h": 96,
-     "png": "assets/town2x/interiors/fern/bookshelf.png"
-    },
-    {
-     "id": "chest",
-     "label": "Chest",
-     "x": 136,
-     "y": 120,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/fern/chest.png"
     }
    ]
   },
