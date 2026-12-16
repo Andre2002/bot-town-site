@@ -930,94 +930,76 @@
    "walls_png": "assets/town2x/interiors/workshop/walls.png",
    "furniture": [
     {
-     "id": "workbench",
-     "label": "Workbench",
+     "id": "tool_rack",
+     "label": "Tool wall",
      "x": 24,
      "y": 120,
      "w": 160,
-     "h": 80,
-     "png": "assets/town2x/interiors/workshop/workbench.png"
-    },
-    {
-     "id": "tool_rack",
-     "label": "Tool rack",
-     "x": 208,
-     "y": 120,
-     "w": 96,
      "h": 72,
      "png": "assets/town2x/interiors/workshop/tool_rack.png"
     },
     {
-     "id": "workbench_b",
-     "label": "Workbench",
-     "x": 328,
+     "id": "parts_shelf",
+     "label": "Parts shelf",
+     "x": 208,
+     "y": 120,
+     "w": 128,
+     "h": 88,
+     "png": "assets/town2x/interiors/workshop/parts_shelf.png"
+    },
+    {
+     "id": "tool_rack_b",
+     "label": "Tool wall",
+     "x": 360,
      "y": 120,
      "w": 160,
-     "h": 80,
+     "h": 72,
+     "png": "assets/town2x/interiors/workshop/tool_rack_b.png"
+    },
+    {
+     "id": "parts_shelf_b",
+     "label": "Parts shelf",
+     "x": 544,
+     "y": 120,
+     "w": 128,
+     "h": 88,
+     "png": "assets/town2x/interiors/workshop/parts_shelf_b.png"
+    },
+    {
+     "id": "cabinet",
+     "label": "Supply cabinet",
+     "x": 736,
+     "y": 120,
+     "w": 96,
+     "h": 96,
+     "png": "assets/town2x/interiors/workshop/cabinet.png"
+    },
+    {
+     "id": "workbench",
+     "label": "Worktable",
+     "x": 88,
+     "y": 296,
+     "w": 144,
+     "h": 72,
+     "png": "assets/town2x/interiors/workshop/workbench.png"
+    },
+    {
+     "id": "workbench_b",
+     "label": "Worktable",
+     "x": 356,
+     "y": 296,
+     "w": 144,
+     "h": 72,
      "png": "assets/town2x/interiors/workshop/workbench_b.png"
     },
     {
-     "id": "grindstone",
-     "label": "Grindstone",
-     "x": 512,
-     "y": 120,
-     "w": 72,
-     "h": 64,
-     "png": "assets/town2x/interiors/workshop/grindstone.png"
-    },
-    {
-     "id": "water_barrel",
-     "label": "Quench barrel",
-     "x": 608,
-     "y": 120,
-     "w": 56,
-     "h": 64,
-     "png": "assets/town2x/interiors/workshop/water_barrel.png"
-    },
-    {
-     "id": "forge",
-     "label": "Forge",
-     "x": 728,
-     "y": 120,
-     "w": 104,
-     "h": 104,
-     "png": "assets/town2x/interiors/workshop/forge.png"
-    },
-    {
-     "id": "anvil",
-     "label": "Anvil",
-     "x": 544,
+     "id": "workbench_c",
+     "label": "Worktable",
+     "x": 624,
      "y": 296,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/workshop/anvil.png"
-    },
-    {
-     "id": "anvil_b",
-     "label": "Anvil",
-     "x": 704,
-     "y": 296,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/workshop/anvil_b.png"
-    },
-    {
-     "id": "lumber",
-     "label": "Lumber stack",
-     "x": 24,
-     "y": 320,
-     "w": 88,
-     "h": 96,
-     "png": "assets/town2x/interiors/workshop/lumber.png"
-    },
-    {
-     "id": "sawhorse",
-     "label": "Sawhorse",
-     "x": 160,
-     "y": 336,
-     "w": 96,
-     "h": 56,
-     "png": "assets/town2x/interiors/workshop/sawhorse.png"
+     "w": 144,
+     "h": 72,
+     "png": "assets/town2x/interiors/workshop/workbench_c.png"
     }
    ]
   },
