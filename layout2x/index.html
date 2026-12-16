@@ -319,7 +319,7 @@ const ovl = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a
 function roomSolids(r) {
   const w = r.w, h = r.h, ws = r.walls, ex = r.exit;
   return [{ x: 0, y: 0, w, h: ws.back }, { x: 0, y: 0, w: ws.side, h }, { x: w - ws.side, y: 0, w: ws.side, h },
-    { x: 0, y: h - ws.bottom, w: ex.x, h: ws.bottom }, { x: ex.x + ex.w, y: h - ws.bottom, w: w - ex.x - ex.w, h: ws.bottom }, ...r.furniture];
+    { x: 0, y: h - ws.bottom, w: ex.x, h: ws.bottom }, { x: ex.x + ex.w, y: h - ws.bottom, w: w - ex.x - ex.w, h: ws.bottom }, ...r.furniture, ...(r.solids || [])];
 }
 const roomOk = (r, x, y) => { const f = { x: x - FOOT.w / 2, y: y - FOOT.h, w: FOOT.w, h: FOOT.h }; return !roomSolids(r).some(s => ovl(f, s)); };
 function slide(pos, dx, dy, ok) {  // pixel-exact: x then y, stopping at the first blocked pixel so the sprite ends flush against what it hit
