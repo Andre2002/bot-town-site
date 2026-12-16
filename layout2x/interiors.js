@@ -936,13 +936,40 @@ window.TOWN_INTERIORS = /*JSON*/
    "walls_png": "assets/town2x/interiors/hall/walls.png",
    "furniture": [
     {
-     "id": "chief_desk",
-     "label": "Chief's desk",
-     "x": 704,
-     "y": 120,
-     "w": 224,
-     "h": 96,
-     "png": "assets/town2x/interiors/hall/chief_desk.png"
+     "id": "records_l0",
+     "label": "Records shelf",
+     "x": 88,
+     "y": 336,
+     "w": 256,
+     "h": 64,
+     "png": "assets/town2x/interiors/hall/records_l0.png"
+    },
+    {
+     "id": "records_l1",
+     "label": "Records shelf",
+     "x": 88,
+     "y": 488,
+     "w": 256,
+     "h": 64,
+     "png": "assets/town2x/interiors/hall/records_l1.png"
+    },
+    {
+     "id": "records_r0",
+     "label": "Records shelf",
+     "x": 1288,
+     "y": 336,
+     "w": 256,
+     "h": 64,
+     "png": "assets/town2x/interiors/hall/records_r0.png"
+    },
+    {
+     "id": "records_r1",
+     "label": "Records shelf",
+     "x": 1288,
+     "y": 488,
+     "w": 256,
+     "h": 64,
+     "png": "assets/town2x/interiors/hall/records_r1.png"
     },
     {
      "id": "bookcase_l",
@@ -963,65 +990,56 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/hall/bookcase_r.png"
     },
     {
-     "id": "records_l",
-     "label": "Records shelf",
-     "x": 336,
+     "id": "archive_l",
+     "label": "Records wall",
+     "x": 304,
      "y": 120,
-     "w": 128,
-     "h": 96,
-     "png": "assets/town2x/interiors/hall/records_l.png"
+     "w": 320,
+     "h": 72,
+     "png": "assets/town2x/interiors/hall/archive_l.png"
     },
     {
-     "id": "records_r",
-     "label": "Records shelf",
-     "x": 1280,
+     "id": "archive_r",
+     "label": "Records wall",
+     "x": 1008,
      "y": 120,
-     "w": 128,
-     "h": 96,
-     "png": "assets/town2x/interiors/hall/records_r.png"
+     "w": 320,
+     "h": 72,
+     "png": "assets/town2x/interiors/hall/archive_r.png"
+    },
+    {
+     "id": "chief_desk",
+     "label": "Chief's desk",
+     "x": 704,
+     "y": 256,
+     "w": 224,
+     "h": 88,
+     "png": "assets/town2x/interiors/hall/chief_desk.png"
     },
     {
      "id": "council_table",
      "label": "Meeting table",
      "x": 576,
-     "y": 416,
+     "y": 488,
      "w": 480,
      "h": 112,
      "png": "assets/town2x/interiors/hall/council_table.png"
     },
     {
-     "id": "chest_l",
-     "label": "Records chest",
-     "x": 280,
-     "y": 480,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/hall/chest_l.png"
-    },
-    {
-     "id": "chest_r",
-     "label": "Records chest",
-     "x": 1320,
-     "y": 480,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/hall/chest_r.png"
-    },
-    {
      "id": "notice_board",
      "label": "Notice board",
      "x": 24,
-     "y": 480,
-     "w": 64,
+     "y": 640,
+     "w": 56,
      "h": 120,
      "png": "assets/town2x/interiors/hall/notice_board.png"
     },
     {
      "id": "map_board",
      "label": "Town map",
-     "x": 1544,
-     "y": 480,
-     "w": 64,
+     "x": 1552,
+     "y": 640,
+     "w": 56,
      "h": 120,
      "png": "assets/town2x/interiors/hall/map_board.png"
     }
@@ -1397,73 +1415,118 @@ window.TOWN_INTERIORS = /*JSON*/
    "walls_png": "assets/town2x/interiors/library/walls.png",
    "furniture": [
     {
-     "id": "shelf_a",
-     "label": "Bookshelf",
+     "id": "stack_00",
+     "label": "Bookshelf row",
+     "x": 56,
+     "y": 240,
+     "w": 240,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/stack_00.png"
+    },
+    {
+     "id": "stack_01",
+     "label": "Bookshelf row",
+     "x": 56,
+     "y": 376,
+     "w": 240,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/stack_01.png"
+    },
+    {
+     "id": "stack_02",
+     "label": "Bookshelf row",
+     "x": 56,
+     "y": 512,
+     "w": 240,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/stack_02.png"
+    },
+    {
+     "id": "stack_10",
+     "label": "Bookshelf row",
+     "x": 344,
+     "y": 240,
+     "w": 240,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/stack_10.png"
+    },
+    {
+     "id": "stack_11",
+     "label": "Bookshelf row",
+     "x": 344,
+     "y": 376,
+     "w": 240,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/stack_11.png"
+    },
+    {
+     "id": "stack_12",
+     "label": "Bookshelf row",
+     "x": 344,
+     "y": 512,
+     "w": 240,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/stack_12.png"
+    },
+    {
+     "id": "wall_shelves_l",
+     "label": "Wall bookshelves",
      "x": 24,
      "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/library/shelf_a.png"
-    },
-    {
-     "id": "shelf_b",
-     "label": "Bookshelf",
-     "x": 528,
-     "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/library/shelf_b.png"
-    },
-    {
-     "id": "shelf_c",
-     "label": "Bookshelf",
-     "x": 1032,
-     "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/library/shelf_c.png"
-    },
-    {
-     "id": "reading_table",
-     "label": "Reading table",
-     "x": 512,
-     "y": 304,
-     "w": 160,
+     "w": 432,
      "h": 72,
-     "png": "assets/town2x/interiors/library/reading_table.png"
+     "png": "assets/town2x/interiors/library/wall_shelves_l.png"
     },
     {
-     "id": "desk",
-     "label": "Librarian's desk",
-     "x": 24,
+     "id": "wall_shelves_r",
+     "label": "Wall bookshelves",
+     "x": 728,
+     "y": 120,
+     "w": 432,
+     "h": 72,
+     "png": "assets/town2x/interiors/library/wall_shelves_r.png"
+    },
+    {
+     "id": "lectern",
+     "label": "Lectern",
+     "x": 560,
+     "y": 128,
+     "w": 64,
+     "h": 64,
+     "png": "assets/town2x/interiors/library/lectern.png"
+    },
+    {
+     "id": "reading_a",
+     "label": "Reading table",
+     "x": 664,
      "y": 288,
-     "w": 96,
+     "w": 176,
      "h": 80,
-     "png": "assets/town2x/interiors/library/desk.png"
+     "png": "assets/town2x/interiors/library/reading_a.png"
     },
     {
-     "id": "shelf_d",
-     "label": "Bookshelf",
-     "x": 200,
-     "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/library/shelf_d.png"
+     "id": "reading_b",
+     "label": "Reading table",
+     "x": 664,
+     "y": 448,
+     "w": 176,
+     "h": 80,
+     "png": "assets/town2x/interiors/library/reading_b.png"
     },
     {
-     "id": "shelf_e",
-     "label": "Bookshelf",
-     "x": 856,
-     "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/library/shelf_e.png"
+     "id": "librarian",
+     "label": "Librarian's desk",
+     "x": 984,
+     "y": 256,
+     "w": 160,
+     "h": 80,
+     "png": "assets/town2x/interiors/library/librarian.png"
     },
     {
      "id": "writing_desk",
      "label": "Writing desk",
-     "x": 952,
-     "y": 304,
+     "x": 1024,
+     "y": 440,
      "w": 128,
      "h": 72,
      "png": "assets/town2x/interiors/library/writing_desk.png"
@@ -1494,67 +1557,85 @@ window.TOWN_INTERIORS = /*JSON*/
    "walls_png": "assets/town2x/interiors/mage_shop/walls.png",
    "furniture": [
     {
-     "id": "counter",
-     "label": "Shop counter",
-     "x": 336,
-     "y": 120,
-     "w": 192,
-     "h": 88,
-     "png": "assets/town2x/interiors/mage_shop/counter.png"
-    },
-    {
      "id": "potion_shelf",
      "label": "Potion shelf",
      "x": 24,
      "y": 120,
-     "w": 96,
-     "h": 88,
+     "w": 176,
+     "h": 80,
      "png": "assets/town2x/interiors/mage_shop/potion_shelf.png"
     },
     {
-     "id": "crystal_ball",
-     "label": "Crystal ball table",
-     "x": 400,
-     "y": 288,
-     "w": 80,
-     "h": 64,
-     "png": "assets/town2x/interiors/mage_shop/crystal_ball.png"
+     "id": "back_shelf",
+     "label": "Shelf of wares",
+     "x": 272,
+     "y": 120,
+     "w": 224,
+     "h": 72,
+     "png": "assets/town2x/interiors/mage_shop/back_shelf.png"
     },
     {
-     "id": "lectern",
-     "label": "Spellbook lectern",
-     "x": 704,
-     "y": 264,
-     "w": 72,
-     "h": 80,
-     "png": "assets/town2x/interiors/mage_shop/lectern.png"
+     "id": "counter",
+     "label": "Shop counter",
+     "x": 288,
+     "y": 240,
+     "w": 192,
+     "h": 56,
+     "png": "assets/town2x/interiors/mage_shop/counter.png"
     },
     {
      "id": "cauldron",
-     "label": "Cauldron",
-     "x": 24,
-     "y": 296,
-     "w": 88,
-     "h": 88,
+     "label": "Brewing cauldron",
+     "x": 48,
+     "y": 248,
+     "w": 96,
+     "h": 80,
      "png": "assets/town2x/interiors/mage_shop/cauldron.png"
     },
     {
-     "id": "herb_rack",
-     "label": "Herb rack",
-     "x": 712,
-     "y": 120,
+     "id": "ingredient_bench",
+     "label": "Ingredient bench",
+     "x": 160,
+     "y": 272,
      "w": 64,
-     "h": 88,
+     "h": 56,
+     "png": "assets/town2x/interiors/mage_shop/ingredient_bench.png"
+    },
+    {
+     "id": "herb_rack",
+     "label": "Herb drying rack",
+     "x": 560,
+     "y": 120,
+     "w": 96,
+     "h": 64,
      "png": "assets/town2x/interiors/mage_shop/herb_rack.png"
     },
     {
-     "id": "map_table",
-     "label": "Map table",
-     "x": 544,
-     "y": 296,
-     "w": 128,
+     "id": "spellbook",
+     "label": "Spellbook lectern",
+     "x": 696,
+     "y": 120,
+     "w": 72,
      "h": 72,
-     "png": "assets/town2x/interiors/mage_shop/map_table.png"
+     "png": "assets/town2x/interiors/mage_shop/spellbook.png"
+    },
+    {
+     "id": "enchant_circle",
+     "label": "Enchanting circle",
+     "x": 536,
+     "y": 272,
+     "w": 64,
+     "h": 48,
+     "png": "assets/town2x/interiors/mage_shop/enchant_circle.png"
+    },
+    {
+     "id": "crystal_ball",
+     "label": "Scrying crystal",
+     "x": 672,
+     "y": 256,
+     "w": 80,
+     "h": 64,
+     "png": "assets/town2x/interiors/mage_shop/crystal_ball.png"
     }
    ]
   },
@@ -1583,7 +1664,7 @@ window.TOWN_INTERIORS = /*JSON*/
    "furniture": [
     {
      "id": "cabinet",
-     "label": "Fume cabinet",
+     "label": "Glass cabinet",
      "x": 24,
      "y": 120,
      "w": 80,
@@ -1591,58 +1672,58 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/lab/cabinet.png"
     },
     {
-     "id": "bench",
-     "label": "Analysis bench",
-     "x": 296,
+     "id": "brew_bench",
+     "label": "Brewing bench",
+     "x": 256,
      "y": 120,
-     "w": 208,
-     "h": 80,
-     "png": "assets/town2x/interiors/lab/bench.png"
-    },
-    {
-     "id": "machine",
-     "label": "Machine",
-     "x": 680,
-     "y": 120,
-     "w": 96,
-     "h": 112,
-     "png": "assets/town2x/interiors/lab/machine.png"
-    },
-    {
-     "id": "centre_table",
-     "label": "Test table",
-     "x": 344,
-     "y": 288,
-     "w": 112,
+     "w": 288,
      "h": 72,
-     "png": "assets/town2x/interiors/lab/centre_table.png"
+     "png": "assets/town2x/interiors/lab/brew_bench.png"
+    },
+    {
+     "id": "furnace",
+     "label": "Furnace and still",
+     "x": 672,
+     "y": 120,
+     "w": 104,
+     "h": 112,
+     "png": "assets/town2x/interiors/lab/furnace.png"
+    },
+    {
+     "id": "bench_a",
+     "label": "Workbench",
+     "x": 120,
+     "y": 256,
+     "w": 208,
+     "h": 64,
+     "png": "assets/town2x/interiors/lab/bench_a.png"
+    },
+    {
+     "id": "bench_b",
+     "label": "Workbench",
+     "x": 472,
+     "y": 256,
+     "w": 208,
+     "h": 64,
+     "png": "assets/town2x/interiors/lab/bench_b.png"
     },
     {
      "id": "sink",
      "label": "Sink",
      "x": 24,
-     "y": 280,
+     "y": 272,
      "w": 64,
-     "h": 88,
+     "h": 80,
      "png": "assets/town2x/interiors/lab/sink.png"
     },
     {
-     "id": "jar_crate",
-     "label": "Crate of jars",
-     "x": 704,
-     "y": 296,
-     "w": 72,
-     "h": 64,
-     "png": "assets/town2x/interiors/lab/jar_crate.png"
-    },
-    {
-     "id": "brew_bench",
-     "label": "Brewing bench",
-     "x": 512,
-     "y": 120,
-     "w": 160,
-     "h": 72,
-     "png": "assets/town2x/interiors/lab/brew_bench.png"
+     "id": "test_table",
+     "label": "Test table",
+     "x": 688,
+     "y": 288,
+     "w": 80,
+     "h": 56,
+     "png": "assets/town2x/interiors/lab/test_table.png"
     }
    ]
   },
@@ -1807,62 +1888,62 @@ window.TOWN_INTERIORS = /*JSON*/
      "label": "Paint shelf",
      "x": 24,
      "y": 120,
-     "w": 128,
-     "h": 88,
+     "w": 144,
+     "h": 80,
      "png": "assets/town2x/interiors/spare_w1/paint_shelf.png"
     },
     {
-     "id": "layout_table",
-     "label": "Layout table",
-     "x": 360,
+     "id": "sketch_wall",
+     "label": "Sketch wall",
+     "x": 224,
      "y": 120,
-     "w": 176,
-     "h": 80,
-     "png": "assets/town2x/interiors/spare_w1/layout_table.png"
+     "w": 224,
+     "h": 48,
+     "png": "assets/town2x/interiors/spare_w1/sketch_wall.png"
     },
     {
      "id": "canvas_rack",
      "label": "Canvas rack",
-     "x": 760,
+     "x": 720,
      "y": 120,
-     "w": 56,
+     "w": 96,
      "h": 96,
      "png": "assets/town2x/interiors/spare_w1/canvas_rack.png"
     },
     {
+     "id": "easel",
+     "label": "Easel",
+     "x": 48,
+     "y": 272,
+     "w": 72,
+     "h": 88,
+     "png": "assets/town2x/interiors/spare_w1/easel.png"
+    },
+    {
+     "id": "layout_table",
+     "label": "Layout table",
+     "x": 192,
+     "y": 256,
+     "w": 192,
+     "h": 72,
+     "png": "assets/town2x/interiors/spare_w1/layout_table.png"
+    },
+    {
      "id": "animation_desk",
      "label": "Animation desk",
-     "x": 360,
-     "y": 288,
-     "w": 112,
+     "x": 552,
+     "y": 256,
+     "w": 128,
      "h": 72,
      "png": "assets/town2x/interiors/spare_w1/animation_desk.png"
     },
     {
-     "id": "easel",
-     "label": "Easel",
-     "x": 24,
-     "y": 280,
-     "w": 72,
-     "h": 96,
-     "png": "assets/town2x/interiors/spare_w1/easel.png"
-    },
-    {
-     "id": "paper_crate",
-     "label": "Paper crate",
-     "x": 752,
-     "y": 296,
-     "w": 64,
-     "h": 56,
-     "png": "assets/town2x/interiors/spare_w1/paper_crate.png"
-    },
-    {
      "id": "drafting_desk",
      "label": "Drafting desk",
-     "x": 584,
+     "x": 712,
      "y": 288,
-     "w": 128,
-     "h": 72,
+     "w": 104,
+     "h": 80,
      "png": "assets/town2x/interiors/spare_w1/drafting_desk.png"
     }
    ]
