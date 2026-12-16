@@ -1116,19 +1116,19 @@ window.TOWN_INTERIORS = /*JSON*/
    "w": 1136,
    "h": 640,
    "walls": {
-    "side": 38,
-    "bottom": 84,
-    "back": 216
+    "side": 34,
+    "bottom": 40,
+    "back": 184
    },
    "exit": {
-    "x": 504,
-    "y": 556,
-    "w": 128,
-    "h": 84
+    "x": 534,
+    "y": 600,
+    "w": 64,
+    "h": 40
    },
    "spawn": {
-    "x": 568,
-    "y": 540
+    "x": 566,
+    "y": 584
    },
    "floor_png": "assets/town2x/interiors/pub/floor.png",
    "walls_png": "assets/town2x/interiors/pub/walls.png",
@@ -1137,328 +1137,209 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "fireplace",
      "label": "Fireplace",
-     "x": 188,
-     "y": 216,
-     "w": 140,
-     "h": 10,
+     "x": 139,
+     "y": 184,
+     "w": 132,
+     "h": 34,
      "png": "assets/town2x/interiors/pub/fireplace.png"
     },
     {
      "id": "bar",
-     "label": "Bar counter",
-     "x": 410,
-     "y": 216,
-     "w": 320,
-     "h": 74,
-     "png": "assets/town2x/interiors/pub/bar.png"
+     "label": "Bar counter (barkeep behind)",
+     "x": 371,
+     "y": 240,
+     "w": 392,
+     "h": 56,
+     "png": "assets/town2x/interiors/pub/bar.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/bar.png",
+     "cut": {
+      "x": 369,
+      "y": 200,
+      "w": 396,
+      "h": 98
+     }
     },
     {
      "id": "barrels",
      "label": "Barrels",
-     "x": 730,
-     "y": 216,
-     "w": 208,
-     "h": 10,
+     "x": 775,
+     "y": 184,
+     "w": 304,
+     "h": 45,
      "png": "assets/town2x/interiors/pub/barrels.png"
-    },
-    {
-     "id": "crates",
-     "label": "Crates",
-     "x": 940,
-     "y": 216,
-     "w": 66,
-     "h": 68,
-     "png": "assets/town2x/interiors/pub/crates.png"
     },
     {
      "id": "table_a",
      "label": "Table",
-     "x": 172,
-     "y": 260,
-     "w": 100,
-     "h": 78,
-     "png": "assets/town2x/interiors/pub/table_a.png"
+     "x": 90,
+     "y": 360,
+     "w": 118,
+     "h": 58,
+     "png": "assets/town2x/interiors/pub/table_a.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/table_a.png",
+     "cut": {
+      "x": 88,
+      "y": 326,
+      "w": 122,
+      "h": 94
+     }
     },
     {
      "id": "table_b",
      "label": "Table",
-     "x": 836,
-     "y": 286,
-     "w": 100,
-     "h": 76,
-     "png": "assets/town2x/interiors/pub/table_b.png"
+     "x": 279,
+     "y": 360,
+     "w": 118,
+     "h": 58,
+     "png": "assets/town2x/interiors/pub/table_b.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/table_b.png",
+     "cut": {
+      "x": 277,
+      "y": 326,
+      "w": 122,
+      "h": 94
+     }
     },
     {
      "id": "table_c",
      "label": "Table",
-     "x": 348,
-     "y": 362,
-     "w": 98,
-     "h": 80,
-     "png": "assets/town2x/interiors/pub/table_c.png"
+     "x": 326,
+     "y": 499,
+     "w": 118,
+     "h": 58,
+     "png": "assets/town2x/interiors/pub/table_c.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/table_c.png",
+     "cut": {
+      "x": 324,
+      "y": 465,
+      "w": 122,
+      "h": 94
+     }
     },
     {
      "id": "table_d",
      "label": "Table",
-     "x": 668,
-     "y": 380,
-     "w": 98,
-     "h": 80,
-     "png": "assets/town2x/interiors/pub/table_d.png"
+     "x": 741,
+     "y": 360,
+     "w": 118,
+     "h": 58,
+     "png": "assets/town2x/interiors/pub/table_d.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/table_d.png",
+     "cut": {
+      "x": 739,
+      "y": 326,
+      "w": 122,
+      "h": 94
+     }
     },
     {
      "id": "table_e",
      "label": "Table",
-     "x": 954,
-     "y": 418,
-     "w": 100,
-     "h": 84,
-     "png": "assets/town2x/interiors/pub/table_e.png"
+     "x": 930,
+     "y": 360,
+     "w": 118,
+     "h": 58,
+     "png": "assets/town2x/interiors/pub/table_e.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/table_e.png",
+     "cut": {
+      "x": 928,
+      "y": 326,
+      "w": 122,
+      "h": 94
+     }
     },
     {
-     "id": "piano",
-     "label": "Piano",
-     "x": 44,
-     "y": 372,
-     "w": 108,
-     "h": 150,
-     "png": "assets/town2x/interiors/pub/piano.png"
-    },
-    {
-     "id": "piano_bench",
-     "label": "Piano bench",
-     "x": 152,
-     "y": 472,
-     "w": 40,
-     "h": 50,
-     "png": "assets/town2x/interiors/pub/piano_bench.png"
+     "id": "table_f",
+     "label": "Table",
+     "x": 774,
+     "y": 499,
+     "w": 118,
+     "h": 58,
+     "png": "assets/town2x/interiors/pub/table_f.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/table_f.png",
+     "cut": {
+      "x": 772,
+      "y": 465,
+      "w": 122,
+      "h": 94
+     }
     }
    ],
    "solids": [
     {
-     "id": "wall_l0",
-     "x": 0,
-     "y": 216,
-     "w": 135,
-     "h": 24
+     "id": "firewood",
+     "x": 46,
+     "y": 184,
+     "w": 90,
+     "h": 20
     },
     {
-     "id": "wall_r0",
-     "x": 1012,
-     "y": 216,
-     "w": 124,
-     "h": 24
+     "id": "bottle_shelves",
+     "x": 378,
+     "y": 184,
+     "w": 172,
+     "h": 6
     },
     {
-     "id": "wall_l1",
-     "x": 0,
-     "y": 240,
-     "w": 128,
-     "h": 24
+     "id": "mug_cupboard",
+     "x": 582,
+     "y": 184,
+     "w": 180,
+     "h": 16
     },
     {
-     "id": "wall_r1",
-     "x": 1018,
-     "y": 240,
-     "w": 118,
-     "h": 24
+     "id": "bucket",
+     "x": 1062,
+     "y": 214,
+     "w": 34,
+     "h": 36
     },
     {
-     "id": "wall_l2",
-     "x": 0,
-     "y": 264,
-     "w": 120,
-     "h": 24
-    },
-    {
-     "id": "wall_r2",
-     "x": 1025,
-     "y": 264,
-     "w": 111,
-     "h": 24
-    },
-    {
-     "id": "wall_l3",
-     "x": 0,
-     "y": 288,
-     "w": 113,
-     "h": 24
-    },
-    {
-     "id": "wall_r3",
-     "x": 1032,
-     "y": 288,
-     "w": 104,
-     "h": 24
-    },
-    {
-     "id": "wall_l4",
-     "x": 0,
-     "y": 312,
-     "w": 106,
-     "h": 24
-    },
-    {
-     "id": "wall_r4",
-     "x": 1039,
-     "y": 312,
-     "w": 97,
-     "h": 24
-    },
-    {
-     "id": "wall_l5",
-     "x": 0,
-     "y": 336,
-     "w": 99,
-     "h": 24
-    },
-    {
-     "id": "wall_r5",
-     "x": 1045,
-     "y": 336,
-     "w": 91,
-     "h": 24
-    },
-    {
-     "id": "wall_l6",
-     "x": 0,
-     "y": 360,
-     "w": 92,
-     "h": 24
-    },
-    {
-     "id": "wall_r6",
-     "x": 1052,
-     "y": 360,
-     "w": 84,
-     "h": 24
-    },
-    {
-     "id": "wall_l7",
-     "x": 0,
-     "y": 384,
-     "w": 84,
-     "h": 24
-    },
-    {
-     "id": "wall_r7",
-     "x": 1059,
-     "y": 384,
-     "w": 77,
-     "h": 24
-    },
-    {
-     "id": "wall_l8",
-     "x": 0,
-     "y": 408,
-     "w": 77,
-     "h": 24
-    },
-    {
-     "id": "wall_r8",
-     "x": 1065,
-     "y": 408,
-     "w": 71,
-     "h": 24
-    },
-    {
-     "id": "wall_l9",
-     "x": 0,
-     "y": 432,
-     "w": 70,
-     "h": 24
-    },
-    {
-     "id": "wall_r9",
-     "x": 1072,
-     "y": 432,
-     "w": 64,
-     "h": 24
-    },
-    {
-     "id": "wall_l10",
-     "x": 0,
-     "y": 456,
-     "w": 63,
-     "h": 24
-    },
-    {
-     "id": "wall_r10",
-     "x": 1079,
-     "y": 456,
-     "w": 57,
-     "h": 24
-    },
-    {
-     "id": "wall_l11",
-     "x": 0,
-     "y": 480,
-     "w": 56,
-     "h": 24
-    },
-    {
-     "id": "wall_r11",
-     "x": 1085,
-     "y": 480,
-     "w": 51,
-     "h": 24
-    },
-    {
-     "id": "wall_l12",
-     "x": 0,
-     "y": 504,
+     "id": "lute",
+     "x": 36,
+     "y": 500,
      "w": 48,
      "h": 24
     },
     {
-     "id": "wall_r12",
-     "x": 1092,
-     "y": 504,
-     "w": 44,
-     "h": 24
+     "id": "drum",
+     "x": 40,
+     "y": 550,
+     "w": 50,
+     "h": 40
     },
     {
-     "id": "wall_l13",
-     "x": 0,
-     "y": 528,
-     "w": 41,
-     "h": 24
-    },
-    {
-     "id": "wall_r13",
-     "x": 1099,
-     "y": 528,
-     "w": 37,
-     "h": 24
-    },
-    {
-     "id": "wall_l14",
-     "x": 0,
-     "y": 552,
-     "w": 40,
-     "h": 4
-    },
-    {
-     "id": "wall_r14",
-     "x": 1100,
-     "y": 552,
-     "w": 36,
-     "h": 4
-    },
-    {
-     "id": "firewood",
-     "x": 130,
-     "y": 224,
-     "w": 40,
-     "h": 44
+     "id": "music_stand",
+     "x": 160,
+     "y": 512,
+     "w": 30,
+     "h": 22
     }
    ],
    "windows": [
     {
-     "x": 745,
-     "y": 74,
-     "w": 57,
-     "h": 54
+     "x": 80,
+     "y": 82,
+     "w": 48,
+     "h": 38
+    },
+    {
+     "x": 287,
+     "y": 82,
+     "w": 43,
+     "h": 38
+    },
+    {
+     "x": 828,
+     "y": 82,
+     "w": 44,
+     "h": 38
+    },
+    {
+     "x": 1005,
+     "y": 82,
+     "w": 37,
+     "h": 38
     }
    ]
   },
