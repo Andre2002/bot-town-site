@@ -127,14 +127,14 @@ window.TOWN_ASSETS = /*JSON*/
    "png": "assets/town2x/slots/tbd.png",
    "footprint": {
     "x": 2138,
-    "y": 160,
-    "w": 480,
-    "h": 420
+    "y": 144,
+    "w": 720,
+    "h": 540
    },
    "door": null,
    "anchor": {
-    "x": 2378,
-    "y": 580
+    "x": 2498,
+    "y": 684
    }
   },
   {

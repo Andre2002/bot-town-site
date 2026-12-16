@@ -39,8 +39,8 @@ window.TOWN2X = /*JSON*/
    "label": "TBD (open lot)",
    "x": 2106,
    "y": 96,
-   "w": 560,
-   "h": 560
+   "w": 784,
+   "h": 588
   },
   {
    "id": "pub",
@@ -289,10 +289,10 @@ window.TOWN2X = /*JSON*/
    "kind": "lot",
    "district": "tbd",
    "img": null,
-   "w": 480,
-   "h": 420,
+   "w": 720,
+   "h": 540,
    "x": 2138,
-   "y": 160,
+   "y": 144,
    "status": "lot"
   },
   {

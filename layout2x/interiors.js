@@ -1024,24 +1024,6 @@ window.TOWN_INTERIORS = /*JSON*/
      "w": 72,
      "h": 120,
      "png": "assets/town2x/interiors/hall/hearth.png"
-    },
-    {
-     "id": "bench_l",
-     "label": "Bench",
-     "x": 264,
-     "y": 736,
-     "w": 192,
-     "h": 56,
-     "png": "assets/town2x/interiors/hall/bench_l.png"
-    },
-    {
-     "id": "bench_r",
-     "label": "Bench",
-     "x": 1176,
-     "y": 736,
-     "w": 192,
-     "h": 56,
-     "png": "assets/town2x/interiors/hall/bench_r.png"
     }
    ]
   },
@@ -1460,15 +1442,6 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/library/desk.png"
     },
     {
-     "id": "armchair",
-     "label": "Armchair",
-     "x": 1080,
-     "y": 296,
-     "w": 80,
-     "h": 80,
-     "png": "assets/town2x/interiors/library/armchair.png"
-    },
-    {
      "id": "shelf_d",
      "label": "Bookshelf",
      "x": 200,
@@ -1487,20 +1460,20 @@ window.TOWN_INTERIORS = /*JSON*/
      "png": "assets/town2x/interiors/library/shelf_e.png"
     },
     {
-     "id": "nook",
-     "label": "Reading nook",
-     "x": 200,
-     "y": 504,
+     "id": "writing_desk",
+     "label": "Writing desk",
+     "x": 952,
+     "y": 304,
      "w": 128,
      "h": 72,
-     "png": "assets/town2x/interiors/library/nook.png"
+     "png": "assets/town2x/interiors/library/writing_desk.png"
     }
    ]
   },
   {
    "id": "mage_shop",
    "label": "Mage shop",
-   "w": 600,
+   "w": 800,
    "h": 448,
    "walls": {
     "side": 24,
@@ -1508,13 +1481,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 163,
+    "x": 225,
     "y": 424,
     "w": 63,
     "h": 24
    },
    "spawn": {
-    "x": 194,
+    "x": 256,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/mage_shop/floor.png",
@@ -1523,7 +1496,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "counter",
      "label": "Shop counter",
-     "x": 232,
+     "x": 336,
      "y": 120,
      "w": 192,
      "h": 88,
@@ -1541,7 +1514,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "crystal_ball",
      "label": "Crystal ball table",
-     "x": 288,
+     "x": 400,
      "y": 288,
      "w": 80,
      "h": 64,
@@ -1550,7 +1523,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "lectern",
      "label": "Spellbook lectern",
-     "x": 504,
+     "x": 704,
      "y": 264,
      "w": 72,
      "h": 80,
@@ -1568,18 +1541,27 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "herb_rack",
      "label": "Herb rack",
-     "x": 512,
+     "x": 712,
      "y": 120,
      "w": 64,
      "h": 88,
      "png": "assets/town2x/interiors/mage_shop/herb_rack.png"
+    },
+    {
+     "id": "map_table",
+     "label": "Map table",
+     "x": 544,
+     "y": 296,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/mage_shop/map_table.png"
     }
    ]
   },
   {
    "id": "lab",
    "label": "Lab",
-   "w": 600,
+   "w": 800,
    "h": 448,
    "walls": {
     "side": 24,
@@ -1587,13 +1569,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 265,
+    "x": 365,
     "y": 424,
     "w": 70,
     "h": 24
    },
    "spawn": {
-    "x": 300,
+    "x": 400,
     "y": 408
    },
    "floor_png": "assets/town2x/interiors/lab/floor.png",
@@ -1611,7 +1593,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "bench",
      "label": "Analysis bench",
-     "x": 200,
+     "x": 296,
      "y": 120,
      "w": 208,
      "h": 80,
@@ -1620,7 +1602,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "machine",
      "label": "Machine",
-     "x": 480,
+     "x": 680,
      "y": 120,
      "w": 96,
      "h": 112,
@@ -1629,7 +1611,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "centre_table",
      "label": "Test table",
-     "x": 248,
+     "x": 344,
      "y": 288,
      "w": 112,
      "h": 72,
@@ -1647,11 +1629,20 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "jar_crate",
      "label": "Crate of jars",
-     "x": 504,
+     "x": 704,
      "y": 296,
      "w": 72,
      "h": 64,
      "png": "assets/town2x/interiors/lab/jar_crate.png"
+    },
+    {
+     "id": "brew_bench",
+     "label": "Brewing bench",
+     "x": 512,
+     "y": 120,
+     "w": 160,
+     "h": 72,
+     "png": "assets/town2x/interiors/lab/brew_bench.png"
     }
    ]
   },
@@ -1679,83 +1670,119 @@ window.TOWN_INTERIORS = /*JSON*/
    "walls_png": "assets/town2x/interiors/workshop/walls.png",
    "furniture": [
     {
-     "id": "tool_rack",
-     "label": "Tool wall",
-     "x": 24,
+     "id": "forge",
+     "label": "Forge",
+     "x": 40,
      "y": 120,
-     "w": 160,
-     "h": 72,
-     "png": "assets/town2x/interiors/workshop/tool_rack.png"
+     "w": 104,
+     "h": 104,
+     "png": "assets/town2x/interiors/workshop/forge.png"
     },
     {
-     "id": "parts_shelf",
-     "label": "Parts shelf",
-     "x": 208,
-     "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/workshop/parts_shelf.png"
+     "id": "anvil",
+     "label": "Anvil",
+     "x": 56,
+     "y": 296,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/workshop/anvil.png"
     },
     {
-     "id": "tool_rack_b",
-     "label": "Tool wall",
-     "x": 360,
-     "y": 120,
-     "w": 160,
-     "h": 72,
-     "png": "assets/town2x/interiors/workshop/tool_rack_b.png"
+     "id": "quench",
+     "label": "Quench trough",
+     "x": 160,
+     "y": 304,
+     "w": 64,
+     "h": 48,
+     "png": "assets/town2x/interiors/workshop/quench.png"
     },
     {
-     "id": "parts_shelf_b",
-     "label": "Parts shelf",
-     "x": 544,
+     "id": "forge_b",
+     "label": "Forge",
+     "x": 312,
      "y": 120,
-     "w": 128,
-     "h": 88,
-     "png": "assets/town2x/interiors/workshop/parts_shelf_b.png"
+     "w": 104,
+     "h": 104,
+     "png": "assets/town2x/interiors/workshop/forge_b.png"
     },
     {
-     "id": "cabinet",
-     "label": "Supply cabinet",
-     "x": 736,
+     "id": "anvil_b",
+     "label": "Anvil",
+     "x": 328,
+     "y": 296,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/workshop/anvil_b.png"
+    },
+    {
+     "id": "quench_b",
+     "label": "Quench trough",
+     "x": 432,
+     "y": 304,
+     "w": 64,
+     "h": 48,
+     "png": "assets/town2x/interiors/workshop/quench_b.png"
+    },
+    {
+     "id": "forge_c",
+     "label": "Forge",
+     "x": 584,
+     "y": 120,
+     "w": 104,
+     "h": 104,
+     "png": "assets/town2x/interiors/workshop/forge_c.png"
+    },
+    {
+     "id": "anvil_c",
+     "label": "Anvil",
+     "x": 600,
+     "y": 296,
+     "w": 72,
+     "h": 56,
+     "png": "assets/town2x/interiors/workshop/anvil_c.png"
+    },
+    {
+     "id": "quench_c",
+     "label": "Quench trough",
+     "x": 704,
+     "y": 304,
+     "w": 64,
+     "h": 48,
+     "png": "assets/town2x/interiors/workshop/quench_c.png"
+    },
+    {
+     "id": "weapon_rack",
+     "label": "Weapon rack",
+     "x": 168,
      "y": 120,
      "w": 96,
-     "h": 96,
-     "png": "assets/town2x/interiors/workshop/cabinet.png"
+     "h": 72,
+     "png": "assets/town2x/interiors/workshop/weapon_rack.png"
     },
     {
-     "id": "workbench",
-     "label": "Worktable",
-     "x": 88,
-     "y": 296,
-     "w": 144,
+     "id": "weapon_rack_b",
+     "label": "Weapon rack",
+     "x": 440,
+     "y": 120,
+     "w": 96,
      "h": 72,
-     "png": "assets/town2x/interiors/workshop/workbench.png"
+     "png": "assets/town2x/interiors/workshop/weapon_rack_b.png"
     },
     {
-     "id": "workbench_b",
-     "label": "Worktable",
-     "x": 356,
-     "y": 296,
-     "w": 144,
-     "h": 72,
-     "png": "assets/town2x/interiors/workshop/workbench_b.png"
-    },
-    {
-     "id": "workbench_c",
-     "label": "Worktable",
-     "x": 624,
-     "y": 296,
-     "w": 144,
-     "h": 72,
-     "png": "assets/town2x/interiors/workshop/workbench_c.png"
+     "id": "grindstone",
+     "label": "Grindstone",
+     "x": 712,
+     "y": 120,
+     "w": 72,
+     "h": 64,
+     "png": "assets/town2x/interiors/workshop/grindstone.png"
     }
    ]
   },
   {
    "id": "spare_w1",
    "label": "Design Shop",
-   "w": 632,
+   "w": 840,
    "h": 472,
    "walls": {
     "side": 24,
@@ -1763,13 +1790,13 @@ window.TOWN_INTERIORS = /*JSON*/
     "back": 120
    },
    "exit": {
-    "x": 322,
+    "x": 440,
     "y": 448,
     "w": 70,
     "h": 24
    },
    "spawn": {
-    "x": 357,
+    "x": 475,
     "y": 432
    },
    "floor_png": "assets/town2x/interiors/spare_w1/floor.png",
@@ -1787,7 +1814,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "cutting_table",
      "label": "Cutting table",
-     "x": 248,
+     "x": 360,
      "y": 120,
      "w": 176,
      "h": 80,
@@ -1796,7 +1823,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "dress_form",
      "label": "Dress form",
-     "x": 552,
+     "x": 760,
      "y": 120,
      "w": 56,
      "h": 96,
@@ -1805,7 +1832,7 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "sewing_desk",
      "label": "Sewing desk",
-     "x": 264,
+     "x": 360,
      "y": 288,
      "w": 112,
      "h": 72,
@@ -1823,11 +1850,20 @@ window.TOWN_INTERIORS = /*JSON*/
     {
      "id": "fabric_basket",
      "label": "Fabric basket",
-     "x": 544,
+     "x": 752,
      "y": 296,
      "w": 64,
      "h": 56,
      "png": "assets/town2x/interiors/spare_w1/fabric_basket.png"
+    },
+    {
+     "id": "drafting_desk",
+     "label": "Drafting desk",
+     "x": 584,
+     "y": 288,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/spare_w1/drafting_desk.png"
     }
    ]
   }
