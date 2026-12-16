@@ -1404,121 +1404,187 @@
    "w": 1184,
    "h": 664,
    "walls": {
-    "side": 24,
-    "bottom": 24,
-    "back": 120
+    "side": 18,
+    "bottom": 32,
+    "back": 200
    },
    "exit": {
-    "x": 899,
-    "y": 640,
+    "x": 898,
+    "y": 632,
     "w": 78,
-    "h": 24
+    "h": 32
    },
    "spawn": {
-    "x": 938,
-    "y": 624
+    "x": 937,
+    "y": 616
    },
    "floor_png": "assets/town2x/interiors/library/floor.png",
    "walls_png": "assets/town2x/interiors/library/walls.png",
+   "room_png": "assets/town2x/interiors/library/room.png",
    "furniture": [
     {
      "id": "stack_00",
      "label": "Bookshelf row",
-     "x": 56,
-     "y": 240,
-     "w": 240,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/stack_00.png"
+     "x": 64,
+     "y": 287,
+     "w": 232,
+     "h": 40,
+     "png": "assets/town2x/interiors/library/stack_00.png",
+     "cut_png": "assets/town2x/interiors/library/cut/stack_00.png",
+     "cut": {
+      "x": 60,
+      "y": 216,
+      "w": 240,
+      "h": 111
+     }
     },
     {
      "id": "stack_01",
      "label": "Bookshelf row",
-     "x": 56,
-     "y": 376,
-     "w": 240,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/stack_01.png"
+     "x": 64,
+     "y": 420,
+     "w": 232,
+     "h": 40,
+     "png": "assets/town2x/interiors/library/stack_01.png",
+     "cut_png": "assets/town2x/interiors/library/cut/stack_01.png",
+     "cut": {
+      "x": 60,
+      "y": 349,
+      "w": 240,
+      "h": 111
+     }
     },
     {
      "id": "stack_02",
      "label": "Bookshelf row",
-     "x": 56,
-     "y": 512,
-     "w": 240,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/stack_02.png"
+     "x": 64,
+     "y": 551,
+     "w": 232,
+     "h": 40,
+     "png": "assets/town2x/interiors/library/stack_02.png",
+     "cut_png": "assets/town2x/interiors/library/cut/stack_02.png",
+     "cut": {
+      "x": 60,
+      "y": 480,
+      "w": 240,
+      "h": 111
+     }
     },
     {
      "id": "stack_10",
      "label": "Bookshelf row",
-     "x": 344,
-     "y": 240,
-     "w": 240,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/stack_10.png"
+     "x": 349,
+     "y": 287,
+     "w": 232,
+     "h": 40,
+     "png": "assets/town2x/interiors/library/stack_10.png",
+     "cut_png": "assets/town2x/interiors/library/cut/stack_10.png",
+     "cut": {
+      "x": 345,
+      "y": 216,
+      "w": 240,
+      "h": 111
+     }
     },
     {
      "id": "stack_11",
      "label": "Bookshelf row",
-     "x": 344,
-     "y": 376,
-     "w": 240,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/stack_11.png"
+     "x": 349,
+     "y": 420,
+     "w": 232,
+     "h": 40,
+     "png": "assets/town2x/interiors/library/stack_11.png",
+     "cut_png": "assets/town2x/interiors/library/cut/stack_11.png",
+     "cut": {
+      "x": 345,
+      "y": 349,
+      "w": 240,
+      "h": 111
+     }
     },
     {
      "id": "stack_12",
      "label": "Bookshelf row",
-     "x": 344,
-     "y": 512,
-     "w": 240,
-     "h": 64,
-     "png": "assets/town2x/interiors/library/stack_12.png"
+     "x": 349,
+     "y": 551,
+     "w": 232,
+     "h": 40,
+     "png": "assets/town2x/interiors/library/stack_12.png",
+     "cut_png": "assets/town2x/interiors/library/cut/stack_12.png",
+     "cut": {
+      "x": 345,
+      "y": 480,
+      "w": 240,
+      "h": 111
+     }
     },
     {
      "id": "wall_shelves_l",
      "label": "Wall bookshelves",
-     "x": 24,
-     "y": 120,
-     "w": 432,
-     "h": 72,
+     "x": 18,
+     "y": 200,
+     "w": 500,
+     "h": 8,
      "png": "assets/town2x/interiors/library/wall_shelves_l.png"
     },
     {
      "id": "wall_shelves_r",
      "label": "Wall bookshelves",
-     "x": 728,
-     "y": 120,
-     "w": 432,
-     "h": 72,
+     "x": 700,
+     "y": 200,
+     "w": 416,
+     "h": 8,
      "png": "assets/town2x/interiors/library/wall_shelves_r.png"
     },
     {
-     "id": "desk_a",
-     "label": "Writing desk (station)",
-     "x": 688,
-     "y": 288,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/library/desk_a.png"
+     "id": "reading_a",
+     "label": "Reading table (station)",
+     "x": 628,
+     "y": 284,
+     "w": 244,
+     "h": 108,
+     "png": "assets/town2x/interiors/library/reading_a.png",
+     "cut_png": "assets/town2x/interiors/library/cut/reading_a.png",
+     "cut": {
+      "x": 625,
+      "y": 252,
+      "w": 250,
+      "h": 140
+     }
     },
     {
-     "id": "desk_b",
-     "label": "Writing desk (station)",
-     "x": 688,
-     "y": 448,
-     "w": 128,
-     "h": 72,
-     "png": "assets/town2x/interiors/library/desk_b.png"
+     "id": "reading_b",
+     "label": "Reading table (station)",
+     "x": 628,
+     "y": 444,
+     "w": 244,
+     "h": 108,
+     "png": "assets/town2x/interiors/library/reading_b.png",
+     "cut_png": "assets/town2x/interiors/library/cut/reading_b.png",
+     "cut": {
+      "x": 625,
+      "y": 412,
+      "w": 250,
+      "h": 140
+     }
     },
     {
      "id": "librarian",
      "label": "Librarian's counter (NPC)",
-     "x": 984,
-     "y": 256,
-     "w": 160,
-     "h": 80,
+     "x": 982,
+     "y": 244,
+     "w": 176,
+     "h": 121,
      "png": "assets/town2x/interiors/library/librarian.png"
+    }
+   ],
+   "solids": [
+    {
+     "id": "wall_r",
+     "x": 1158,
+     "y": 0,
+     "w": 8,
+     "h": 664
     }
    ]
   },
@@ -1528,87 +1594,135 @@
    "w": 800,
    "h": 448,
    "walls": {
-    "side": 24,
-    "bottom": 24,
-    "back": 120
+    "side": 34,
+    "bottom": 17,
+    "back": 200
    },
    "exit": {
-    "x": 225,
-    "y": 424,
-    "w": 63,
-    "h": 24
+    "x": 228,
+    "y": 431,
+    "w": 64,
+    "h": 17
    },
    "spawn": {
-    "x": 256,
-    "y": 408
+    "x": 260,
+    "y": 415
    },
    "floor_png": "assets/town2x/interiors/mage_shop/floor.png",
    "walls_png": "assets/town2x/interiors/mage_shop/walls.png",
+   "room_png": "assets/town2x/interiors/mage_shop/room.png",
    "furniture": [
     {
-     "id": "potion_shelf",
-     "label": "Potion shelf",
-     "x": 24,
-     "y": 120,
-     "w": 176,
-     "h": 80,
-     "png": "assets/town2x/interiors/mage_shop/potion_shelf.png"
+     "id": "spell_shelf",
+     "label": "Spellbook and crystal shelf",
+     "x": 44,
+     "y": 200,
+     "w": 156,
+     "h": 16,
+     "png": "assets/town2x/interiors/mage_shop/spell_shelf.png"
     },
     {
-     "id": "back_shelf",
+     "id": "wares_shelf",
      "label": "Shelf of wares",
-     "x": 272,
-     "y": 120,
-     "w": 224,
-     "h": 72,
-     "png": "assets/town2x/interiors/mage_shop/back_shelf.png"
+     "x": 276,
+     "y": 200,
+     "w": 218,
+     "h": 8,
+     "png": "assets/town2x/interiors/mage_shop/wares_shelf.png"
     },
     {
-     "id": "counter",
-     "label": "Shop counter (NPC)",
-     "x": 288,
-     "y": 240,
-     "w": 192,
-     "h": 56,
-     "png": "assets/town2x/interiors/mage_shop/counter.png"
+     "id": "potion_shelves",
+     "label": "Potion shelves",
+     "x": 548,
+     "y": 200,
+     "w": 214,
+     "h": 36,
+     "png": "assets/town2x/interiors/mage_shop/potion_shelves.png"
     },
     {
      "id": "cauldron",
-     "label": "Cauldron",
-     "x": 48,
-     "y": 248,
-     "w": 96,
-     "h": 80,
-     "png": "assets/town2x/interiors/mage_shop/cauldron.png"
+     "label": "Cauldron (station)",
+     "x": 56,
+     "y": 270,
+     "w": 94,
+     "h": 58,
+     "png": "assets/town2x/interiors/mage_shop/cauldron.png",
+     "cut_png": "assets/town2x/interiors/mage_shop/cut/cauldron.png",
+     "cut": {
+      "x": 54,
+      "y": 214,
+      "w": 98,
+      "h": 114
+     }
     },
     {
-     "id": "herb_rack",
-     "label": "Herb drying rack",
-     "x": 560,
-     "y": 120,
-     "w": 96,
-     "h": 64,
-     "png": "assets/town2x/interiors/mage_shop/herb_rack.png"
+     "id": "ingredient_table",
+     "label": "Ingredient table",
+     "x": 160,
+     "y": 282,
+     "w": 60,
+     "h": 110,
+     "png": "assets/town2x/interiors/mage_shop/ingredient_table.png"
+    },
+    {
+     "id": "herb_bench",
+     "label": "Herb bench",
+     "x": 104,
+     "y": 336,
+     "w": 56,
+     "h": 56,
+     "png": "assets/town2x/interiors/mage_shop/herb_bench.png"
+    },
+    {
+     "id": "counter",
+     "label": "Rune-carved counter (NPC)",
+     "x": 290,
+     "y": 250,
+     "w": 190,
+     "h": 50,
+     "png": "assets/town2x/interiors/mage_shop/counter.png",
+     "cut_png": "assets/town2x/interiors/mage_shop/cut/counter.png",
+     "cut": {
+      "x": 290,
+      "y": 214,
+      "w": 190,
+      "h": 86
+     }
     },
     {
      "id": "circle_a",
      "label": "Channeling circle (station)",
-     "x": 544,
-     "y": 272,
+     "x": 531,
+     "y": 262,
      "w": 64,
-     "h": 48,
-     "png": "assets/town2x/interiors/mage_shop/circle_a.png"
+     "h": 40,
+     "png": "assets/town2x/interiors/mage_shop/circle_a.png",
+     "cut_png": "assets/town2x/interiors/mage_shop/cut/circle_a.png",
+     "cut": {
+      "x": 548,
+      "y": 244,
+      "w": 30,
+      "h": 58
+     }
     },
     {
      "id": "circle_b",
      "label": "Channeling circle (station)",
-     "x": 672,
-     "y": 272,
+     "x": 658,
+     "y": 318,
      "w": 64,
-     "h": 48,
-     "png": "assets/town2x/interiors/mage_shop/circle_b.png"
+     "h": 40,
+     "png": "assets/town2x/interiors/mage_shop/circle_b.png",
+     "cut_png": "assets/town2x/interiors/mage_shop/cut/circle_b.png",
+     "cut": {
+      "x": 676,
+      "y": 300,
+      "w": 28,
+      "h": 58
+     }
     }
-   ]
+   ],
+   "solids": []
   },
   {
    "id": "lab",
