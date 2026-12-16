@@ -934,13 +934,13 @@
    "walls_png": "assets/town2x/interiors/hall/walls.png",
    "furniture": [
     {
-     "id": "dais",
-     "label": "Chief's dais",
-     "x": 696,
+     "id": "chief_desk",
+     "label": "Chief's desk",
+     "x": 704,
      "y": 120,
-     "w": 240,
-     "h": 112,
-     "png": "assets/town2x/interiors/hall/dais.png"
+     "w": 224,
+     "h": 96,
+     "png": "assets/town2x/interiors/hall/chief_desk.png"
     },
     {
      "id": "bookcase_l",
@@ -961,8 +961,26 @@
      "png": "assets/town2x/interiors/hall/bookcase_r.png"
     },
     {
+     "id": "records_l",
+     "label": "Records shelf",
+     "x": 336,
+     "y": 120,
+     "w": 128,
+     "h": 96,
+     "png": "assets/town2x/interiors/hall/records_l.png"
+    },
+    {
+     "id": "records_r",
+     "label": "Records shelf",
+     "x": 1280,
+     "y": 120,
+     "w": 128,
+     "h": 96,
+     "png": "assets/town2x/interiors/hall/records_r.png"
+    },
+    {
      "id": "council_table",
-     "label": "Council table",
+     "label": "Meeting table",
      "x": 576,
      "y": 416,
      "w": 480,
@@ -970,40 +988,22 @@
      "png": "assets/town2x/interiors/hall/council_table.png"
     },
     {
-     "id": "pillar_a",
-     "label": "Pillar",
-     "x": 264,
-     "y": 352,
-     "w": 48,
-     "h": 48,
-     "png": "assets/town2x/interiors/hall/pillar_a.png"
+     "id": "chest_l",
+     "label": "Records chest",
+     "x": 280,
+     "y": 480,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/hall/chest_l.png"
     },
     {
-     "id": "pillar_b",
-     "label": "Pillar",
-     "x": 1400,
-     "y": 352,
-     "w": 48,
-     "h": 48,
-     "png": "assets/town2x/interiors/hall/pillar_b.png"
-    },
-    {
-     "id": "pillar_c",
-     "label": "Pillar",
-     "x": 264,
-     "y": 640,
-     "w": 48,
-     "h": 48,
-     "png": "assets/town2x/interiors/hall/pillar_c.png"
-    },
-    {
-     "id": "pillar_d",
-     "label": "Pillar",
-     "x": 1400,
-     "y": 640,
-     "w": 48,
-     "h": 48,
-     "png": "assets/town2x/interiors/hall/pillar_d.png"
+     "id": "chest_r",
+     "label": "Records chest",
+     "x": 1320,
+     "y": 480,
+     "w": 128,
+     "h": 72,
+     "png": "assets/town2x/interiors/hall/chest_r.png"
     },
     {
      "id": "notice_board",
@@ -1015,13 +1015,13 @@
      "png": "assets/town2x/interiors/hall/notice_board.png"
     },
     {
-     "id": "hearth",
-     "label": "Hearth",
-     "x": 1536,
+     "id": "map_board",
+     "label": "Town map",
+     "x": 1544,
      "y": 480,
-     "w": 72,
+     "w": 64,
      "h": 120,
-     "png": "assets/town2x/interiors/hall/hearth.png"
+     "png": "assets/town2x/interiors/hall/map_board.png"
     }
    ]
   },
@@ -1801,44 +1801,44 @@
    "walls_png": "assets/town2x/interiors/spare_w1/walls.png",
    "furniture": [
     {
-     "id": "fabric_shelf",
-     "label": "Fabric shelf",
+     "id": "paint_shelf",
+     "label": "Paint shelf",
      "x": 24,
      "y": 120,
      "w": 128,
      "h": 88,
-     "png": "assets/town2x/interiors/spare_w1/fabric_shelf.png"
+     "png": "assets/town2x/interiors/spare_w1/paint_shelf.png"
     },
     {
-     "id": "cutting_table",
-     "label": "Cutting table",
+     "id": "layout_table",
+     "label": "Layout table",
      "x": 360,
      "y": 120,
      "w": 176,
      "h": 80,
-     "png": "assets/town2x/interiors/spare_w1/cutting_table.png"
+     "png": "assets/town2x/interiors/spare_w1/layout_table.png"
     },
     {
-     "id": "dress_form",
-     "label": "Dress form",
+     "id": "canvas_rack",
+     "label": "Canvas rack",
      "x": 760,
      "y": 120,
      "w": 56,
      "h": 96,
-     "png": "assets/town2x/interiors/spare_w1/dress_form.png"
+     "png": "assets/town2x/interiors/spare_w1/canvas_rack.png"
     },
     {
-     "id": "sewing_desk",
-     "label": "Sewing desk",
+     "id": "animation_desk",
+     "label": "Animation desk",
      "x": 360,
      "y": 288,
      "w": 112,
      "h": 72,
-     "png": "assets/town2x/interiors/spare_w1/sewing_desk.png"
+     "png": "assets/town2x/interiors/spare_w1/animation_desk.png"
     },
     {
      "id": "easel",
-     "label": "Design easel",
+     "label": "Easel",
      "x": 24,
      "y": 280,
      "w": 72,
@@ -1846,13 +1846,13 @@
      "png": "assets/town2x/interiors/spare_w1/easel.png"
     },
     {
-     "id": "fabric_basket",
-     "label": "Fabric basket",
+     "id": "paper_crate",
+     "label": "Paper crate",
      "x": 752,
      "y": 296,
      "w": 64,
      "h": 56,
-     "png": "assets/town2x/interiors/spare_w1/fabric_basket.png"
+     "png": "assets/town2x/interiors/spare_w1/paper_crate.png"
     },
     {
      "id": "drafting_desk",
