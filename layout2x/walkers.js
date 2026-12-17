@@ -13,7 +13,7 @@
   const T = window.TOWN2X, ASSETS = (window.TOWN_ASSETS || { assets: [] }).assets;
   const TILE = 48, HALF = 24, FOOT = { w: 48, h: 24 }, FEET = 12, HZ = 60;
   const FPT = { stroll: 30, brisk: 24, hurry: 16 };            // frames per tile: 2, 2.5 and 3.75 tiles/s
-  const WAIT = [0.5, 1.0], SIDESTEP_AFTER = 2, REPLAN_S = 2, REGOAL_S = 4.5, WRONG_WAY = 8, LANE_COST = 1.5, DOOR_CLEAR = 16;
+  const WAIT = [0.5, 1.0], SIDESTEP_AFTER = 2, REPLAN_S = 2, REGOAL_S = 4.5, REGOAL_HOLD_S = 5.5, WRONG_WAY = 8, LANE_COST = 1.5, DOOR_CLEAR = 16;
   const SEQ = [0, 1, 2, 1];                                   // walk cycle; the standing frame is 'stand'
   const rnd = () => Math.random();
   const find = id => [...T.streets, ...T.spokes].find(r => r.id === id);
@@ -233,6 +233,13 @@
     if (!cands.length) return false;
     start(w, cands[0].n.id, claimed); return true;
   }
+  // in a queue: the walker on this walker's next tile stands, waiting to step on the same way (a line of walkers going one way)
+  function inQueue(w) {
+    const next = w.path[0], o = next != null && S.walkers.find(q => q.id === S.owner[next]);
+    if (!o || o === w || o.moving || o.inside || !o.path[0] || o.at !== next) return false;
+    const a = N[w.at], b = N[next], c = N[o.path[0]], sg = v => Math.sign(Math.round(v));
+    return sg(b.x - a.x) === sg(c.x - b.x) && sg(b.y - a.y) === sg(c.y - b.y);
+  }
   function tick() {
     const dt = 1 / HZ; S.t += dt; S.tick++;
     for (const w of S.walkers) {
@@ -275,14 +282,33 @@
         } else if (w.goal) plan(w, true);
         if (!w.path.length) { return; }
       }
-      if (w.blk && !S.naive) {   // the timeouts run on the clock, not only at a retry: ~3s re-plan, ~6s a new goal
+      // a crossing entrant waiting its turn at the entry keeps its place in line while the traffic in its way is moving: a re-plan
+      // finds the same way, and a re-goal would throw away its wait (the first call on the way through goes to the oldest waiter).
+      // A walker standing in a line that moves on (a queue going one way) counts as moving; a way through held by a walker that
+      // stays put (or a stopped head of a queue) is no turn coming: then it walks off as before
+      const inLine = w.blk && w.blk.boxWait && w.path[0] === w.blk.boxWait[0] && isBox(w.path[0]) && !isBox(w.at) && N[w.at].road
+        && w.blk.boxWait.every(id => { const o = S.owner[id]; return o == null || o === w.id || S.walkers.some(m => m.id === o && (m.moving || inQueue(m))); });
+      if (inLine) w.blk.inLine = S.t;   // a step finishing in the way (a walker stopping there for a moment) doesn't end the turn at once
+      if (w.blk && !S.naive) {   // the timeouts run on the clock, not only at a retry: ~2s re-plan, ~4.5s a new goal
         const held = S.t - w.blk.t0;
-        if (held >= REGOAL_S) { lg(w, 'regoal', `blocked ${held.toFixed(2)}s at ${w.path[0]}`); setGoal(w, boxEscape(w)); w.retryAt = 0; }
+        // keeping its place: a walker in a queue, or a crossing entrant in line (or at a crossing entry, where a re-plan only finds
+        // a way round through the crossing against the traffic). A re-plan around the walkers ahead would overtake by the oncoming
+        // lane and jam it, so at the re-plan it logs that it holds its place. A queue turns away only later (REGOAL_HOLD_S); a crossing entrant
+        // still turns away at REGOAL_S (standing at a free entry longer would be a freeze)
+        const waits = inQueue(w), keep = waits || (w.blk.inLine != null && S.t - w.blk.inLine < 1) || (isBox(w.path[0]) && !isBox(w.at) && N[w.at].road);
+        if (held >= (waits ? REGOAL_HOLD_S : REGOAL_S)) { lg(w, 'regoal', `blocked ${held.toFixed(2)}s at ${w.path[0]}`); setGoal(w, boxEscape(w)); w.retryAt = 0;
+          // no way off found that is free now and the new route still waits at this crossing entry: it steps off the entry (any
+          // free lane tile) and comes back round, rather than stand on at a free entry
+          if (w.path[0] && isBox(w.path[0]) && !isBox(w.at) && N[w.at].road && waysThrough(w).some(id => !free(id, w)) && sidestep(w, claimed, 'any')) { lg(w, 'sidestep', 'off a crossing entry with no way through'); plan(w, true); return; } }
         else if (held >= REPLAN_S && !w.blk.replanned && doorShut(w)) { const d = doorDn(w).door; lg(w, 'regoal', `${d} zone held by a stopped walker, turns away`); setGoal(w, boxEscape(w, d)); w.retryAt = 0; }
+        else if (held >= REPLAN_S && !w.blk.replanned && keep) { w.blk.replanned = true; lg(w, 'replan-hold', `blocked ${held.toFixed(2)}s, keeps its place for ${w.path[0]}`); }
         else if (held >= REPLAN_S && !w.blk.replanned) { const b0 = w.blk; b0.replanned = true; plan(w, true); w.blk = b0; lg(w, 'replan', `blocked ${held.toFixed(2)}s, new route via ${w.path[0]}`); w.retryAt = 0; }
         if (!w.path.length) return;
       }
-      if (S.t < w.retryAt) { return; }
+      // a crossing entrant in line goes the moment its whole way through is free (it has first call; no retry wait on a free way)
+      // a walker in a queue moves up as soon as the walker ahead steps off its tile (a line moves at walking pace)
+      if (S.t < w.retryAt && w.blk && w.blk.queue && (() => { const o = S.walkers.find(q => q.id === S.owner[w.path[0]]); return !o || (o.moving && o.from === w.path[0]); })()) w.retryAt = 0;
+      if (S.t < w.retryAt && !(inLine && w.blk.boxWait.every(id => S.owner[id] == null || S.owner[id] === w.id))) { return; }
       const next = w.path[0];
       // the door zone (door tile, its lane tile, that tile's two lane neighbours) is reserved from the step onto the lane tile
       // until the walker is inside (or, leaving, until it is back on the lane tile): nobody comes within 16px of the approach
@@ -303,8 +329,10 @@
       // a crossing entrant that waits at a free entry for its way through has first call on that way through (oldest wait first):
       // walkers about to step onto one of those tiles yield, so cross traffic can't keep refilling it. Only while every tile of
       // it is free or held by a walker on the move (traffic that clears); a way through held by a standing walker gives no call
+      // (a walker about to enter the crossing from another side yields when its own way through shares a tile with that one)
+      const mine = isBox(next) && !isBox(w.at) ? waysThrough(w) : [next];
       const bw = S.owner[next] == null && S.walkers.find(q => q !== w && !q.moving && !q.inside && q.blk && q.blk.boxWait && q.path[0] === q.blk.boxWait[0]
-        && q.blk.t0 < (w.blk ? w.blk.t0 : S.t) && q.blk.boxWait.includes(next)
+        && q.blk.t0 < (w.blk ? w.blk.t0 : S.t) && mine.some(id => q.blk.boxWait.includes(id))
         && q.blk.boxWait.every(id => { const o = S.owner[id]; return o == null || o === q.id || S.walkers.some(m => m.id === o && m.moving); }));
       let ok = free(next, w) && !claimed.has(next) && !queued && !(zw && S.owner[next] == null) && !bw;
       // don't block the box: a walker enters a crossing (tiles on two crossing tracks) only when the first tile after it is free
@@ -346,7 +374,13 @@
         }
       }
       w.blk.fails++; if (o && !o.moving && o.path[0] === w.at) w.blk.headon = true;
-      if (w.blk.fails > SIDESTEP_AFTER && !w.blk.stepped) { const b0 = w.blk; if (sidestep(w, claimed)) { b0.stepped = true; lg(w, 'sidestep', `after ${b0.fails - 1} failed tries at ${next}`); plan(w, true); w.blk = b0; return; } }
+      // a crossing entrant keeps its place at the entry: stepping aside would give up its first call on the way through
+      const atEntry = isBox(next) && !isBox(w.at) && N[w.at].road;
+      if (atEntry) w.blk.boxWait = waysThrough(w);
+      // in a queue (the walker ahead stands, waiting to go the same way) it waits its turn: stepping out into the next lane
+      // only blocks the traffic there (on a two-way street, the oncoming lane) and leaves it stuck needing to merge back in
+      const queue = inQueue(w); w.blk.queue = queue;
+      if (w.blk.fails > SIDESTEP_AFTER && !w.blk.stepped && !atEntry && !queue) { const b0 = w.blk; if (sidestep(w, claimed)) { b0.stepped = true; lg(w, 'sidestep', `after ${b0.fails - 1} failed tries at ${next}`); plan(w, true); w.blk = b0; return; } }
       w.retryAt = S.t + WAIT[0] + rnd() * (WAIT[1] - WAIT[0]); lg(w, 'wait', `${next} ${whyBlocked(w, next, claimed, qd, zw)}, retry in ${(w.retryAt - S.t).toFixed(2)}s`);
     }
   }
