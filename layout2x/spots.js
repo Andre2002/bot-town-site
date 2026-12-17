@@ -20,8 +20,8 @@
   // Future evening buildings get added here (and to WEIGHT) as they are finished.
   const EVENING = ['pub', 'square'];
   // unfinished -> nearest finished (by centre distance in the 2x layout; tests/spots.test.js recomputes the shop rows)
-  const FALLBACK = { workshop: 'library', tbd: 'hall', teleport: 'hall', dock: 'bench', fishing: 'bench' };
-  const FINISHED_SHOPS = ['lab', 'mage_shop', 'library', 'hall', 'spare_w1'];
+  const FALLBACK = { teleport: 'tbd', dock: 'bench', fishing: 'bench' };   // forge (workshop) and bank (tbd) got art + doors, Dec 17 2026
+  const FINISHED_SHOPS = ['lab', 'mage_shop', 'library', 'hall', 'spare_w1', 'workshop', 'tbd'];
   const shopFor = id => FALLBACK[id] || id;
   const kindFor = k => FALLBACK[k] || k;
   // nearest finished shop for a building (T.buildings), or the id itself when it is finished (door + art)

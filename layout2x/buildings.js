@@ -1,8 +1,7 @@
 // 2x town PLACEHOLDER layout: the single building list. Swap art by changing the `img` line only.
 // Data is strict JSON between the markers so tools/checks/layout2x.py can parse it.
 // Lots (kind "lot") are reserved empty plots: no art, no door.
-window.TOWN2X = /*JSON*/
-{
+window.TOWN2X = /*JSON*/{
  "canvas": {
   "w": 3600,
   "h": 2368,
@@ -122,7 +121,7 @@ window.TOWN2X = /*JSON*/
   {
    "id": "library_walk",
    "x": 1632,
-   "y": 1727,
+   "y": 1712,
    "w": 688,
    "h": 96
   },
@@ -271,30 +270,39 @@ window.TOWN2X = /*JSON*/
    "label": "Hall",
    "kind": "building",
    "district": "civic",
-   "img": "assets/town2x/hall_r16d.png",
-   "w": 883,
-   "h": 588,
-   "x": 1159,
-   "y": 96,
+   "img": "assets/town2x/hall_r20.png",
+   "w": 790,
+   "h": 587,
+   "x": 1205,
+   "y": 97,
    "door": {
-    "x": 412,
-    "y": 478,
-    "w": 60,
-    "h": 110
+    "x": 357,
+    "y": 422,
+    "w": 78,
+    "h": 111,
+    "measured": "hall_r20 (790x587, Andre-locked Gemini redo, Dec 16 2026): arched double door x357-434, arch top y422, threshold y532; door point = bottom-centre (395,533) = town (1600,630), on top of the front steps"
    },
-   "status": "accepted-candidate"
+   "status": "final-r20"
   },
   {
    "id": "tbd",
-   "label": "TBD (open lot)",
-   "kind": "lot",
+   "label": "Bank",
+   "kind": "building",
    "district": "tbd",
-   "img": null,
-   "w": 720,
-   "h": 540,
-   "x": 2138,
-   "y": 144,
-   "status": "lot"
+   "img": "assets/town2x/bank_r1.png",
+   "w": 782,
+   "h": 568,
+   "x": 2107,
+   "y": 116,
+   "door": {
+    "x": 329,
+    "y": 453,
+    "w": 125,
+    "h": 115,
+    "double": true,
+    "measured": "bank_r1 (782x568, Andre-locked Gemini take, Dec 17 2026): double door with its dark posts x329-453 (leaves x345-438), top y453, runs to the art's bottom row y567; door point = bottom-centre (391,568) = town (2498,684), on High Street"
+   },
+   "status": "final-r1"
   },
   {
    "id": "pub",
@@ -339,7 +347,7 @@ window.TOWN2X = /*JSON*/
    "w": 594,
    "h": 364,
    "x": 1696,
-   "y": 1363,
+   "y": 1348,
    "door": {
     "x": 439,
     "y": 204,
@@ -389,21 +397,22 @@ window.TOWN2X = /*JSON*/
   },
   {
    "id": "workshop",
-   "label": "Workshop (no art yet)",
+   "label": "Forge",
    "kind": "building",
    "district": "working",
-   "img": null,
-   "w": 480,
-   "h": 360,
-   "x": 1728,
-   "y": 1880,
+   "img": "assets/town2x/forge_r1.png",
+   "w": 666,
+   "h": 432,
+   "x": 1640,
+   "y": 1808,
    "door": {
-    "x": 210,
-    "y": 250,
-    "w": 60,
-    "h": 110
+    "x": 297,
+    "y": 311,
+    "w": 64,
+    "h": 109,
+    "measured": "forge_r1 (666x432, Andre-locked Gemini take, Dec 16 2026, scale 0.58): arched door x297-360, arch top y311, threshold y419; door point = bottom-centre (329,420) = town (1969,2228)"
    },
-   "status": "placeholder"
+   "status": "final-r1"
   },
   {
    "id": "spare_w1",
@@ -413,14 +422,14 @@ window.TOWN2X = /*JSON*/
    "img": "assets/town2x/designshop_r4.png",
    "w": 484,
    "h": 363,
-   "x": 2305,
+   "x": 2402,
    "y": 1871,
    "door": {
     "x": 238,
     "y": 244,
     "w": 75,
     "h": 118,
-    "measured": "designshop_r4 (484x363, Andre-locked Gemini take, Dec 16 2026): door frame x238-312, lintel y244, threshold y361; door point = bottom-centre (275,362) = town (2580,2233), 4 px right of r3d to keep the 96 px gap to the workshop"
+    "measured": "designshop_r4 (484x363, Andre-locked Gemini take, Dec 16 2026): door frame x238-312, lintel y244, threshold y361; door point = bottom-centre (275,362) = town (2580,2233), 4 px right of r3d to keep the 96 px gap to the workshop; lot moved to x2400 (Dec 17) to make room for the forge"
    },
    "status": "final-r4"
   }
@@ -465,6 +474,5 @@ window.TOWN2X = /*JSON*/
    "note": "reserved walkable spot for the task board, just east of the square"
   }
  ]
-}
-/*END*/;
+}/*END*/;
 if (typeof module !== 'undefined') module.exports = window.TOWN2X;

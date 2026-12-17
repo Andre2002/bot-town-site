@@ -972,141 +972,428 @@
    "w": 1632,
    "h": 920,
    "walls": {
-    "side": 24,
-    "bottom": 24,
-    "back": 120
+    "side": 30,
+    "bottom": 28,
+    "back": 196
    },
    "exit": {
-    "x": 787,
-    "y": 896,
-    "w": 60,
-    "h": 24
+    "x": 725,
+    "y": 892,
+    "w": 180,
+    "h": 28
    },
    "spawn": {
-    "x": 817,
-    "y": 880
+    "x": 815,
+    "y": 876
    },
    "floor_png": "assets/town2x/interiors/hall/floor.png",
    "walls_png": "assets/town2x/interiors/hall/walls.png",
+   "room_png": "assets/town2x/interiors/hall/room.png",
    "furniture": [
     {
      "id": "bookcase_l",
      "label": "Bookcase",
-     "x": 24,
-     "y": 120,
-     "w": 160,
-     "h": 96,
+     "x": 38,
+     "y": 196,
+     "w": 152,
+     "h": 34,
      "png": "assets/town2x/interiors/hall/bookcase_l.png"
     },
     {
-     "id": "archive_l",
-     "label": "Records wall",
-     "x": 304,
-     "y": 120,
-     "w": 320,
-     "h": 72,
-     "png": "assets/town2x/interiors/hall/archive_l.png"
-    },
-    {
-     "id": "archive_r",
-     "label": "Records wall",
-     "x": 728,
-     "y": 120,
-     "w": 320,
-     "h": 72,
-     "png": "assets/town2x/interiors/hall/archive_r.png"
-    },
-    {
-     "id": "study_wall",
-     "label": "Study wall",
-     "x": 1096,
-     "y": 120,
-     "w": 24,
-     "h": 296,
-     "png": "assets/town2x/interiors/hall/study_wall.png"
-    },
-    {
-     "id": "study_front_a",
-     "label": "Study wall",
-     "x": 1120,
-     "y": 392,
-     "w": 160,
-     "h": 24,
-     "png": "assets/town2x/interiors/hall/study_front_a.png"
-    },
-    {
-     "id": "study_front_b",
-     "label": "Study wall",
-     "x": 1376,
-     "y": 392,
-     "w": 232,
-     "h": 24,
-     "png": "assets/town2x/interiors/hall/study_front_b.png"
-    },
-    {
-     "id": "elder_desk",
-     "label": "Elder's desk and chair (station)",
-     "x": 1208,
-     "y": 216,
-     "w": 192,
-     "h": 80,
-     "png": "assets/town2x/interiors/hall/elder_desk.png"
-    },
-    {
      "id": "bookcase_r",
-     "label": "Study bookcase",
-     "x": 1448,
-     "y": 120,
-     "w": 160,
-     "h": 96,
+     "label": "Bookcase",
+     "x": 1442,
+     "y": 196,
+     "w": 155,
+     "h": 34,
      "png": "assets/town2x/interiors/hall/bookcase_r.png"
     },
     {
-     "id": "study_hearth",
-     "label": "Study hearth",
-     "x": 1144,
-     "y": 120,
-     "w": 96,
-     "h": 56,
-     "png": "assets/town2x/interiors/hall/study_hearth.png"
-    },
-    {
      "id": "records_l",
-     "label": "Records shelf",
-     "x": 24,
-     "y": 320,
-     "w": 64,
-     "h": 224,
+     "label": "Records chest of drawers",
+     "x": 260,
+     "y": 196,
+     "w": 242,
+     "h": 36,
      "png": "assets/town2x/interiors/hall/records_l.png"
     },
     {
      "id": "records_r",
-     "label": "Records shelf",
-     "x": 1544,
-     "y": 448,
-     "w": 64,
-     "h": 200,
+     "label": "Records chest of drawers",
+     "x": 1130,
+     "y": 196,
+     "w": 242,
+     "h": 36,
      "png": "assets/town2x/interiors/hall/records_r.png"
+    },
+    {
+     "id": "chief_desk",
+     "label": "Elder's desk (station)",
+     "x": 692,
+     "y": 290,
+     "w": 250,
+     "h": 44,
+     "png": "assets/town2x/interiors/hall/chief_desk.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/chief_desk.png",
+     "cut": {
+      "x": 688,
+      "y": 212,
+      "w": 256,
+      "h": 124
+     }
+    },
+    {
+     "id": "post_l0",
+     "label": "Timber post with lantern",
+     "x": 535,
+     "y": 386,
+     "w": 50,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/post_l0.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/post_l0.png",
+     "cut": {
+      "x": 533,
+      "y": 258,
+      "w": 81,
+      "h": 160
+     }
+    },
+    {
+     "id": "post_l1",
+     "label": "Timber post with lantern",
+     "x": 535,
+     "y": 560,
+     "w": 50,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/post_l1.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/post_l1.png",
+     "cut": {
+      "x": 533,
+      "y": 432,
+      "w": 81,
+      "h": 160
+     }
+    },
+    {
+     "id": "post_l2",
+     "label": "Timber post with lantern",
+     "x": 535,
+     "y": 734,
+     "w": 50,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/post_l2.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/post_l2.png",
+     "cut": {
+      "x": 533,
+      "y": 606,
+      "w": 81,
+      "h": 160
+     }
+    },
+    {
+     "id": "post_r0",
+     "label": "Timber post with lantern",
+     "x": 1070,
+     "y": 386,
+     "w": 50,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/post_r0.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/post_r0.png",
+     "cut": {
+      "x": 1038,
+      "y": 258,
+      "w": 82,
+      "h": 160
+     }
+    },
+    {
+     "id": "post_r1",
+     "label": "Timber post with lantern",
+     "x": 1070,
+     "y": 560,
+     "w": 50,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/post_r1.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/post_r1.png",
+     "cut": {
+      "x": 1038,
+      "y": 432,
+      "w": 82,
+      "h": 160
+     }
+    },
+    {
+     "id": "post_r2",
+     "label": "Timber post with lantern",
+     "x": 1070,
+     "y": 734,
+     "w": 50,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/post_r2.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/post_r2.png",
+     "cut": {
+      "x": 1038,
+      "y": 606,
+      "w": 82,
+      "h": 160
+     }
     },
     {
      "id": "notice_board",
      "label": "Notice board",
-     "x": 24,
-     "y": 640,
-     "w": 56,
-     "h": 120,
-     "png": "assets/town2x/interiors/hall/notice_board.png"
+     "x": 40,
+     "y": 500,
+     "w": 174,
+     "h": 28,
+     "png": "assets/town2x/interiors/hall/notice_board.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/notice_board.png",
+     "cut": {
+      "x": 38,
+      "y": 350,
+      "w": 177,
+      "h": 180
+     }
     },
     {
      "id": "map_board",
      "label": "Town map",
-     "x": 1552,
-     "y": 696,
-     "w": 56,
-     "h": 120,
-     "png": "assets/town2x/interiors/hall/map_board.png"
+     "x": 1410,
+     "y": 735,
+     "w": 185,
+     "h": 30,
+     "png": "assets/town2x/interiors/hall/map_board.png",
+     "cut_png": "assets/town2x/interiors/hall/cut/map_board.png",
+     "cut": {
+      "x": 1408,
+      "y": 576,
+      "w": 189,
+      "h": 190
+     }
+    }
+   ],
+   "solids": [
+    {
+     "id": "scroll_table",
+     "x": 33,
+     "y": 552,
+     "w": 64,
+     "h": 206
+    },
+    {
+     "id": "records_cabinet",
+     "x": 1535,
+     "y": 292,
+     "w": 62,
+     "h": 263
+    }
+   ],
+   "windows": [
+    {
+     "x": 291,
+     "y": 60,
+     "w": 38,
+     "h": 40
+    },
+    {
+     "x": 440,
+     "y": 60,
+     "w": 38,
+     "h": 40
+    },
+    {
+     "x": 620,
+     "y": 60,
+     "w": 38,
+     "h": 40
+    },
+    {
+     "x": 982,
+     "y": 60,
+     "w": 38,
+     "h": 40
+    },
+    {
+     "x": 1152,
+     "y": 60,
+     "w": 38,
+     "h": 40
+    },
+    {
+     "x": 1302,
+     "y": 60,
+     "w": 38,
+     "h": 40
     }
    ]
+  },
+  {
+   "id": "tbd",
+   "label": "Bank",
+   "w": 1368,
+   "h": 768,
+   "walls": {
+    "side": 32,
+    "bottom": 24,
+    "back": 220
+   },
+   "exit": {
+    "x": 638,
+    "y": 744,
+    "w": 94,
+    "h": 24
+   },
+   "spawn": {
+    "x": 685,
+    "y": 728
+   },
+   "floor_png": "assets/town2x/interiors/tbd/floor.png",
+   "walls_png": "assets/town2x/interiors/tbd/walls.png",
+   "room_png": "assets/town2x/interiors/tbd/room.png",
+   "furniture": [
+    {
+     "id": "bookcase_l",
+     "label": "Bookcase",
+     "x": 58,
+     "y": 220,
+     "w": 134,
+     "h": 35,
+     "png": "assets/town2x/interiors/tbd/bookcase_l.png"
+    },
+    {
+     "id": "bookcase_r",
+     "label": "Bookcase",
+     "x": 1178,
+     "y": 220,
+     "w": 132,
+     "h": 35,
+     "png": "assets/town2x/interiors/tbd/bookcase_r.png"
+    },
+    {
+     "id": "strongbox_shelf_l",
+     "label": "Strongbox shelf",
+     "x": 255,
+     "y": 220,
+     "w": 187,
+     "h": 32,
+     "png": "assets/town2x/interiors/tbd/strongbox_shelf_l.png"
+    },
+    {
+     "id": "strongbox_shelf_r",
+     "label": "Strongbox shelf",
+     "x": 928,
+     "y": 220,
+     "w": 185,
+     "h": 32,
+     "png": "assets/town2x/interiors/tbd/strongbox_shelf_r.png"
+    },
+    {
+     "id": "coffer_table",
+     "label": "Coffer table",
+     "x": 548,
+     "y": 220,
+     "w": 274,
+     "h": 30,
+     "png": "assets/town2x/interiors/tbd/coffer_table.png"
+    },
+    {
+     "id": "ledger_desk",
+     "label": "Gild's ledger desk (station)",
+     "x": 440,
+     "y": 300,
+     "w": 124,
+     "h": 40,
+     "png": "assets/town2x/interiors/tbd/ledger_desk.png",
+     "cut_png": "assets/town2x/interiors/tbd/cut/ledger_desk.png",
+     "cut": {
+      "x": 436,
+      "y": 262,
+      "w": 130,
+      "h": 80
+     }
+    },
+    {
+     "id": "coin_table",
+     "label": "Coin counting table",
+     "x": 758,
+     "y": 280,
+     "w": 148,
+     "h": 38,
+     "png": "assets/town2x/interiors/tbd/coin_table.png",
+     "cut_png": "assets/town2x/interiors/tbd/cut/coin_table.png",
+     "cut": {
+      "x": 754,
+      "y": 218,
+      "w": 156,
+      "h": 102
+     }
+    },
+    {
+     "id": "counter",
+     "label": "Teller counter (NPC behind)",
+     "x": 32,
+     "y": 440,
+     "w": 1148,
+     "h": 60,
+     "png": "assets/town2x/interiors/tbd/counter.png",
+     "cut_png": "assets/town2x/interiors/tbd/cut/counter.png",
+     "cut": {
+      "x": 32,
+      "y": 318,
+      "w": 1150,
+      "h": 184
+     }
+    },
+    {
+     "id": "counter_end",
+     "label": "Teller counter",
+     "x": 1274,
+     "y": 440,
+     "w": 62,
+     "h": 60,
+     "png": "assets/town2x/interiors/tbd/counter_end.png",
+     "cut_png": "assets/town2x/interiors/tbd/cut/counter_end.png",
+     "cut": {
+      "x": 1272,
+      "y": 318,
+      "w": 68,
+      "h": 184
+     }
+    },
+    {
+     "id": "side_table",
+     "label": "Ink and ledger table",
+     "x": 33,
+     "y": 620,
+     "w": 67,
+     "h": 45,
+     "png": "assets/town2x/interiors/tbd/side_table.png",
+     "cut_png": "assets/town2x/interiors/tbd/cut/side_table.png",
+     "cut": {
+      "x": 31,
+      "y": 510,
+      "w": 71,
+      "h": 157
+     }
+    },
+    {
+     "id": "scales_table",
+     "label": "Scales table",
+     "x": 1268,
+     "y": 620,
+     "w": 68,
+     "h": 45,
+     "png": "assets/town2x/interiors/tbd/scales_table.png",
+     "cut_png": "assets/town2x/interiors/tbd/cut/scales_table.png",
+     "cut": {
+      "x": 1266,
+      "y": 508,
+      "w": 72,
+      "h": 159
+     }
+    }
+   ],
+   "solids": [],
+   "windows": []
   },
   {
    "id": "pub",
@@ -1888,136 +2175,218 @@
   },
   {
    "id": "workshop",
-   "label": "Workshop (no art yet)",
+   "label": "Forge",
    "w": 856,
    "h": 480,
    "walls": {
-    "side": 24,
-    "bottom": 24,
-    "back": 120
+    "side": 30,
+    "bottom": 30,
+    "back": 172
    },
    "exit": {
-    "x": 398,
-    "y": 456,
-    "w": 60,
-    "h": 24
+    "x": 394,
+    "y": 450,
+    "w": 64,
+    "h": 30
    },
    "spawn": {
-    "x": 428,
-    "y": 440
+    "x": 426,
+    "y": 434
    },
    "floor_png": "assets/town2x/interiors/workshop/floor.png",
    "walls_png": "assets/town2x/interiors/workshop/walls.png",
+   "room_png": "assets/town2x/interiors/workshop/room.png",
    "furniture": [
     {
-     "id": "forge",
-     "label": "Forge",
-     "x": 40,
-     "y": 120,
-     "w": 104,
-     "h": 104,
-     "png": "assets/town2x/interiors/workshop/forge.png"
-    },
-    {
-     "id": "anvil",
+     "id": "anvil_a",
      "label": "Anvil (station)",
-     "x": 56,
-     "y": 296,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/workshop/anvil.png"
-    },
-    {
-     "id": "quench",
-     "label": "Quench trough",
-     "x": 160,
-     "y": 304,
-     "w": 64,
-     "h": 48,
-     "png": "assets/town2x/interiors/workshop/quench.png"
-    },
-    {
-     "id": "forge_b",
-     "label": "Forge",
-     "x": 312,
-     "y": 120,
-     "w": 104,
-     "h": 104,
-     "png": "assets/town2x/interiors/workshop/forge_b.png"
+     "x": 72,
+     "y": 325,
+     "w": 60,
+     "h": 26,
+     "png": "assets/town2x/interiors/workshop/anvil_a.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/anvil_a.png",
+     "cut": {
+      "x": 64,
+      "y": 294,
+      "w": 72,
+      "h": 58
+     }
     },
     {
      "id": "anvil_b",
      "label": "Anvil (station)",
-     "x": 328,
-     "y": 296,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/workshop/anvil_b.png"
-    },
-    {
-     "id": "quench_b",
-     "label": "Quench trough",
-     "x": 432,
-     "y": 304,
-     "w": 64,
-     "h": 48,
-     "png": "assets/town2x/interiors/workshop/quench_b.png"
-    },
-    {
-     "id": "forge_c",
-     "label": "Forge",
-     "x": 584,
-     "y": 120,
-     "w": 104,
-     "h": 104,
-     "png": "assets/town2x/interiors/workshop/forge_c.png"
+     "x": 339,
+     "y": 325,
+     "w": 60,
+     "h": 26,
+     "png": "assets/town2x/interiors/workshop/anvil_b.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/anvil_b.png",
+     "cut": {
+      "x": 331,
+      "y": 294,
+      "w": 72,
+      "h": 58
+     }
     },
     {
      "id": "anvil_c",
      "label": "Anvil (station)",
-     "x": 600,
-     "y": 296,
-     "w": 72,
-     "h": 56,
-     "png": "assets/town2x/interiors/workshop/anvil_c.png"
+     "x": 605,
+     "y": 325,
+     "w": 60,
+     "h": 26,
+     "png": "assets/town2x/interiors/workshop/anvil_c.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/anvil_c.png",
+     "cut": {
+      "x": 597,
+      "y": 294,
+      "w": 72,
+      "h": 58
+     }
+    },
+    {
+     "id": "quench_a",
+     "label": "Quench trough",
+     "x": 137,
+     "y": 318,
+     "w": 52,
+     "h": 28,
+     "png": "assets/town2x/interiors/workshop/quench_a.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/quench_a.png",
+     "cut": {
+      "x": 135,
+      "y": 306,
+      "w": 55,
+      "h": 41
+     }
+    },
+    {
+     "id": "quench_b",
+     "label": "Quench trough",
+     "x": 403,
+     "y": 318,
+     "w": 52,
+     "h": 28,
+     "png": "assets/town2x/interiors/workshop/quench_b.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/quench_b.png",
+     "cut": {
+      "x": 401,
+      "y": 306,
+      "w": 55,
+      "h": 41
+     }
     },
     {
      "id": "quench_c",
      "label": "Quench trough",
-     "x": 704,
-     "y": 304,
-     "w": 64,
-     "h": 48,
-     "png": "assets/town2x/interiors/workshop/quench_c.png"
+     "x": 670,
+     "y": 318,
+     "w": 52,
+     "h": 28,
+     "png": "assets/town2x/interiors/workshop/quench_c.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/quench_c.png",
+     "cut": {
+      "x": 668,
+      "y": 306,
+      "w": 55,
+      "h": 41
+     }
     },
     {
-     "id": "weapon_rack",
-     "label": "Weapon rack",
-     "x": 168,
-     "y": 120,
-     "w": 96,
-     "h": 72,
-     "png": "assets/town2x/interiors/workshop/weapon_rack.png"
+     "id": "tools_a",
+     "label": "Tool stand",
+     "x": 197,
+     "y": 330,
+     "w": 34,
+     "h": 18,
+     "png": "assets/town2x/interiors/workshop/tools_a.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/tools_a.png",
+     "cut": {
+      "x": 195,
+      "y": 246,
+      "w": 37,
+      "h": 104
+     }
     },
     {
-     "id": "weapon_rack_b",
-     "label": "Weapon rack",
+     "id": "tools_b",
+     "label": "Tool stand",
+     "x": 462,
+     "y": 330,
+     "w": 34,
+     "h": 18,
+     "png": "assets/town2x/interiors/workshop/tools_b.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/tools_b.png",
+     "cut": {
+      "x": 460,
+      "y": 246,
+      "w": 37,
+      "h": 104
+     }
+    },
+    {
+     "id": "tools_c",
+     "label": "Tool stand",
+     "x": 728,
+     "y": 330,
+     "w": 34,
+     "h": 18,
+     "png": "assets/town2x/interiors/workshop/tools_c.png",
+     "cut_png": "assets/town2x/interiors/workshop/cut/tools_c.png",
+     "cut": {
+      "x": 726,
+      "y": 246,
+      "w": 37,
+      "h": 104
+     }
+    }
+   ],
+   "solids": [
+    {
+     "id": "forge_a",
+     "x": 52,
+     "y": 172,
+     "w": 98,
+     "h": 50
+    },
+    {
+     "id": "forge_b",
+     "x": 318,
+     "y": 172,
+     "w": 100,
+     "h": 50
+    },
+    {
+     "id": "forge_c",
+     "x": 585,
+     "y": 172,
+     "w": 99,
+     "h": 50
+    },
+    {
+     "id": "rack_a",
+     "x": 175,
+     "y": 172,
+     "w": 93,
+     "h": 28
+    },
+    {
+     "id": "rack_b",
      "x": 440,
-     "y": 120,
-     "w": 96,
-     "h": 72,
-     "png": "assets/town2x/interiors/workshop/weapon_rack_b.png"
+     "y": 172,
+     "w": 95,
+     "h": 28
     },
     {
      "id": "grindstone",
-     "label": "Grindstone",
-     "x": 712,
-     "y": 120,
-     "w": 72,
-     "h": 64,
-     "png": "assets/town2x/interiors/workshop/grindstone.png"
+     "x": 722,
+     "y": 172,
+     "w": 93,
+     "h": 48
     }
-   ]
+   ],
+   "windows": []
   },
   {
    "id": "spare_w1",

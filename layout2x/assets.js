@@ -104,16 +104,16 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "hall",
    "label": "Hall",
    "kind": "building",
-   "png": "assets/town2x/hall_r16d.png",
+   "png": "assets/town2x/hall_r20.png",
    "footprint": {
-    "x": 1159,
-    "y": 96,
-    "w": 883,
-    "h": 588
+    "x": 1205,
+    "y": 97,
+    "w": 790,
+    "h": 587
    },
    "door": {
     "x": 1601,
-    "y": 684
+    "y": 630
    },
    "anchor": {
     "x": 1600,
@@ -122,16 +122,19 @@ window.TOWN_ASSETS = /*JSON*/
   },
   {
    "id": "tbd",
-   "label": "TBD (open lot)",
-   "kind": "lot",
-   "png": "assets/town2x/slots/tbd.png",
+   "label": "Bank",
+   "kind": "building",
+   "png": "assets/town2x/bank_r1.png",
    "footprint": {
-    "x": 2138,
-    "y": 144,
-    "w": 720,
-    "h": 540
+    "x": 2107,
+    "y": 116,
+    "w": 782,
+    "h": 568
    },
-   "door": null,
+   "door": {
+    "x": 2498,
+    "y": 684
+   },
    "anchor": {
     "x": 2498,
     "y": 684
@@ -181,17 +184,17 @@ window.TOWN_ASSETS = /*JSON*/
    "png": "assets/town2x/library_r30.png",
    "footprint": {
     "x": 1696,
-    "y": 1363,
+    "y": 1348,
     "w": 594,
     "h": 364
    },
    "door": {
     "x": 2174,
-    "y": 1690
+    "y": 1675
    },
    "anchor": {
-    "x": 1993.0,
-    "y": 1727
+    "x": 1993,
+    "y": 1712
    }
   },
   {
@@ -236,21 +239,21 @@ window.TOWN_ASSETS = /*JSON*/
   },
   {
    "id": "workshop",
-   "label": "Workshop (no art yet)",
+   "label": "Forge",
    "kind": "building",
-   "png": "assets/town2x/slots/workshop.png",
+   "png": "assets/town2x/forge_r1.png",
    "footprint": {
-    "x": 1728,
-    "y": 1880,
-    "w": 480,
-    "h": 360
+    "x": 1640,
+    "y": 1808,
+    "w": 666,
+    "h": 432
    },
    "door": {
-    "x": 1968,
-    "y": 2240
+    "x": 1969,
+    "y": 2228
    },
    "anchor": {
-    "x": 1968,
+    "x": 1973,
     "y": 2240
    }
   },
@@ -260,17 +263,17 @@ window.TOWN_ASSETS = /*JSON*/
    "kind": "building",
    "png": "assets/town2x/designshop_r4.png",
    "footprint": {
-    "x": 2305,
+    "x": 2402,
     "y": 1871,
     "w": 484,
     "h": 363
    },
    "door": {
-    "x": 2580,
+    "x": 2678,
     "y": 2233
    },
    "anchor": {
-    "x": 2547,
+    "x": 2644,
     "y": 2234
    }
   },
