@@ -157,19 +157,19 @@
   },
   {
    "id": "teleport",
-   "label": "Teleport base (placeholder)",
+   "label": "Teleport hill",
    "kind": "lot",
-   "png": "assets/town2x/slots/teleport.png",
+   "png": "assets/town2x/teleport_hill_r3.png",
    "footprint": {
-    "x": 2972,
-    "y": 909,
-    "w": 148,
-    "h": 198
+    "x": 3040,
+    "y": 85,
+    "w": 459,
+    "h": 599
    },
    "door": null,
    "anchor": {
-    "x": 3046,
-    "y": 1107
+    "x": 3269,
+    "y": 684
    }
   },
   {

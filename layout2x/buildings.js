@@ -4,8 +4,9 @@
 window.TOWN2X = /*JSON*/
 {
  "canvas": {
-  "w": 3200,
-  "h": 2368
+  "w": 3600,
+  "h": 2368,
+  "right_ext": 400
  },
  "SPRITE": {
   "h": 98,
@@ -53,10 +54,10 @@ window.TOWN2X = /*JSON*/
   {
    "id": "teleport",
    "label": "Teleport",
-   "x": 2892,
-   "y": 780,
-   "w": 308,
-   "h": 456
+   "x": 2890,
+   "y": 0,
+   "w": 710,
+   "h": 684
   },
   {
    "id": "library",
@@ -79,7 +80,7 @@ window.TOWN2X = /*JSON*/
    "label": "Works quarter",
    "x": 0,
    "y": 1740,
-   "w": 3200,
+   "w": 3600,
    "h": 628
   }
  ],
@@ -94,7 +95,7 @@ window.TOWN2X = /*JSON*/
    "id": "high_street",
    "x": 1018,
    "y": 684,
-   "w": 2182,
+   "w": 2582,
    "h": 96
   },
   {
@@ -115,7 +116,7 @@ window.TOWN2X = /*JSON*/
    "id": "pub_yard",
    "x": 2064,
    "y": 1236,
-   "w": 1136,
+   "w": 1536,
    "h": 96
   },
   {
@@ -129,7 +130,7 @@ window.TOWN2X = /*JSON*/
    "id": "works_road",
    "x": 0,
    "y": 2240,
-   "w": 3200,
+   "w": 3600,
    "h": 96
   }
  ],
@@ -318,16 +319,16 @@ window.TOWN2X = /*JSON*/
   },
   {
    "id": "teleport",
-   "label": "Teleport base (placeholder)",
+   "label": "Teleport hill",
    "kind": "lot",
    "district": "teleport",
-   "img": null,
-   "w": 148,
-   "h": 198,
-   "x": 2972,
-   "y": 909,
-   "status": "lot",
-   "ref": "live town/index.html Summon Hill (hill_* features via __townLayout): 1x footprint x406-480, y117-216 = 74x99 (wall + plateau 74x82 at y134-216, pine tops to y117); 2x lot = 148x198. 1x crop: /workspace/proof/town-2x/refs/teleport_1x.png"
+   "img": "assets/town2x/teleport_hill_r3.png",
+   "w": 459,
+   "h": 599,
+   "x": 3040,
+   "y": 85,
+   "status": "art",
+   "ref": "Andre's locked Gemini take (Dec 16 2026, art/approved/teleport-hill-locked-2026-12-16.webp), outline rounded on the right and top by hand. Dec 17: about 2x bigger so bots can walk down it (path ~75px, wider than the 48px figure), moved to the open corner above High Street (the old block below was too short); r3: bare left slope trimmed and rounded, two pines and a fallen stone moved onto it, 12% shorter; the dirt path's foot meets High Street at x~3200"
   },
   {
    "id": "library",
@@ -430,17 +431,17 @@ window.TOWN2X = /*JSON*/
   "w": 3200,
   "h": 1800,
   "zoom": 0.6,
-  "assumption": "1920x1080 screen, camera zoom 0.6 -> 3200x1800 world px (the full canvas width)"
+  "assumption": "1920x1080 screen, camera zoom 0.6 -> 3200x1800 world px; the canvas is 3600 wide since Dec 17 2026 (teleport hill corner), the play camera scrolls"
  },
  "PATH_MAX": 128,
  "plaza": {
   "id": "teleport_plaza",
   "label": "Teleport plaza",
-  "x": 2892,
-  "y": 780,
-  "w": 308,
-  "h": 456,
-  "note": "ground area filling the block bounded by High Street (top), Teleport Path (left), Pub Yard (bottom) and the canvas edge; the Summon Hill base sits inside"
+  "x": 2890,
+  "y": 0,
+  "w": 710,
+  "h": 684,
+  "note": "the open corner right of the bank lot, from the top edge down to High Street, out to the canvas edge; the teleport hill sits on its bottom edge"
  },
  "patios": [
   {

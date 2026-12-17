@@ -20,7 +20,7 @@
   // Future evening buildings get added here (and to WEIGHT) as they are finished.
   const EVENING = ['pub', 'square'];
   // unfinished -> nearest finished (by centre distance in the 2x layout; tests/spots.test.js recomputes the shop rows)
-  const FALLBACK = { workshop: 'library', tbd: 'hall', teleport: 'spare_w1', dock: 'bench', fishing: 'bench' };
+  const FALLBACK = { workshop: 'library', tbd: 'hall', teleport: 'hall', dock: 'bench', fishing: 'bench' };
   const FINISHED_SHOPS = ['lab', 'mage_shop', 'library', 'hall', 'spare_w1'];
   const shopFor = id => FALLBACK[id] || id;
   const kindFor = k => FALLBACK[k] || k;
@@ -81,7 +81,8 @@
       if (b.door) { const dx = b.x + b.door.x + b.door.w / 2, y = Math.max(b.y + b.door.y + b.door.h, b.y + b.h) + 4;
         const offs = [72, -72, 144, -144, 216].filter(o => dx + o - 24 > b.x && dx + o + 24 < b.x + b.w).slice(0, 3);
         offs.forEach((o, i) => out.push({ id: `work:${id}:${i}`, kind: 'work:' + id, x: dx + o, y, via: { x: dx + o, y: y + 30 } }));
-      } else if (id === 'teleport') { [0, 1, 2].forEach(i => out.push({ id: `work:${id}:${i}`, kind: 'work:' + id, x: b.x - 40, y: b.y + 60 + i * 64, via: { x: b.x - 100, y: b.y + 60 + i * 64 } })); }
+      } else if (id === 'teleport') { const r = [...T.streets, ...T.spokes].find(s => s.id === 'teleport_path'), y0 = r.y + r.h;   // on Teleport Path, up from its foot at Pub Yard (the hill's path meets the yard there)
+        [0, 1, 2].forEach(i => { const y = y0 - 140 - i * 64; out.push({ id: `work:${id}:${i}`, kind: 'work:' + id, x: r.x + r.w + 20, y, via: { x: r.x + 40, y } }); }); }
       else { const top = id === 'tbd', y = top ? b.y + b.h + 20 : b.y + b.h + 4; [0, 1, 2].forEach(i => { const x = b.x + 120 + i * 120; out.push({ id: `work:${id}:${i}`, kind: 'work:' + id, x, y, via: { x, y: y + 60 } }); }); }
     }
     return out;
