@@ -19,12 +19,12 @@
   // One-way flow, so nobody meets head-on: bots line up in a 4-spot queue line below the board (QUEUE, front = 0, entered at
   // the back from Main Street's east lane x1608 cy1216), step from the front spot onto whichever stand is free, and leave by
   // the stand's own exit to its own road tile: the west stand straight to x1608 cy1066 (between the square spot rows at y1020
-  // and y1140), the east stand down past the lamp to Pub Yard's lane x2088 cy1272 (path = its waypoint from the road tile;
+  // and y1140), the east stand down past the lamp to Pub Yard's lane x2088 cy1263 (path = its waypoint from the road tile;
   // bench:1's approach starts from that tile too, the two legs fan apart). No two of the board walk-ups cross or share a road tile
   // (below the line there is no gap between square:13's and bench:0's approaches for a body to pass west). Bots that find the
   // line full wait on the free square spot nearest the board (spots.js).
   const STANDS = [{ id: 'board:0', kind: 'board', x: 1796, y: 1130, via: { x: 1608, y: 1066 } },
-    { id: 'board:1', kind: 'board', x: 1980, y: 1140, via: { x: 2088, y: 1272 }, path: [{ x: 1968, y: 1260 }] }];
+    { id: 'board:1', kind: 'board', x: 1980, y: 1140, via: { x: 2088, y: 1263 }, path: [{ x: 1968, y: 1251 }] }];
   const QUEUE = [1912, 1846, 1782, 1718].map((x, i) => ({ id: 'boardq:' + i, kind: 'boardq', x, y: i ? 1220 : 1194 }));
   const QUEUE_VIA = { x: 1608, y: 1216 };   // the back of the line's road tile
   const PIN_S = 4, ANIM_IN = 0.45, ANIM_OUT = 0.4;   // seconds at the board; note pop-in and fall-off

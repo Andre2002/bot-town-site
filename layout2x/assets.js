@@ -7,16 +7,16 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "oak",
    "label": "Oak",
    "kind": "building",
-   "png": "assets/town2x/oak_r16l.png",
+   "png": "assets/town2x/oak_r17.png",
    "footprint": {
-    "x": 64,
-    "y": 113,
-    "w": 429,
-    "h": 346
+    "x": 75,
+    "y": 128,
+    "w": 407,
+    "h": 331
    },
    "door": {
-    "x": 279,
-    "y": 459
+    "x": 278,
+    "y": 440
    },
    "anchor": {
     "x": 278,
@@ -27,16 +27,16 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "ivy",
    "label": "Ivy",
    "kind": "building",
-   "png": "assets/town2x/ivy_r16e.png",
+   "png": "assets/town2x/ivy_r17.png",
    "footprint": {
-    "x": 589,
-    "y": 112,
-    "w": 429,
-    "h": 347
+    "x": 600,
+    "y": 128,
+    "w": 407,
+    "h": 331
    },
    "door": {
-    "x": 804,
-    "y": 459
+    "x": 803,
+    "y": 440
    },
    "anchor": {
     "x": 803,
@@ -47,16 +47,16 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "birch",
    "label": "Birch",
    "kind": "building",
-   "png": "assets/town2x/birch_r16d.png",
+   "png": "assets/town2x/birch_r17.png",
    "footprint": {
-    "x": 64,
-    "y": 555,
-    "w": 429,
-    "h": 347
+    "x": 75,
+    "y": 571,
+    "w": 407,
+    "h": 331
    },
    "door": {
-    "x": 279,
-    "y": 902
+    "x": 278,
+    "y": 883
    },
    "anchor": {
     "x": 278,
@@ -67,16 +67,16 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "fern",
    "label": "Fern",
    "kind": "building",
-   "png": "assets/town2x/fern_r16f.png",
+   "png": "assets/town2x/fern_r17.png",
    "footprint": {
-    "x": 589,
-    "y": 555,
-    "w": 429,
-    "h": 347
+    "x": 600,
+    "y": 571,
+    "w": 407,
+    "h": 331
    },
    "door": {
-    "x": 804,
-    "y": 902
+    "x": 803,
+    "y": 883
    },
    "anchor": {
     "x": 803,
@@ -104,16 +104,16 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "hall",
    "label": "Hall",
    "kind": "building",
-   "png": "assets/town2x/hall_r20.png",
+   "png": "assets/town2x/hall_r21.png",
    "footprint": {
-    "x": 1205,
-    "y": 97,
-    "w": 790,
-    "h": 587
+    "x": 1174,
+    "y": 50,
+    "w": 853,
+    "h": 634
    },
    "door": {
-    "x": 1601,
-    "y": 630
+    "x": 1600,
+    "y": 626
    },
    "anchor": {
     "x": 1600,
@@ -124,19 +124,19 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "tbd",
    "label": "Bank",
    "kind": "building",
-   "png": "assets/town2x/bank_r1.png",
+   "png": "assets/town2x/bank_r2.png",
    "footprint": {
-    "x": 2107,
-    "y": 116,
-    "w": 782,
-    "h": 568
+    "x": 2138,
+    "y": 161,
+    "w": 719,
+    "h": 523
    },
    "door": {
     "x": 2498,
     "y": 684
    },
    "anchor": {
-    "x": 2498,
+    "x": 2497,
     "y": 684
    }
   },
@@ -144,20 +144,20 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "pub",
    "label": "Pub",
    "kind": "building",
-   "png": "assets/town2x/pub_r17e.png",
+   "png": "assets/town2x/pub_r18.png",
    "footprint": {
     "x": 2236,
-    "y": 782,
-    "w": 560,
-    "h": 390
+    "y": 783,
+    "w": 593,
+    "h": 444
    },
    "door": {
-    "x": 2516,
-    "y": 1132
+    "x": 2501,
+    "y": 1204
    },
    "anchor": {
-    "x": 2516,
-    "y": 1172
+    "x": 2532,
+    "y": 1227
    }
   },
   {
@@ -181,19 +181,19 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "library",
    "label": "Library",
    "kind": "building",
-   "png": "assets/town2x/library_r30.png",
+   "png": "assets/town2x/library_r31.png",
    "footprint": {
-    "x": 1696,
-    "y": 1348,
-    "w": 594,
-    "h": 364
+    "x": 1664,
+    "y": 1323,
+    "w": 695,
+    "h": 389
    },
    "door": {
-    "x": 2174,
-    "y": 1675
+    "x": 2024,
+    "y": 1687
    },
    "anchor": {
-    "x": 1993,
+    "x": 2011,
     "y": 1712
    }
   },
@@ -213,7 +213,7 @@ window.TOWN_ASSETS = /*JSON*/
     "y": 2205
    },
    "anchor": {
-    "x": 278.5,
+    "x": 278,
     "y": 2240
    }
   },
@@ -261,19 +261,19 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "spare_w1",
    "label": "Design Shop",
    "kind": "building",
-   "png": "assets/town2x/designshop_r4.png",
+   "png": "assets/town2x/designshop_r5.png",
    "footprint": {
-    "x": 2402,
-    "y": 1871,
-    "w": 484,
-    "h": 363
+    "x": 2456,
+    "y": 1802,
+    "w": 545,
+    "h": 432
    },
    "door": {
-    "x": 2678,
-    "y": 2233
+    "x": 2762,
+    "y": 2216
    },
    "anchor": {
-    "x": 2644,
+    "x": 2728,
     "y": 2234
    }
   },
@@ -380,22 +380,22 @@ window.TOWN_ASSETS = /*JSON*/
    "png": "assets/town2x/props/lamp.png",
    "footprint": {
     "x": 2026,
-    "y": 1056,
+    "y": 1047,
     "w": 32,
     "h": 180
    },
    "base": {
     "x": 2030,
-    "y": 1220,
+    "y": 1211,
     "w": 24,
     "h": 16
    },
    "door": null,
    "anchor": {
     "x": 2042,
-    "y": 1236
+    "y": 1227
    },
-   "sortY": 1236
+   "sortY": 1227
   },
   {
    "id": "bench_square",

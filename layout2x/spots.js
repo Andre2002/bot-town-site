@@ -72,7 +72,7 @@
     // square: two columns either side of Main Street's lanes across the square, 4 rows, clear of the lamps and the bench
     [1464, 1704].forEach((x, c) => [900, 1020, 1140, 1260].forEach((y, r) => out.push({ id: `square:${c}${r}`, kind: 'square', x, y, via: { x: c ? 1608 : 1560, y } })));
     { const b = P('bench_square').base, y = b.y + b.h + 26;   // 2 seats in front of the bench; west seat from Main Street, east seat from Pub Yard
-      out.push({ id: 'bench:0', kind: 'bench', x: b.x + 26, y, via: { x: 1608, y } }); out.push({ id: 'bench:1', kind: 'bench', x: b.x + b.w - 26, y, via: { x: 2090, y: 1272 } }); }
+      out.push({ id: 'bench:0', kind: 'bench', x: b.x + 26, y, via: { x: 1608, y } }); out.push({ id: 'bench:1', kind: 'bench', x: b.x + b.w - 26, y, via: { x: 2090, y: 1263 } }); }
     { const pk = B('park'); [0, 1, 2, 3].forEach(i => { const x = pk.x + 150 + i * 220; out.push({ id: 'park:' + i, kind: 'park', x, y: pk.y + 60, via: { x, y: pk.y - 40 } }); }); }
     // work tiles: 3 per shop beside the door (72 and 144 px off the door, clear of the 16 px door clearance); a lot with no door
     // gets 3 along its road edge

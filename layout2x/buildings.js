@@ -15,7 +15,7 @@ window.TOWN2X = /*JSON*/{
  "APRON": 160,
  "spawn": {
   "x": 1600,
-  "y": 1060
+  "y": 1051
  },
  "districts": [
   {
@@ -47,7 +47,7 @@ window.TOWN2X = /*JSON*/{
    "label": "Pub",
    "x": 2190,
    "y": 780,
-   "w": 620,
+   "w": 640,
    "h": 520
   },
   {
@@ -62,9 +62,9 @@ window.TOWN2X = /*JSON*/{
    "id": "library",
    "label": "Library",
    "x": 1664,
-   "y": 1340,
-   "w": 656,
-   "h": 400
+   "y": 1323,
+   "w": 695,
+   "h": 417
   },
   {
    "id": "park",
@@ -87,7 +87,7 @@ window.TOWN2X = /*JSON*/{
   "x": 1136,
   "y": 780,
   "w": 928,
-  "h": 560
+  "h": 543
  },
  "streets": [
   {
@@ -114,7 +114,7 @@ window.TOWN2X = /*JSON*/{
   {
    "id": "pub_yard",
    "x": 2064,
-   "y": 1236,
+   "y": 1227,
    "w": 1536,
    "h": 96
   },
@@ -144,16 +144,16 @@ window.TOWN2X = /*JSON*/{
   {
    "id": "main_street",
    "x": 1536,
-   "y": 1340,
+   "y": 1323,
    "w": 96,
-   "h": 900
+   "h": 917
   },
   {
    "id": "teleport_path",
-   "x": 2796,
+   "x": 2830,
    "y": 780,
    "w": 96,
-   "h": 456
+   "h": 447
   }
  ],
  "buildings": [
@@ -162,96 +162,104 @@ window.TOWN2X = /*JSON*/{
    "label": "Oak",
    "kind": "building",
    "district": "residential",
-   "img": "assets/town2x/oak_r16l.png",
-   "w": 429,
-   "h": 346,
-   "x": 64,
-   "y": 113,
+   "img": "assets/town2x/oak_r17.png",
+   "w": 407,
+   "h": 331,
+   "x": 75,
+   "y": 128,
    "door": {
-    "x": 185,
-    "y": 236,
-    "w": 60,
-    "h": 110
+    "x": 172,
+    "y": 205,
+    "w": 62,
+    "h": 107,
+    "measured": "oak_r17 (407x331, Andre-locked Gemini cottage + hand-pasted iron ring, Dec 20 2026; blue roof, recoloured from one take): plank leaf under a light-oak arch x172-233, arch top y205, threshold y311; door point = bottom-centre (203,312)"
    },
-   "status": "accepted-candidate",
+   "status": "final-r17",
    "slot": {
-    "x": 38,
-    "y": 46,
-    "w": 352,
+    "x": 28,
+    "y": 31,
+    "w": 351,
     "h": 300
-   }
+   },
+   "ref": "Dec 20 2026 real-scale redo: one-storey cottage (cream plaster, light-oak frame), 407x331 bottom-centred on the old 429x347 lot; one Gemini take recoloured into 4 roofs (art/approved/cottage-exterior-locked-2026-12-20.png in project files)"
   },
   {
    "id": "ivy",
    "label": "Ivy",
    "kind": "building",
    "district": "residential",
-   "img": "assets/town2x/ivy_r16e.png",
-   "w": 429,
-   "h": 347,
-   "x": 589,
-   "y": 112,
+   "img": "assets/town2x/ivy_r17.png",
+   "w": 407,
+   "h": 331,
+   "x": 600,
+   "y": 128,
    "door": {
-    "x": 185,
-    "y": 237,
-    "w": 60,
-    "h": 110
+    "x": 172,
+    "y": 205,
+    "w": 62,
+    "h": 107,
+    "measured": "ivy_r17 (407x331, Andre-locked Gemini cottage + hand-pasted iron ring, Dec 20 2026; teal-slate roof, recoloured from one take): plank leaf under a light-oak arch x172-233, arch top y205, threshold y311; door point = bottom-centre (203,312)"
    },
-   "status": "accepted-candidate",
+   "status": "final-r17",
    "slot": {
-    "x": 38,
-    "y": 47,
-    "w": 352,
+    "x": 28,
+    "y": 31,
+    "w": 351,
     "h": 300
-   }
+   },
+   "ref": "Dec 20 2026 real-scale redo: one-storey cottage (cream plaster, light-oak frame), 407x331 bottom-centred on the old 429x347 lot; one Gemini take recoloured into 4 roofs (art/approved/cottage-exterior-locked-2026-12-20.png in project files)"
   },
   {
    "id": "birch",
    "label": "Birch",
    "kind": "building",
    "district": "residential",
-   "img": "assets/town2x/birch_r16d.png",
-   "w": 429,
-   "h": 347,
-   "x": 64,
-   "y": 555,
+   "img": "assets/town2x/birch_r17.png",
+   "w": 407,
+   "h": 331,
+   "x": 75,
+   "y": 571,
    "door": {
-    "x": 185,
-    "y": 237,
-    "w": 60,
-    "h": 110
+    "x": 172,
+    "y": 205,
+    "w": 62,
+    "h": 107,
+    "measured": "birch_r17 (407x331, Andre-locked Gemini cottage + hand-pasted iron ring, Dec 20 2026; green roof, recoloured from one take): plank leaf under a light-oak arch x172-233, arch top y205, threshold y311; door point = bottom-centre (203,312)"
    },
-   "status": "accepted-candidate",
+   "status": "final-r17",
    "slot": {
-    "x": 38,
-    "y": 47,
-    "w": 352,
+    "x": 28,
+    "y": 31,
+    "w": 351,
     "h": 300
-   }
+   },
+   "ref": "Dec 20 2026 real-scale redo: one-storey cottage (cream plaster, light-oak frame), 407x331 bottom-centred on the old 429x347 lot; one Gemini take recoloured into 4 roofs (art/approved/cottage-exterior-locked-2026-12-20.png in project files)"
   },
   {
    "id": "fern",
    "label": "Fern",
    "kind": "building",
    "district": "residential",
-   "img": "assets/town2x/fern_r16f.png",
-   "w": 429,
-   "h": 347,
-   "x": 589,
-   "y": 555,
+   "img": "assets/town2x/fern_r17.png",
+   "w": 407,
+   "h": 331,
+   "x": 600,
+   "y": 571,
    "door": {
-    "x": 185,
-    "y": 237,
-    "w": 60,
-    "h": 110
+    "x": 172,
+    "y": 205,
+    "w": 62,
+    "h": 107,
+    "measured": "fern_r17 (407x331, Andre-locked Gemini cottage + hand-pasted iron ring, Dec 20 2026; plum roof, recoloured from one take): plank leaf under a light-oak arch x172-233, arch top y205, threshold y311; door point = bottom-centre (203,312)"
    },
-   "status": "accepted-candidate",
+   "status": "final-r17",
    "slot": {
-    "x": 38,
-    "y": 47,
-    "w": 352,
+    "x": 28,
+    "y": 31,
+    "w": 351,
     "h": 300
-   }
+   },
+   "ref": "Dec 20 2026 real-scale redo: one-storey cottage (cream plaster, light-oak frame), 407x331 bottom-centred on the old 429x347 lot; one Gemini take recoloured into 4 roofs (art/approved/cottage-exterior-locked-2026-12-20.png in project files)"
   },
   {
    "id": "park",
@@ -270,60 +278,59 @@ window.TOWN2X = /*JSON*/{
    "label": "Hall",
    "kind": "building",
    "district": "civic",
-   "img": "assets/town2x/hall_r20.png",
-   "w": 790,
-   "h": 587,
-   "x": 1205,
-   "y": 97,
+   "img": "assets/town2x/hall_r21.png",
+   "w": 853,
+   "h": 634,
+   "x": 1174,
+   "y": 50,
    "door": {
-    "x": 357,
-    "y": 422,
-    "w": 78,
-    "h": 111,
-    "measured": "hall_r20 (790x587, Andre-locked Gemini redo, Dec 16 2026): arched double door x357-434, arch top y422, threshold y532; door point = bottom-centre (395,533) = town (1600,630), on top of the front steps"
+    "x": 386,
+    "y": 456,
+    "w": 81,
+    "h": 120,
+    "double": true,
+    "measured": "hall_r21 (hall_r20 x1.08 = 853x634, Dec 18 2026 real-scale pass so the hall is the clear landmark): arched double door x386-466, arch top y456, threshold y575; door point = bottom-centre (426,576) = town (1600,626), on top of the front steps"
    },
-   "status": "final-r20"
+   "status": "final-r21"
   },
   {
    "id": "tbd",
    "label": "Bank",
    "kind": "building",
    "district": "tbd",
-   "img": "assets/town2x/bank_r1.png",
-   "w": 782,
-   "h": 568,
-   "x": 2107,
-   "y": 116,
+   "img": "assets/town2x/bank_r2.png",
+   "w": 719,
+   "h": 523,
+   "x": 2138,
+   "y": 161,
    "door": {
-    "x": 329,
-    "y": 453,
-    "w": 125,
-    "h": 115,
+    "x": 302,
+    "y": 413,
+    "w": 116,
+    "h": 110,
     "double": true,
-    "measured": "bank_r1 (782x568, Andre-locked Gemini take, Dec 17 2026): double door with its dark posts x329-453 (leaves x345-438), top y453, runs to the art's bottom row y567; door point = bottom-centre (391,568) = town (2498,684), on High Street"
+    "measured": "bank_r2 (bank_r1 x0.92 = 719x523, Dec 18-20 2026 real-scale pass: smaller than the x1.08 hall; x0.92 is the smallest scale that keeps the door 106 tall for the 98px figure): double door with its dark posts x302-417, top y413, threshold y522; door point = bottom-centre (360,523) = town (2498,684), on High Street"
    },
-   "status": "final-r1"
+   "status": "final-r2"
   },
   {
    "id": "pub",
    "label": "Pub",
    "kind": "building",
    "district": "pub",
-   "img": "assets/town2x/pub_r17e.png",
-   "w": 560,
-   "h": 390,
+   "img": "assets/town2x/pub_r18.png",
+   "w": 593,
+   "h": 444,
    "x": 2236,
-   "y": 782,
+   "y": 783,
    "door": {
-    "x": 250,
-    "y": 240,
-    "w": 60,
-    "h": 110,
-    "dx": 0,
-    "dy": -40,
-    "measured": "pub_r17e: outer casing x229-331, lintel top y226; leaf x237-323, top y241, threshold y350 (opening 109 tall); centre x280"
+    "x": 227,
+    "y": 315,
+    "w": 76,
+    "h": 106,
+    "measured": "pub_r18 (Andre-locked 2-storey inn, Dec 19 2026, fitted 593x444 so the door is 106 tall): plank door under the INN board x227-302, top y315, threshold y420; door point = bottom-centre (265,421) = town (2501,1227), on Pub Yard"
    },
-   "status": "locked"
+   "status": "final-r18"
   },
   {
    "id": "teleport",
@@ -343,19 +350,19 @@ window.TOWN2X = /*JSON*/{
    "label": "Library",
    "kind": "building",
    "district": "library",
-   "img": "assets/town2x/library_r30.png",
-   "w": 594,
-   "h": 364,
-   "x": 1696,
-   "y": 1348,
+   "img": "assets/town2x/library_r31.png",
+   "w": 695,
+   "h": 389,
+   "x": 1664,
+   "y": 1323,
    "door": {
-    "x": 439,
-    "y": 204,
+    "x": 321,
+    "y": 257,
     "w": 78,
-    "h": 123,
-    "measured": "library_r29 (594x364): door frame x439-516, arch top y204, leaf x442-516, threshold (last leaf row) y326; door point = bottom-centre (478,327)"
+    "h": 107,
+    "measured": "library_r31 (Andre-locked Gemini take, Dec 18 2026, fitted 695x389 so the door is 107 tall): arched door x321-398, top y257, threshold y363; door point = bottom-centre (360,364)"
    },
-   "status": "final-r29"
+   "status": "final-r31"
   },
   {
    "id": "mage_shop",
@@ -419,19 +426,19 @@ window.TOWN2X = /*JSON*/{
    "label": "Design Shop",
    "kind": "building",
    "district": "working",
-   "img": "assets/town2x/designshop_r4.png",
-   "w": 484,
-   "h": 363,
-   "x": 2402,
-   "y": 1871,
+   "img": "assets/town2x/designshop_r5.png",
+   "w": 545,
+   "h": 432,
+   "x": 2456,
+   "y": 1802,
    "door": {
-    "x": 238,
-    "y": 244,
-    "w": 75,
-    "h": 118,
-    "measured": "designshop_r4 (484x363, Andre-locked Gemini take, Dec 16 2026): door frame x238-312, lintel y244, threshold y361; door point = bottom-centre (275,362) = town (2580,2233), 4 px right of r3d to keep the 96 px gap to the workshop; lot moved to x2400 (Dec 17) to make room for the forge"
+    "x": 275,
+    "y": 308,
+    "w": 62,
+    "h": 106,
+    "measured": "designshop_r5 (545x432, Andre-locked fashion boutique, Dec 20 2026; one topiary moved left of the door by hand; light plank highlights inside the leaf recoloured to the plank tone so the opening measures as one): arched plank door x275-336, top y308, threshold y413; door point = bottom-centre (306,414) = town (2762,2216)"
    },
-   "status": "final-r4"
+   "status": "final-r5"
   }
  ],
  "viewport": {
@@ -453,16 +460,6 @@ window.TOWN2X = /*JSON*/{
   "note": "the open corner right of the bank lot, from the top edge down to High Street, out to the canvas edge; the teleport hill sits on its bottom edge"
  },
  "patios": [
-  {
-   "id": "pub_patio",
-   "label": "Pub patio",
-   "x": 2416,
-   "y": 1172,
-   "w": 200,
-   "h": 64,
-   "for": "pub",
-   "note": "walkable patio between the pub door and Pub Yard"
-  },
   {
    "id": "board_spot",
    "label": "Town board spot",
