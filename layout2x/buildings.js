@@ -4,7 +4,7 @@
 window.TOWN2X = /*JSON*/{
  "canvas": {
   "w": 3600,
-  "h": 2368,
+  "h": 2556,
   "right_ext": 400
  },
  "SPRITE": {
@@ -15,14 +15,14 @@ window.TOWN2X = /*JSON*/{
  "APRON": 160,
  "spawn": {
   "x": 1600,
-  "y": 1051
+  "y": 1129
  },
  "districts": [
   {
    "id": "residential",
    "label": "Residential",
    "x": 0,
-   "y": 0,
+   "y": 64,
    "w": 1114,
    "h": 998
   },
@@ -32,23 +32,23 @@ window.TOWN2X = /*JSON*/{
    "x": 1114,
    "y": 0,
    "w": 990,
-   "h": 1372
+   "h": 1414
   },
   {
    "id": "tbd",
    "label": "TBD (open lot)",
    "x": 2106,
-   "y": 96,
+   "y": 300,
    "w": 784,
-   "h": 588
+   "h": 448
   },
   {
    "id": "pub",
    "label": "Pub",
    "x": 2190,
-   "y": 780,
-   "w": 640,
-   "h": 520
+   "y": 844,
+   "w": 680,
+   "h": 570
   },
   {
    "id": "teleport",
@@ -56,21 +56,21 @@ window.TOWN2X = /*JSON*/{
    "x": 2890,
    "y": 0,
    "w": 710,
-   "h": 684
+   "h": 748
   },
   {
    "id": "library",
    "label": "Library",
-   "x": 1664,
-   "y": 1323,
-   "w": 695,
-   "h": 417
+   "x": 1632,
+   "y": 1414,
+   "w": 900,
+   "h": 486
   },
   {
    "id": "park",
    "label": "Park",
    "x": 0,
-   "y": 1014,
+   "y": 1078,
    "w": 1114,
    "h": 512
   },
@@ -78,57 +78,57 @@ window.TOWN2X = /*JSON*/{
    "id": "working",
    "label": "Works quarter",
    "x": 0,
-   "y": 1740,
+   "y": 1928,
    "w": 3600,
    "h": 628
   }
  ],
  "square": {
   "x": 1136,
-  "y": 780,
+  "y": 844,
   "w": 928,
-  "h": 543
+  "h": 570
  },
  "streets": [
   {
    "id": "high_street",
    "x": 1018,
-   "y": 684,
+   "y": 748,
    "w": 2582,
    "h": 96
   },
   {
    "id": "oak_lane",
    "x": 0,
-   "y": 459,
+   "y": 523,
    "w": 1018,
    "h": 96
   },
   {
    "id": "ivy_lane",
    "x": 0,
-   "y": 902,
+   "y": 966,
    "w": 1018,
    "h": 96
   },
   {
    "id": "pub_yard",
    "x": 2064,
-   "y": 1227,
+   "y": 1318,
    "w": 1536,
    "h": 96
   },
   {
    "id": "library_walk",
    "x": 1632,
-   "y": 1712,
-   "w": 688,
+   "y": 1900,
+   "w": 888,
    "h": 96
   },
   {
    "id": "works_road",
    "x": 0,
-   "y": 2240,
+   "y": 2428,
    "w": 3600,
    "h": 96
   }
@@ -137,23 +137,23 @@ window.TOWN2X = /*JSON*/{
   {
    "id": "res_lane",
    "x": 1018,
-   "y": 459,
+   "y": 523,
    "w": 96,
    "h": 539
   },
   {
    "id": "main_street",
    "x": 1536,
-   "y": 1323,
+   "y": 1414,
    "w": 96,
-   "h": 917
+   "h": 1014
   },
   {
    "id": "teleport_path",
-   "x": 2830,
-   "y": 780,
+   "x": 2870,
+   "y": 844,
    "w": 96,
-   "h": 447
+   "h": 474
   }
  ],
  "buildings": [
@@ -166,7 +166,7 @@ window.TOWN2X = /*JSON*/{
    "w": 407,
    "h": 331,
    "x": 75,
-   "y": 128,
+   "y": 192,
    "door": {
     "x": 172,
     "y": 205,
@@ -192,7 +192,7 @@ window.TOWN2X = /*JSON*/{
    "w": 407,
    "h": 331,
    "x": 600,
-   "y": 128,
+   "y": 192,
    "door": {
     "x": 172,
     "y": 205,
@@ -218,7 +218,7 @@ window.TOWN2X = /*JSON*/{
    "w": 407,
    "h": 331,
    "x": 75,
-   "y": 571,
+   "y": 635,
    "door": {
     "x": 172,
     "y": 205,
@@ -244,7 +244,7 @@ window.TOWN2X = /*JSON*/{
    "w": 407,
    "h": 331,
    "x": 600,
-   "y": 571,
+   "y": 635,
    "door": {
     "x": 172,
     "y": 205,
@@ -270,7 +270,7 @@ window.TOWN2X = /*JSON*/{
    "w": 954,
    "h": 480,
    "x": 64,
-   "y": 1030,
+   "y": 1094,
    "district": "park"
   },
   {
@@ -278,18 +278,19 @@ window.TOWN2X = /*JSON*/{
    "label": "Hall",
    "kind": "building",
    "district": "civic",
-   "img": "assets/town2x/hall_r21.png",
-   "w": 853,
-   "h": 634,
-   "x": 1174,
-   "y": 50,
+   "img": "assets/town2x/hall_r22.png",
+   "w": 981,
+   "h": 729,
+   "x": 1114,
+   "y": 19,
    "door": {
-    "x": 386,
-    "y": 456,
-    "w": 81,
-    "h": 120,
+    "x": 444,
+    "y": 524,
+    "w": 92,
+    "h": 138,
     "double": true,
-    "measured": "hall_r21 (hall_r20 x1.08 = 853x634, Dec 18 2026 real-scale pass so the hall is the clear landmark): arched double door x386-466, arch top y456, threshold y575; door point = bottom-centre (426,576) = town (1600,626), on top of the front steps"
+    "measured": "hall_r21 (hall_r20 x1.08 = 853x634, Dec 18 2026 real-scale pass so the hall is the clear landmark): arched double door x386-466, arch top y456, threshold y575; door point = bottom-centre (426,576) = town (1600,626), on top of the front steps",
+    "grand": true
    },
    "status": "final-r21"
   },
@@ -298,36 +299,36 @@ window.TOWN2X = /*JSON*/{
    "label": "Bank",
    "kind": "building",
    "district": "tbd",
-   "img": "assets/town2x/bank_r2.png",
-   "w": 719,
-   "h": 523,
-   "x": 2138,
-   "y": 161,
+   "img": "assets/town2x/bank_r3.png",
+   "w": 616,
+   "h": 380,
+   "x": 2212,
+   "y": 368,
    "door": {
-    "x": 302,
-    "y": 413,
-    "w": 116,
-    "h": 110,
+    "x": 247,
+    "y": 248,
+    "w": 123,
+    "h": 116,
     "double": true,
-    "measured": "bank_r2 (bank_r1 x0.92 = 719x523, Dec 18-20 2026 real-scale pass: smaller than the x1.08 hall; x0.92 is the smallest scale that keeps the door 106 tall for the 98px figure): double door with its dark posts x302-417, top y413, threshold y522; door point = bottom-centre (360,523) = town (2498,684), on High Street"
+    "measured": "bank_r3 (Andre-locked one-storey bank, Dec 22 2026, fitted 616x380): arched double door with its dark posts x247-369, arch top y248, threshold y363; brass hinges and rings inside the leaves toned down one step so the opening measures as one; door point = bottom-centre (308,364)"
    },
-   "status": "final-r2"
+   "status": "final-r3"
   },
   {
    "id": "pub",
    "label": "Pub",
    "kind": "building",
    "district": "pub",
-   "img": "assets/town2x/pub_r18.png",
-   "w": 593,
-   "h": 444,
+   "img": "assets/town2x/pub_r19.png",
+   "w": 617,
+   "h": 462,
    "x": 2236,
-   "y": 783,
+   "y": 856,
    "door": {
-    "x": 227,
-    "y": 315,
-    "w": 76,
-    "h": 106,
+    "x": 236,
+    "y": 328,
+    "w": 80,
+    "h": 110,
     "measured": "pub_r18 (Andre-locked 2-storey inn, Dec 19 2026, fitted 593x444 so the door is 106 tall): plank door under the INN board x227-302, top y315, threshold y420; door point = bottom-centre (265,421) = town (2501,1227), on Pub Yard"
    },
    "status": "final-r18"
@@ -341,7 +342,7 @@ window.TOWN2X = /*JSON*/{
    "w": 459,
    "h": 599,
    "x": 3040,
-   "y": 85,
+   "y": 149,
    "status": "art",
    "ref": "Andre's locked Gemini take (Dec 16 2026, art/approved/teleport-hill-locked-2026-12-16.webp), outline rounded on the right and top by hand. Dec 17: about 2x bigger so bots can walk down it (path ~75px, wider than the 48px figure), moved to the open corner above High Street (the old block below was too short); r3: bare left slope trimmed and rounded, two pines and a fallen stone moved onto it, 12% shorter; the dirt path's foot meets High Street at x~3200"
   },
@@ -350,17 +351,18 @@ window.TOWN2X = /*JSON*/{
    "label": "Library",
    "kind": "building",
    "district": "library",
-   "img": "assets/town2x/library_r31.png",
-   "w": 695,
-   "h": 389,
-   "x": 1664,
-   "y": 1323,
+   "img": "assets/town2x/library_r32.png",
+   "w": 869,
+   "h": 486,
+   "x": 1632,
+   "y": 1414,
    "door": {
-    "x": 321,
-    "y": 257,
-    "w": 78,
-    "h": 107,
-    "measured": "library_r31 (Andre-locked Gemini take, Dec 18 2026, fitted 695x389 so the door is 107 tall): arched door x321-398, top y257, threshold y363; door point = bottom-centre (360,364)"
+    "x": 402,
+    "y": 321,
+    "w": 86,
+    "h": 134,
+    "measured": "library_r31 (Andre-locked Gemini take, Dec 18 2026, fitted 695x389 so the door is 107 tall): arched door x321-398, top y257, threshold y363; door point = bottom-centre (360,364)",
+    "grand": true
    },
    "status": "final-r31"
   },
@@ -369,38 +371,38 @@ window.TOWN2X = /*JSON*/{
    "label": "Mage shop",
    "kind": "building",
    "district": "working",
-   "img": "assets/town2x/mage_r2.png",
-   "w": 429,
-   "h": 362,
+   "img": "assets/town2x/mage_r3.png",
+   "w": 468,
+   "h": 351,
    "x": 64,
-   "y": 1878,
+   "y": 2077,
    "door": {
-    "x": 101,
-    "y": 216,
-    "w": 63,
-    "h": 111,
-    "measured": "mage_r2 (429x362): door on the LEFT; frame x101-163, arch top y216, threshold y326; door point = bottom-centre (132,327)"
+    "x": 113,
+    "y": 220,
+    "w": 66,
+    "h": 110,
+    "measured": "mage_r3 (Andre-approved fresh mage shop at cottage height, Dec 22 2026, fitted 468x351 at scale 0.442; 4 palette slots kept for the green and blue potions; turret arch openings filled dark): door on the LEFT, arched plank door with a small window x113-178, arch top y220, threshold y329; door point = bottom-centre (145,330)"
    },
-   "status": "final-r2"
+   "status": "final-r3"
   },
   {
    "id": "lab",
    "label": "Lab",
    "kind": "building",
    "district": "working",
-   "img": "assets/town2x/lab_r20.png",
-   "w": 651,
-   "h": 497,
-   "x": 589,
-   "y": 1743,
+   "img": "assets/town2x/lab_r21.png",
+   "w": 588,
+   "h": 400,
+   "x": 630,
+   "y": 2028,
    "door": {
-    "x": 292,
-    "y": 377,
-    "w": 60,
-    "h": 107,
-    "measured": "lab_r20 (651x497, Andre-locked Gemini redo, Dec 16 2026): arched door opening x292-351, arch top y377, threshold y483; door point = bottom-centre (322,484) = town (911,2227)"
+    "x": 202,
+    "y": 276,
+    "w": 77,
+    "h": 109,
+    "measured": "lab_r21 (Andre-locked one-storey lab, Dec 22 2026, fitted 588x400 at scale 0.555): arched plank door under the potion sign x202-278, arch top y276, threshold y384; iron hinges and lanterns recoloured to two iron greys (the 24-colour fit had turned them green); door point = bottom-centre (240,385)"
    },
-   "status": "final-r20"
+   "status": "final-r21"
   },
   {
    "id": "workshop",
@@ -411,7 +413,7 @@ window.TOWN2X = /*JSON*/{
    "w": 666,
    "h": 432,
    "x": 1640,
-   "y": 1808,
+   "y": 1996,
    "door": {
     "x": 297,
     "y": 311,
@@ -426,14 +428,14 @@ window.TOWN2X = /*JSON*/{
    "label": "Design Shop",
    "kind": "building",
    "district": "working",
-   "img": "assets/town2x/designshop_r5.png",
+   "img": "assets/town2x/designshop_r6.png",
    "w": 545,
-   "h": 432,
+   "h": 379,
    "x": 2456,
-   "y": 1802,
+   "y": 2043,
    "door": {
     "x": 275,
-    "y": 308,
+    "y": 255,
     "w": 62,
     "h": 106,
     "measured": "designshop_r5 (545x432, Andre-locked fashion boutique, Dec 20 2026; one topiary moved left of the door by hand; light plank highlights inside the leaf recoloured to the plank tone so the opening measures as one): arched plank door x275-336, top y308, threshold y413; door point = bottom-centre (306,414) = town (2762,2216)"
@@ -456,7 +458,7 @@ window.TOWN2X = /*JSON*/{
   "x": 2890,
   "y": 0,
   "w": 710,
-  "h": 684,
+  "h": 748,
   "note": "the open corner right of the bank lot, from the top edge down to High Street, out to the canvas edge; the teleport hill sits on its bottom edge"
  },
  "patios": [
@@ -464,7 +466,7 @@ window.TOWN2X = /*JSON*/{
    "id": "board_spot",
    "label": "Town board spot",
    "x": 2066,
-   "y": 930,
+   "y": 994,
    "w": 145,
    "h": 190,
    "for": "square",

@@ -9,7 +9,7 @@
 // note; it is pinned when a slot frees. Pure state + geometry, so tests/board.test.js runs it in node.
 (function (root) {
   const ART = 'assets/town2x/props/taskboard_r17/';
-  const RECT = { x: 1780, y: 926, w: 216, h: 160 };
+  const RECT = { x: 1780, y: 990, w: 216, h: 160 };
   const NOTE = { w: 23, h: 26 };
   // slot rects, board-local (board_pin_slots_r17.json, 4x2: top row y67, bottom row y94; columns centred on the pegs)
   const SLOTS = [[40, 67], [78, 67], [115, 67], [153, 67], [40, 94], [78, 94], [115, 94], [153, 94]].map(([x, y], i) => ({ id: i + 1, x, y, w: NOTE.w, h: NOTE.h }));
@@ -23,10 +23,10 @@
   // bench:1's approach starts from that tile too, the two legs fan apart). No two of the board walk-ups cross or share a road tile
   // (below the line there is no gap between square:13's and bench:0's approaches for a body to pass west). Bots that find the
   // line full wait on the free square spot nearest the board (spots.js).
-  const STANDS = [{ id: 'board:0', kind: 'board', x: 1796, y: 1130, via: { x: 1608, y: 1066 } },
-    { id: 'board:1', kind: 'board', x: 1980, y: 1140, via: { x: 2088, y: 1263 }, path: [{ x: 1968, y: 1251 }] }];
-  const QUEUE = [1912, 1846, 1782, 1718].map((x, i) => ({ id: 'boardq:' + i, kind: 'boardq', x, y: i ? 1220 : 1194 }));
-  const QUEUE_VIA = { x: 1608, y: 1216 };   // the back of the line's road tile
+  const STANDS = [{ id: 'board:0', kind: 'board', x: 1796, y: 1194, via: { x: 1608, y: 1130 } },
+    { id: 'board:1', kind: 'board', x: 1980, y: 1204, via: { x: 2088, y: 1354 }, path: [{ x: 1968, y: 1342 }] }];
+  const QUEUE = [1912, 1846, 1782, 1718].map((x, i) => ({ id: 'boardq:' + i, kind: 'boardq', x, y: i ? 1284 : 1258 }));
+  const QUEUE_VIA = { x: 1608, y: 1280 };   // the back of the line's road tile
   const PIN_S = 4, ANIM_IN = 0.45, ANIM_OUT = 0.4;   // seconds at the board; note pop-in and fall-off
   const ease = u => 1 - Math.pow(1 - u, 3);
   // a note's look at sim time t: pops in (scale 0 -> 1.15 -> 1, drops 10px onto its pin), falls off (drops 14px, shrinks, fades)
