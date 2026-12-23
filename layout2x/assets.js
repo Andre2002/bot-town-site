@@ -164,17 +164,34 @@ window.TOWN_ASSETS = /*JSON*/
    "id": "teleport",
    "label": "Teleport hill",
    "kind": "lot",
-   "png": "assets/town2x/teleport_hill_r3.png",
+   "png": "assets/town2x/teleport_hill_r5.png",
    "footprint": {
-    "x": 3040,
-    "y": 149,
-    "w": 459,
-    "h": 599
+    "x": 2862,
+    "y": 0,
+    "w": 738,
+    "h": 748
    },
    "door": null,
    "anchor": {
-    "x": 3269,
+    "x": 3231,
     "y": 748
+   }
+  },
+  {
+   "id": "hill_woods",
+   "label": "Hill woods",
+   "kind": "lot",
+   "png": "assets/town2x/hill_woods_r1.png",
+   "footprint": {
+    "x": 2106,
+    "y": 0,
+    "w": 756,
+    "h": 312
+   },
+   "door": null,
+   "anchor": {
+    "x": 2484,
+    "y": 312
    }
   },
   {
@@ -355,20 +372,20 @@ window.TOWN_ASSETS = /*JSON*/
    "kind": "prop",
    "png": "assets/town2x/props/lamp.png",
    "footprint": {
-    "x": 2846,
+    "x": 2830,
     "y": 567,
     "w": 32,
     "h": 180
    },
    "base": {
-    "x": 2850,
+    "x": 2834,
     "y": 731,
     "w": 24,
     "h": 16
    },
    "door": null,
    "anchor": {
-    "x": 2862,
+    "x": 2846,
     "y": 747
    },
    "sortY": 747

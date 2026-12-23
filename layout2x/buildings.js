@@ -38,9 +38,9 @@ window.TOWN2X = /*JSON*/{
    "id": "tbd",
    "label": "TBD (open lot)",
    "x": 2106,
-   "y": 300,
-   "w": 784,
-   "h": 448
+   "y": 0,
+   "w": 756,
+   "h": 748
   },
   {
    "id": "pub",
@@ -53,9 +53,9 @@ window.TOWN2X = /*JSON*/{
   {
    "id": "teleport",
    "label": "Teleport",
-   "x": 2890,
+   "x": 2862,
    "y": 0,
-   "w": 710,
+   "w": 738,
    "h": 748
   },
   {
@@ -338,13 +338,28 @@ window.TOWN2X = /*JSON*/{
    "label": "Teleport hill",
    "kind": "lot",
    "district": "teleport",
-   "img": "assets/town2x/teleport_hill_r3.png",
-   "w": 459,
-   "h": 599,
-   "x": 3040,
-   "y": 149,
+   "img": "assets/town2x/teleport_hill_r5.png",
+   "w": 738,
+   "h": 748,
+   "x": 2862,
+   "y": 0,
    "status": "art",
-   "ref": "Andre's locked Gemini take (Dec 16 2026, art/approved/teleport-hill-locked-2026-12-16.webp), outline rounded on the right and top by hand. Dec 17: about 2x bigger so bots can walk down it (path ~75px, wider than the 48px figure), moved to the open corner above High Street (the old block below was too short); r3: bare left slope trimmed and rounded, two pines and a fallen stone moved onto it, 12% shorter; the dirt path's foot meets High Street at x~3200"
+   "ref": "Andre-locked Dec 23 2026 (art/approved/teleport-hillside-locked-2026-12-23.png in the project files): grassy hillside that runs off the top and right edges, no outline; rocks only beside the path and at the foot. Built from his Dec 16 Gemini take. The path (65px at its narrowest) meets High Street at x~3150",
+   "terrain": true
+  },
+  {
+   "id": "hill_woods",
+   "label": "Hill woods",
+   "kind": "lot",
+   "district": "tbd",
+   "img": "assets/town2x/hill_woods_r1.png",
+   "w": 756,
+   "h": 312,
+   "x": 2106,
+   "y": 0,
+   "status": "art",
+   "terrain": true,
+   "ref": "the pines behind the bank, one picture with teleport_hill_r5; ground, not a place"
   },
   {
    "id": "library",
@@ -455,11 +470,11 @@ window.TOWN2X = /*JSON*/{
  "plaza": {
   "id": "teleport_plaza",
   "label": "Teleport plaza",
-  "x": 2890,
+  "x": 2862,
   "y": 0,
-  "w": 710,
+  "w": 738,
   "h": 748,
-  "note": "the open corner right of the bank lot, from the top edge down to High Street, out to the canvas edge; the teleport hill sits on its bottom edge"
+  "note": "the hillside corner: from the top edge down to High Street, out to the canvas edge; the teleport hill fills it"
  },
  "patios": [
   {
