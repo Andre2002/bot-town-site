@@ -28,7 +28,7 @@
    },
    "floor_png": "assets/town2x/interiors/oak/floor.png",
    "walls_png": "assets/town2x/interiors/oak/walls.png",
-   "room_png": "assets/town2x/interiors/cottage/room.png",
+   "room_png": "assets/town2x/interiors/oak/room.png",
    "furniture": [
     {
      "id": "bed_1",
@@ -268,7 +268,7 @@
    },
    "floor_png": "assets/town2x/interiors/ivy/floor.png",
    "walls_png": "assets/town2x/interiors/ivy/walls.png",
-   "room_png": "assets/town2x/interiors/cottage/room.png",
+   "room_png": "assets/town2x/interiors/ivy/room.png",
    "furniture": [
     {
      "id": "bed_1",
@@ -508,7 +508,7 @@
    },
    "floor_png": "assets/town2x/interiors/birch/floor.png",
    "walls_png": "assets/town2x/interiors/birch/walls.png",
-   "room_png": "assets/town2x/interiors/cottage/room.png",
+   "room_png": "assets/town2x/interiors/birch/room.png",
    "furniture": [
     {
      "id": "bed_1",
@@ -748,7 +748,7 @@
    },
    "floor_png": "assets/town2x/interiors/fern/floor.png",
    "walls_png": "assets/town2x/interiors/fern/walls.png",
-   "room_png": "assets/town2x/interiors/cottage/room.png",
+   "room_png": "assets/town2x/interiors/fern/room.png",
    "furniture": [
     {
      "id": "bed_1",
@@ -1406,13 +1406,13 @@
     "back": 176
    },
    "exit": {
-    "x": 530,
+    "x": 473,
     "y": 611,
     "w": 76,
     "h": 29
    },
    "spawn": {
-    "x": 568,
+    "x": 511,
     "y": 595
    },
    "floor_png": "assets/town2x/interiors/pub/floor.png",
@@ -1442,16 +1442,26 @@
       "y": 202,
       "w": 398,
       "h": 111
-     }
+     },
+     "cut_alpha": true
     },
     {
      "id": "barrels",
-     "label": "Barrels",
-     "x": 866,
-     "y": 176,
-     "w": 236,
+     "label": "Barrels (against the front wall)",
+     "x": 911,
+     "y": 572,
+     "w": 190,
      "h": 38,
-     "png": "assets/town2x/interiors/pub/barrels.png"
+     "png": "assets/town2x/interiors/pub/barrels.png",
+     "cut_png": "assets/town2x/interiors/pub/cut/barrels.png",
+     "cut": {
+      "x": 909,
+      "y": 498,
+      "w": 194,
+      "h": 112
+     },
+     "cut_alpha": true,
+     "front_wall": true
     },
     {
      "id": "table_a",
@@ -1541,6 +1551,13 @@
      "h": 20
     },
     {
+     "id": "bar_flap",
+     "x": 372,
+     "y": 176,
+     "w": 47,
+     "h": 84
+    },
+    {
      "id": "bar_end",
      "x": 719,
      "y": 176,
@@ -1548,10 +1565,17 @@
      "h": 84
     },
     {
+     "id": "stairs",
+     "x": 890,
+     "y": 176,
+     "w": 213,
+     "h": 80
+    },
+    {
      "id": "bucket",
-     "x": 1056,
-     "y": 214,
-     "w": 46,
+     "x": 1060,
+     "y": 256,
+     "w": 41,
      "h": 26
     },
     {
@@ -1681,22 +1705,22 @@
   {
    "id": "library",
    "label": "Library",
-   "w": 1184,
-   "h": 664,
+   "w": 1504,
+   "h": 848,
    "walls": {
     "side": 18,
     "bottom": 32,
     "back": 200
    },
    "exit": {
-    "x": 898,
-    "y": 632,
+    "x": 716,
+    "y": 816,
     "w": 78,
     "h": 32
    },
    "spawn": {
-    "x": 937,
-    "y": 616
+    "x": 755,
+    "y": 800
    },
    "floor_png": "assets/town2x/interiors/library/floor.png",
    "walls_png": "assets/town2x/interiors/library/walls.png",
@@ -1705,171 +1729,230 @@
     {
      "id": "stack_00",
      "label": "Bookshelf row",
-     "x": 64,
-     "y": 287,
+     "x": 84,
+     "y": 343,
      "w": 232,
      "h": 40,
      "png": "assets/town2x/interiors/library/stack_00.png",
      "cut_png": "assets/town2x/interiors/library/cut/stack_00.png",
      "cut": {
-      "x": 60,
-      "y": 216,
+      "x": 80,
+      "y": 254,
       "w": 240,
-      "h": 111
-     }
+      "h": 129
+     },
+     "cut_alpha": true
     },
     {
      "id": "stack_01",
      "label": "Bookshelf row",
-     "x": 64,
-     "y": 420,
+     "x": 84,
+     "y": 529,
      "w": 232,
      "h": 40,
      "png": "assets/town2x/interiors/library/stack_01.png",
      "cut_png": "assets/town2x/interiors/library/cut/stack_01.png",
      "cut": {
-      "x": 60,
-      "y": 349,
+      "x": 80,
+      "y": 440,
       "w": 240,
-      "h": 111
-     }
+      "h": 129
+     },
+     "cut_alpha": true
     },
     {
      "id": "stack_02",
      "label": "Bookshelf row",
-     "x": 64,
-     "y": 551,
+     "x": 84,
+     "y": 715,
      "w": 232,
      "h": 40,
      "png": "assets/town2x/interiors/library/stack_02.png",
      "cut_png": "assets/town2x/interiors/library/cut/stack_02.png",
      "cut": {
-      "x": 60,
-      "y": 480,
+      "x": 80,
+      "y": 626,
       "w": 240,
-      "h": 111
-     }
+      "h": 129
+     },
+     "cut_alpha": true
     },
     {
      "id": "stack_10",
      "label": "Bookshelf row",
-     "x": 349,
-     "y": 287,
+     "x": 404,
+     "y": 343,
      "w": 232,
      "h": 40,
      "png": "assets/town2x/interiors/library/stack_10.png",
      "cut_png": "assets/town2x/interiors/library/cut/stack_10.png",
      "cut": {
-      "x": 345,
-      "y": 216,
+      "x": 400,
+      "y": 254,
       "w": 240,
-      "h": 111
-     }
+      "h": 129
+     },
+     "cut_alpha": true
     },
     {
      "id": "stack_11",
      "label": "Bookshelf row",
-     "x": 349,
-     "y": 420,
+     "x": 404,
+     "y": 529,
      "w": 232,
      "h": 40,
      "png": "assets/town2x/interiors/library/stack_11.png",
      "cut_png": "assets/town2x/interiors/library/cut/stack_11.png",
      "cut": {
-      "x": 345,
-      "y": 349,
+      "x": 400,
+      "y": 440,
       "w": 240,
-      "h": 111
-     }
+      "h": 129
+     },
+     "cut_alpha": true
     },
     {
      "id": "stack_12",
      "label": "Bookshelf row",
-     "x": 349,
-     "y": 551,
+     "x": 404,
+     "y": 715,
      "w": 232,
      "h": 40,
      "png": "assets/town2x/interiors/library/stack_12.png",
      "cut_png": "assets/town2x/interiors/library/cut/stack_12.png",
      "cut": {
-      "x": 345,
-      "y": 480,
+      "x": 400,
+      "y": 626,
       "w": 240,
-      "h": 111
-     }
+      "h": 129
+     },
+     "cut_alpha": true
     },
     {
      "id": "wall_shelves_l",
      "label": "Wall bookshelves",
      "x": 18,
      "y": 200,
-     "w": 500,
+     "w": 597,
      "h": 8,
      "png": "assets/town2x/interiors/library/wall_shelves_l.png"
     },
     {
      "id": "wall_shelves_r",
      "label": "Wall bookshelves",
-     "x": 700,
+     "x": 889,
      "y": 200,
-     "w": 416,
+     "w": 547,
      "h": 8,
      "png": "assets/town2x/interiors/library/wall_shelves_r.png"
     },
     {
      "id": "reading_a",
      "label": "Reading table (station)",
-     "x": 628,
-     "y": 284,
+     "x": 833,
+     "y": 480,
      "w": 244,
      "h": 108,
      "png": "assets/town2x/interiors/library/reading_a.png",
      "cut_png": "assets/town2x/interiors/library/cut/reading_a.png",
      "cut": {
-      "x": 625,
-      "y": 252,
+      "x": 830,
+      "y": 448,
       "w": 250,
       "h": 140
-     }
+     },
+     "cut_alpha": true
     },
     {
      "id": "reading_b",
      "label": "Reading table (station)",
-     "x": 628,
-     "y": 444,
+     "x": 900,
+     "y": 662,
      "w": 244,
      "h": 108,
      "png": "assets/town2x/interiors/library/reading_b.png",
      "cut_png": "assets/town2x/interiors/library/cut/reading_b.png",
      "cut": {
-      "x": 625,
-      "y": 412,
+      "x": 897,
+      "y": 630,
       "w": 250,
       "h": 140
-     }
+     },
+     "cut_alpha": true
+    },
+    {
+     "id": "reading_c",
+     "label": "Reading table (station)",
+     "x": 1208,
+     "y": 662,
+     "w": 244,
+     "h": 108,
+     "png": "assets/town2x/interiors/library/reading_c.png",
+     "cut_png": "assets/town2x/interiors/library/cut/reading_c.png",
+     "cut": {
+      "x": 1205,
+      "y": 630,
+      "w": 250,
+      "h": 140
+     },
+     "cut_alpha": true
+    },
+    {
+     "id": "reading_d",
+     "label": "Reading table (station)",
+     "x": 1133,
+     "y": 480,
+     "w": 244,
+     "h": 108,
+     "png": "assets/town2x/interiors/library/reading_d.png",
+     "cut_png": "assets/town2x/interiors/library/cut/reading_d.png",
+     "cut": {
+      "x": 1130,
+      "y": 448,
+      "w": 250,
+      "h": 140
+     },
+     "cut_alpha": true
     },
     {
      "id": "librarian",
      "label": "Librarian's counter (NPC)",
-     "x": 982,
+     "x": 1194,
      "y": 244,
-     "w": 176,
+     "w": 284,
      "h": 121,
      "png": "assets/town2x/interiors/library/librarian.png"
+    },
+    {
+     "id": "book_cart",
+     "label": "Book cart (returned books)",
+     "x": 1112,
+     "y": 336,
+     "w": 76,
+     "h": 30,
+     "png": "assets/town2x/interiors/library/book_cart.png",
+     "cut_png": "assets/town2x/interiors/library/cut/book_cart.png",
+     "cut": {
+      "x": 1110,
+      "y": 275,
+      "w": 78,
+      "h": 91
+     },
+     "cut_alpha": true
     }
    ],
    "solids": [
     {
      "id": "wall_r",
-     "x": 1158,
+     "x": 1478,
      "y": 0,
      "w": 8,
-     "h": 664
+     "h": 848
     }
    ],
    "windows": [
     {
-     "x": 520,
+     "x": 680,
      "y": 42,
      "w": 150,
      "h": 94
@@ -2032,13 +2115,13 @@
     "back": 156
    },
    "exit": {
-    "x": 368,
+    "x": 300,
     "y": 420,
     "w": 64,
     "h": 28
    },
    "spawn": {
-    "x": 400,
+    "x": 332,
     "y": 404
    },
    "floor_png": "assets/town2x/interiors/lab/floor.png",
